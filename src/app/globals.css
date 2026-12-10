@@ -168,7 +168,19 @@ body {
   transform: translateY(-1px);
 }
 
-/* Fluted-Glass Warm Editorial Gradient Backdrops */
+/* Fluted-Glass Warm Editorial Gradient Backdrops with Slow Ambient Drift */
+@keyframes ambientFlutedDrift {
+  0% {
+    background-position: 0% 25%;
+  }
+  50% {
+    background-position: 100% 75%;
+  }
+  100% {
+    background-position: 0% 25%;
+  }
+}
+
 .fluted-backdrop {
   position: relative;
   overflow: hidden;
@@ -177,6 +189,8 @@ body {
     radial-gradient(circle at 82% 28%, rgba(255, 168, 76, 0.72), transparent 52%),
     radial-gradient(circle at 55% 88%, rgba(30, 34, 48, 0.88), transparent 58%),
     linear-gradient(135deg, #2b1810 0%, #63280c 42%, #1d2230 100%);
+  background-size: 165% 165%;
+  animation: ambientFlutedDrift 16s ease-in-out infinite;
 }
 
 .fluted-backdrop-warm {
@@ -186,6 +200,8 @@ body {
     radial-gradient(circle at 20% 25%, rgba(251, 88, 2, 0.82), transparent 56%),
     radial-gradient(circle at 85% 75%, rgba(244, 152, 82, 0.78), transparent 54%),
     linear-gradient(135deg, #f3d7c3 0%, #d96b38 52%, #292324 100%);
+  background-size: 165% 165%;
+  animation: ambientFlutedDrift 18s ease-in-out infinite;
 }
 
 .fluted-backdrop-slate {
@@ -195,6 +211,8 @@ body {
     radial-gradient(circle at 80% 20%, rgba(251, 88, 2, 0.68), transparent 52%),
     radial-gradient(circle at 20% 80%, rgba(120, 146, 178, 0.58), transparent 56%),
     linear-gradient(135deg, #1b202b 0%, #3a2e2e 55%, #16181f 100%);
+  background-size: 165% 165%;
+  animation: ambientFlutedDrift 20s ease-in-out infinite;
 }
 
 .fluted-glass-overlay {
@@ -261,6 +279,34 @@ body {
     black 90%,
     transparent 100%
   );
+}
+
+/* Masked Editorial Headline Reveal */
+@keyframes heroMaskUp {
+  0% {
+    opacity: 0;
+    transform: translateY(105%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-mask-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.08em;
+  margin-bottom: -0.08em;
+}
+
+.hero-mask-inner {
+  display: inline-block;
+  animation: heroMaskUp 0.82s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-rise {
+  animation: fadeIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 /* Fade-in for dynamic tab/row content */

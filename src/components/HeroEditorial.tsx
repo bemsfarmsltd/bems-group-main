@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import AnimatedCounter from "@/components/AnimatedCounter";
 
 const GROUP_METRICS = [
   { value: "2004", label: "Founded in Nigeria" },
@@ -47,23 +48,40 @@ export default function HeroEditorial() {
       <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Centered Editorial Hero Stack */}
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink-secondary mb-7">
-            <span className="w-2 h-2 rounded-full bg-brand" />
+          <div
+            className="hero-rise inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface/90 backdrop-blur-sm border border-hairline text-xs font-medium text-ink-secondary mb-7"
+            style={{ animationDelay: "40ms" }}
+          >
+            <span className="w-2 h-2 rounded-full bg-brand animate-pulse" />
             <span>Diversified African Conglomerate &middot; Since 2004</span>
           </div>
 
           <h1 className="editorial-h1 text-[44px] sm:text-[60px] lg:text-[74px] text-ink mb-6">
-            Empowering Growth &amp;{" "}
-            <span className="italic text-brand">Innovation</span> Across Africa.
+            <span className="hero-mask-line">
+              <span className="hero-mask-inner" style={{ animationDelay: "120ms" }}>
+                Empowering Growth &amp;
+              </span>
+            </span>
+            <span className="hero-mask-line">
+              <span className="hero-mask-inner" style={{ animationDelay: "230ms" }}>
+                <span className="italic text-brand">Innovation</span> Across Africa.
+              </span>
+            </span>
           </h1>
 
-          <p className="text-[17px] sm:text-[19px] text-ink-secondary leading-[1.55] max-w-2xl mx-auto mb-9">
+          <p
+            className="hero-rise text-[17px] sm:text-[19px] text-ink-secondary leading-[1.55] max-w-2xl mx-auto mb-9"
+            style={{ animationDelay: "340ms" }}
+          >
             BEMS GROUP is an indigenous, technology-driven conglomerate delivering
             coordinated solutions across ICT, Construction, Agribusiness, Energy,
             Logistics, Education, Real Estate, and Media.
           </p>
 
-          <div className="flex flex-wrap items-center justify-center gap-3 mb-5">
+          <div
+            className="hero-rise flex flex-wrap items-center justify-center gap-3 mb-5"
+            style={{ animationDelay: "430ms" }}
+          >
             <Link href="/contact" className="btn-accent">
               <span>Start a conversation</span>
               <span>→</span>
@@ -76,7 +94,10 @@ export default function HeroEditorial() {
             </Link>
           </div>
 
-          <p className="text-xs font-medium uppercase tracking-[0.22em] text-ink-muted">
+          <p
+            className="hero-rise text-xs font-medium uppercase tracking-[0.22em] text-ink-muted"
+            style={{ animationDelay: "500ms" }}
+          >
             Innovate &middot; Build &middot; Transform
           </p>
         </div>
@@ -114,7 +135,7 @@ export default function HeroEditorial() {
                     {GROUP_METRICS.map((m) => (
                       <div key={m.label} className="text-left">
                         <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
-                          {m.value}
+                          <AnimatedCounter value={m.value} />
                         </p>
                         <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
                           {m.label}

@@ -5,6 +5,7 @@ import Footer from "@/components/Footer";
 import HomeCtaBanner from "@/components/HomeCtaBanner";
 import Reveal from "@/components/Reveal";
 import EditorialPageBanner from "@/components/EditorialPageBanner";
+import AnimatedCounter from "@/components/AnimatedCounter";
 
 export const metadata: Metadata = {
   title: "About Us | BEMS GROUP – Founded 2004",
@@ -133,7 +134,7 @@ export default function AboutPage() {
                 className="rounded-[18px] bg-white/[0.06] backdrop-blur-md border border-white/12 p-6"
               >
                 <p className="editorial-serif text-4xl sm:text-5xl text-white leading-none">
-                  {stat.value}
+                  <AnimatedCounter value={stat.value} />
                 </p>
                 <p className="text-xs font-medium text-white/65 mt-2">
                   {stat.label}
