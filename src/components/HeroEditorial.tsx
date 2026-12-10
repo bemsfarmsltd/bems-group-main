@@ -1,6 +1,5 @@
 import Link from "next/link";
 import Image from "next/image";
-import Reveal from "@/components/Reveal";
 import AnimatedCounter from "@/components/AnimatedCounter";
 
 const GROUP_METRICS = [
@@ -13,50 +12,64 @@ const GROUP_METRICS = [
 
 export default function HeroEditorial() {
   return (
-    <section className="relative overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
-      {/* Golden-Hour Pan-African Skyline Atmospheric Wallpaper */}
+    <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 min-h-[min(860px,100svh)] pt-28 pb-10 md:pt-32 md:pb-12 flex flex-col justify-between">
+      {/* Full-Bleed Golden-Hour Lagos Waterfront & Bridge Wallpaper (Option A) */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-0 h-[640px] sm:h-[720px] overflow-hidden select-none"
+        className="pointer-events-none absolute inset-0 overflow-hidden select-none"
       >
         <Image
           src="/wallpapers/hero-skyline.jpg"
-          alt=""
+          alt="Pan-African commercial waterfront skyline and bridge at golden hour"
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-[0.20] dark:opacity-[0.30] scale-[1.03]"
+          className="object-cover object-center hero-kenburns"
         />
-        {/* Theme-aware atmospheric fade so headline stays razor-sharp and melts cleanly into the page canvas */}
+
+        {/* Refined atmospheric lighting scrim — preserves bridge & skyline clarity while keeping headline razor-sharp */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "linear-gradient(to bottom, color-mix(in srgb, var(--bg-page) 48%, transparent) 0%, color-mix(in srgb, var(--bg-page) 78%, transparent) 55%, var(--bg-page) 100%)",
+              "linear-gradient(180deg, rgba(14,14,17,0.74) 0%, rgba(14,14,17,0.50) 42%, rgba(14,14,17,0.34) 68%, rgba(14,14,17,0.88) 100%)",
           }}
         />
+
+        {/* Soft center halo behind typography for crisp readability */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "radial-gradient(ellipse 72% 55% at 50% 18%, rgba(251, 88, 2, 0.14), transparent 72%)",
+              "radial-gradient(ellipse 68% 52% at 50% 40%, rgba(12,12,15,0.52) 0%, rgba(12,12,15,0.08) 100%)",
           }}
         />
-        <div className="absolute inset-0 bg-arch-grid opacity-[0.28] dark:opacity-[0.22]" />
+
+        {/* Subtle warm BEMS Orange sunset horizon accent */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(ellipse 60% 35% at 50% 78%, rgba(251,88,2,0.16) 0%, transparent 72%)",
+          }}
+        />
+
+        {/* Faint architectural coordinate grid sheen */}
+        <div className="absolute inset-0 bg-arch-grid-dark opacity-20" />
       </div>
 
-      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Centered Editorial Hero Stack */}
+      {/* Centered Editorial Hero Stack (Above the Fold) */}
+      <div className="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-center py-6 md:py-10">
         <div className="max-w-4xl mx-auto text-center">
           <div
-            className="hero-rise inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface/90 backdrop-blur-sm border border-hairline text-xs font-medium text-ink-secondary mb-7"
+            className="hero-rise inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/18 text-xs font-medium text-white/90 mb-7 shadow-lg"
             style={{ animationDelay: "40ms" }}
           >
             <span className="w-2 h-2 rounded-full bg-brand animate-pulse" />
             <span>Diversified African Conglomerate &middot; Since 2004</span>
           </div>
 
-          <h1 className="editorial-h1 text-[44px] sm:text-[60px] lg:text-[74px] text-ink mb-6">
+          <h1 className="editorial-h1 text-[44px] sm:text-[62px] lg:text-[76px] text-[#F7F6F2] mb-6 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
             <span className="hero-mask-line">
               <span className="hero-mask-inner" style={{ animationDelay: "120ms" }}>
                 Empowering Growth &amp;
@@ -64,13 +77,13 @@ export default function HeroEditorial() {
             </span>
             <span className="hero-mask-line">
               <span className="hero-mask-inner" style={{ animationDelay: "230ms" }}>
-                <span className="italic text-brand">Innovation</span> Across Africa.
+                <span className="italic text-[#FF7A33]">Innovation</span> Across Africa.
               </span>
             </span>
           </h1>
 
           <p
-            className="hero-rise text-[17px] sm:text-[19px] text-ink-secondary leading-[1.55] max-w-2xl mx-auto mb-9"
+            className="hero-rise text-[16.5px] sm:text-[19px] text-white/85 leading-[1.58] max-w-2xl mx-auto mb-9 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]"
             style={{ animationDelay: "340ms" }}
           >
             BEMS GROUP is an indigenous, technology-driven conglomerate delivering
@@ -79,75 +92,68 @@ export default function HeroEditorial() {
           </p>
 
           <div
-            className="hero-rise flex flex-wrap items-center justify-center gap-3 mb-5"
+            className="hero-rise flex flex-wrap items-center justify-center gap-3 mb-6"
             style={{ animationDelay: "430ms" }}
           >
-            <Link href="/contact" className="btn-accent">
+            <Link href="/contact" className="btn-accent shadow-[0_12px_32px_-8px_rgba(251,88,2,0.55)]">
               <span>Start a conversation</span>
               <span>→</span>
             </Link>
-            <Link href="/services" className="btn-secondary">
+            <Link
+              href="/services"
+              className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[10px] bg-white/12 hover:bg-white/22 text-white border border-white/25 text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+            >
               <span>Explore our services</span>
             </Link>
-            <Link href="/subsidiaries" className="btn-secondary">
+            <Link
+              href="/subsidiaries"
+              className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+            >
               <span>View 10 subsidiaries</span>
             </Link>
           </div>
 
           <p
-            className="hero-rise text-xs font-medium uppercase tracking-[0.22em] text-ink-muted"
+            className="hero-rise text-[11px] font-semibold uppercase tracking-[0.26em] text-white/65"
             style={{ animationDelay: "500ms" }}
           >
             Innovate &middot; Build &middot; Transform
           </p>
         </div>
+      </div>
 
-        {/* Fluted-Glass Editorial Conglomerate Showcase */}
-        <Reveal className="mt-14 md:mt-16">
-          <div className="fluted-backdrop rounded-[24px] p-4 sm:p-6 md:p-8 border border-hairline shadow-[0_28px_70px_-20px_rgba(0,0,0,0.22)]">
-            <div className="fluted-glass-overlay" />
-
-            <div className="relative z-10 rounded-[18px] overflow-hidden bg-[#141416] border border-white/15 shadow-2xl">
-              <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full">
-                <Image
-                  src="/hero_bg.png"
-                  alt="BEMS GROUP Pan-African Infrastructure and Enterprise Ecosystem"
-                  fill
-                  priority
-                  sizes="(max-width: 1280px) 100vw, 1200px"
-                  className="object-cover object-center"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#111113] via-[#111113]/45 to-transparent" />
-
-                {/* Top Editorial Tag */}
-                <div className="absolute top-4 left-4 right-4 sm:top-6 sm:left-6 sm:right-6 flex items-center justify-between">
-                  <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white/90">
-                    BEMS GROUP &middot; Multi-Sector Holding
-                  </span>
-                  <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand text-white text-[11px] font-semibold">
-                    20+ Years of Excellence
-                  </span>
-                </div>
-
-                {/* Bottom Architectural KPI Bar */}
-                <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-6 md:p-8">
-                  <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4 rounded-2xl bg-black/55 backdrop-blur-md border border-white/12 p-4 sm:p-5">
-                    {GROUP_METRICS.map((m) => (
-                      <div key={m.label} className="text-left">
-                        <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
-                          <AnimatedCounter value={m.value} />
-                        </p>
-                        <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
-                          {m.label}
-                        </p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
+      {/* Anchored Glassmorphic Architectural KPI Bar */}
+      <div className="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 pt-4">
+        <div
+          className="hero-rise rounded-[20px] bg-black/55 backdrop-blur-xl border border-white/15 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] overflow-hidden"
+          style={{ animationDelay: "560ms" }}
+        >
+          <div className="px-5 py-2.5 border-b border-white/10 flex items-center justify-between gap-3 text-[11px]">
+            <span className="font-medium text-white/80 tracking-wide">
+              BEMS GROUP &middot; Multi-Sector Holding
+            </span>
+            <span className="inline-flex items-center gap-1.5 font-semibold text-[#FF8A4C]">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#FB5802]" />
+              20+ Years of Excellence
+            </span>
           </div>
-        </Reveal>
+
+          <div className="grid grid-cols-2 sm:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+            {GROUP_METRICS.map((m) => (
+              <div
+                key={m.label}
+                className="px-5 py-4 sm:py-5 text-left"
+              >
+                <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
+                  <AnimatedCounter value={m.value} />
+                </p>
+                <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
+                  {m.label}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </div>
     </section>
   );

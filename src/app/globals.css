@@ -309,6 +309,21 @@ body {
   animation: fadeIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Slow cinematic Ken Burns drift for full-bleed Hero wallpaper */
+@keyframes heroKenBurns {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.1) translate3d(0, -1.2%, 0);
+  }
+}
+
+.hero-kenburns {
+  animation: heroKenBurns 26s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
 /* Fade-in for dynamic tab/row content */
 @keyframes fadeIn {
   from {
@@ -361,6 +376,7 @@ body {
   .marquee-track,
   .hero-mask-inner,
   .hero-rise,
+  .hero-kenburns,
   .stagger-item,
   .animate-fadeIn {
     animation: none !important;
