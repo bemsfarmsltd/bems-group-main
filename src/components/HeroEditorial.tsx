@@ -1,0 +1,102 @@
+import Link from "next/link";
+import Image from "next/image";
+import Reveal from "@/components/Reveal";
+
+const GROUP_METRICS = [
+  { value: "2004", label: "Founded in Nigeria" },
+  { value: "10", label: "Operating Subsidiaries" },
+  { value: "300+", label: "Projects Delivered" },
+  { value: "500+", label: "Satisfied Clients" },
+  { value: "5", label: "Industry Awards" },
+];
+
+export default function HeroEditorial() {
+  return (
+    <section className="pt-28 pb-16 md:pt-36 md:pb-24">
+      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Centered Editorial Hero Stack */}
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink-secondary mb-7">
+            <span className="w-2 h-2 rounded-full bg-brand" />
+            <span>Diversified African Conglomerate &middot; Since 2004</span>
+          </div>
+
+          <h1 className="editorial-h1 text-[44px] sm:text-[60px] lg:text-[74px] text-ink mb-6">
+            Empowering Growth &amp;{" "}
+            <span className="italic text-brand">Innovation</span> Across Africa.
+          </h1>
+
+          <p className="text-[17px] sm:text-[19px] text-ink-secondary leading-[1.55] max-w-2xl mx-auto mb-9">
+            BEMS GROUP is an indigenous, technology-driven conglomerate delivering
+            coordinated solutions across ICT, Construction, Agribusiness, Energy,
+            Logistics, Education, Real Estate, and Media.
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-3 mb-5">
+            <Link href="/contact" className="btn-accent">
+              <span>Start a conversation</span>
+              <span>→</span>
+            </Link>
+            <Link href="/services" className="btn-secondary">
+              <span>Explore our services</span>
+            </Link>
+            <Link href="/subsidiaries" className="btn-secondary">
+              <span>View 10 subsidiaries</span>
+            </Link>
+          </div>
+
+          <p className="text-xs font-medium uppercase tracking-[0.22em] text-ink-muted">
+            Innovate &middot; Build &middot; Transform
+          </p>
+        </div>
+
+        {/* Fluted-Glass Editorial Conglomerate Showcase */}
+        <Reveal className="mt-14 md:mt-16">
+          <div className="fluted-backdrop rounded-[24px] p-4 sm:p-6 md:p-8 border border-hairline shadow-[0_28px_70px_-20px_rgba(0,0,0,0.22)]">
+            <div className="fluted-glass-overlay" />
+
+            <div className="relative z-10 rounded-[18px] overflow-hidden bg-[#141416] border border-white/15 shadow-2xl">
+              <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full">
+                <Image
+                  src="/hero_bg.png"
+                  alt="BEMS GROUP Pan-African Infrastructure and Enterprise Ecosystem"
+                  fill
+                  priority
+                  sizes="(max-width: 1280px) 100vw, 1200px"
+                  className="object-cover object-center"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#111113] via-[#111113]/45 to-transparent" />
+
+                {/* Top Editorial Tag */}
+                <div className="absolute top-4 left-4 right-4 sm:top-6 sm:left-6 sm:right-6 flex items-center justify-between">
+                  <span className="px-3 py-1 rounded-full bg-black/55 backdrop-blur-md border border-white/15 text-[11px] font-medium text-white/90">
+                    BEMS GROUP &middot; Multi-Sector Holding
+                  </span>
+                  <span className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand text-white text-[11px] font-semibold">
+                    20+ Years of Excellence
+                  </span>
+                </div>
+
+                {/* Bottom Architectural KPI Bar */}
+                <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-6 md:p-8">
+                  <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4 rounded-2xl bg-black/55 backdrop-blur-md border border-white/12 p-4 sm:p-5">
+                    {GROUP_METRICS.map((m) => (
+                      <div key={m.label} className="text-left">
+                        <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
+                          {m.value}
+                        </p>
+                        <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
+                          {m.label}
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
