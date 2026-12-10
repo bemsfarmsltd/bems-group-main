@@ -3,6 +3,7 @@ import Image from "next/image";
 import { SUBSIDIARIES } from "@/data/subsidiaries";
 import SubsidiaryLogoMark from "@/components/SubsidiaryLogoMark";
 import Reveal from "@/components/Reveal";
+import TopoNetworkBackdrop from "@/components/TopoNetworkBackdrop";
 
 const BACKDROPS = [
   "fluted-backdrop",
@@ -14,9 +15,10 @@ export default function StickyEcosystemStack() {
   return (
     <section
       id="ecosystem"
-      className="py-20 md:py-28 bg-surface/65 border-y border-hairline"
+      className="relative py-20 md:py-28 bg-surface/65 border-y border-hairline"
     >
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <TopoNetworkBackdrop variant="ecosystem" />
+      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="max-w-2xl">

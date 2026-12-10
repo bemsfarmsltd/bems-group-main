@@ -12,8 +12,39 @@ const GROUP_METRICS = [
 
 export default function HeroEditorial() {
   return (
-    <section className="pt-28 pb-16 md:pt-36 md:pb-24">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative overflow-hidden pt-28 pb-16 md:pt-36 md:pb-24">
+      {/* Golden-Hour Pan-African Skyline Atmospheric Wallpaper */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-[640px] sm:h-[720px] overflow-hidden select-none"
+      >
+        <Image
+          src="/wallpapers/hero-skyline.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center opacity-[0.20] dark:opacity-[0.30] scale-[1.03]"
+        />
+        {/* Theme-aware atmospheric fade so headline stays razor-sharp and melts cleanly into the page canvas */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "linear-gradient(to bottom, color-mix(in srgb, var(--bg-page) 48%, transparent) 0%, color-mix(in srgb, var(--bg-page) 78%, transparent) 55%, var(--bg-page) 100%)",
+          }}
+        />
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(ellipse 72% 55% at 50% 18%, rgba(251, 88, 2, 0.14), transparent 72%)",
+          }}
+        />
+        <div className="absolute inset-0 bg-arch-grid opacity-[0.28] dark:opacity-[0.22]" />
+      </div>
+
+      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Centered Editorial Hero Stack */}
         <div className="max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-surface border border-hairline text-xs font-medium text-ink-secondary mb-7">

@@ -9,6 +9,7 @@ import {
   type ServiceNavItem,
   type ServicePracticeGroup,
 } from "@/data/services";
+import TopoNetworkBackdrop from "@/components/TopoNetworkBackdrop";
 
 const ENGAGEMENT_STEPS = [
   {
@@ -91,8 +92,9 @@ export default function ServicesCatalog() {
       </div>
 
       {/* 12 Services Grid */}
-      <section className="py-16 md:py-24">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-hidden py-16 md:py-24">
+        <TopoNetworkBackdrop variant="ecosystem" />
+        <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {items.map((svc) => (
               <article

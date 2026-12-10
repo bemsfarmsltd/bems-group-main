@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
+import TopoNetworkBackdrop from "@/components/TopoNetworkBackdrop";
 
 const PLATFORMS = [
   {
@@ -41,8 +42,9 @@ const PLATFORMS = [
 
 export default function FlagshipPlatformsStrip() {
   return (
-    <section className="py-20 md:py-28">
-      <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="relative overflow-hidden py-20 md:py-28">
+      <TopoNetworkBackdrop variant="grid" />
+      <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
           <div className="max-w-2xl">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">

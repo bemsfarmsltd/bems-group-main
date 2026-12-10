@@ -279,6 +279,28 @@ body {
   animation: fadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Subtle Architectural Coordinate Grid Wallpaper */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(23, 23, 26, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 23, 26, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.dark .bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(242, 241, 238, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 241, 238, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.bg-arch-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
 /* Hide scrollbars cleanly */
 .scrollbar-hide {
   -ms-overflow-style: none;

@@ -122,8 +122,38 @@ export default function SubsidiariesInteractiveRow() {
         className="scroll-mt-[190px] animate-fadeIn"
       >
         {/* ABOUT SECTION + MAIN WEBSITE CTA */}
-        <section className="py-16 md:py-24">
-          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+        <section className="relative overflow-hidden py-16 md:py-24">
+          {/* Dynamic Sector-Matched Ambient Atmospheric Backdrop */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 overflow-hidden select-none"
+          >
+            <Image
+              key={`bg-${selected.slug}`}
+              src={selected.heroImage}
+              alt=""
+              fill
+              sizes="100vw"
+              className="object-cover object-center opacity-[0.11] dark:opacity-[0.17] blur-2xl scale-110 transition-opacity duration-700"
+            />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "linear-gradient(to bottom, color-mix(in srgb, var(--bg-page) 68%, transparent) 0%, color-mix(in srgb, var(--bg-page) 86%, transparent) 60%, var(--bg-page) 100%)",
+              }}
+            />
+            <div
+              className="absolute -top-24 right-[-8%] w-[520px] h-[420px] rounded-full blur-3xl opacity-[0.12] dark:opacity-[0.18]"
+              style={{
+                background:
+                  "radial-gradient(circle, rgba(251,88,2,0.75) 0%, rgba(251,88,2,0) 70%)",
+              }}
+            />
+            <div className="absolute inset-0 bg-arch-grid opacity-[0.26] dark:opacity-[0.20]" />
+          </div>
+
+          <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
               {/* Left Editorial About */}
               <div className="lg:col-span-7">
