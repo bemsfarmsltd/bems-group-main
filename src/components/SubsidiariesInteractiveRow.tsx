@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef } from "react";
+import { useEffect, useState, useRef, type CSSProperties } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +10,8 @@ import SpotlightCard from "@/components/SpotlightCard";
 export default function SubsidiariesInteractiveRow() {
   const searchParams = useSearchParams();
   const contentTopRef = useRef<HTMLDivElement>(null);
+  const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const indicatorRef = useRef<HTMLSpanElement>(null);
 
   const initialParam = searchParams.get("company");
   const initialMatch =
@@ -24,6 +26,22 @@ export default function SubsidiariesInteractiveRow() {
   const prevSub =
     SUBSIDIARIES[(selectedIndex - 1 + SUBSIDIARIES.length) % SUBSIDIARIES.length];
   const nextSub = SUBSIDIARIES[(selectedIndex + 1) % SUBSIDIARIES.length];
+
+  useEffect(() => {
+    const syncIndicator = () => {
+      const btn = tabRefs.current[selectedIndex];
+      const bar = indicatorRef.current;
+      if (!btn || !bar) return;
+      const inset = 12;
+      bar.style.width = `${Math.max(btn.offsetWidth - inset * 2, 24)}px`;
+      bar.style.transform = `translate3d(${btn.offsetLeft + inset}px, 0, 0)`;
+      bar.style.opacity = "1";
+    };
+
+    syncIndicator();
+    window.addEventListener("resize", syncIndicator);
+    return () => window.removeEventListener("resize", syncIndicator);
+  }, [selectedIndex]);
 
   const handleSelect = (slug: string, shouldScroll = false) => {
     setSelectedSlug(slug);
@@ -58,13 +76,16 @@ export default function SubsidiariesInteractiveRow() {
           <div
             role="tablist"
             aria-label="BEMS GROUP Subsidiaries"
-            className="flex xl:grid xl:grid-cols-10 gap-2 overflow-x-auto scrollbar-hide pb-1"
+            className="relative flex xl:grid xl:grid-cols-10 gap-2 overflow-x-auto scrollbar-hide pb-2"
           >
-            {SUBSIDIARIES.map((sub) => {
+            {SUBSIDIARIES.map((sub, idx) => {
               const active = sub.slug === selected.slug;
               return (
                 <button
                   key={sub.slug}
+                  ref={(el) => {
+                    tabRefs.current[idx] = el;
+                  }}
                   type="button"
                   role="tab"
                   aria-selected={active}
@@ -103,13 +124,22 @@ export default function SubsidiariesInteractiveRow() {
                   >
                     {sub.shortName}
                   </span>
-
-                  {active && (
-                    <span className="absolute left-3 right-3 bottom-0 h-[2.5px] rounded-t-full bg-brand" />
-                  )}
                 </button>
               );
             })}
+
+            {/* Smooth Sliding Active Underline Indicator */}
+            <span
+              ref={indicatorRef}
+              aria-hidden="true"
+              style={{
+                opacity: 0,
+                transition:
+                  "transform 340ms cubic-bezier(0.22, 1, 0.36, 1), width 340ms cubic-bezier(0.22, 1, 0.36, 1), opacity 180ms ease",
+                willChange: "transform, width",
+              }}
+              className="pointer-events-none absolute left-0 bottom-0 h-[3px] rounded-full bg-brand shadow-[0_0_12px_rgba(251,88,2,0.55)]"
+            />
           </div>
         </div>
       </div>
@@ -158,7 +188,10 @@ export default function SubsidiariesInteractiveRow() {
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
               {/* Left Editorial About */}
               <div className="lg:col-span-7">
-                <div className="flex flex-wrap items-center gap-3 mb-4">
+                <div
+                  className="stagger-item flex flex-wrap items-center gap-3 mb-4"
+                  style={{ "--stagger-delay": "0ms" } as CSSProperties}
+                >
                   <span className="text-xs font-semibold uppercase tracking-[0.2em] text-brand">
                     About
                   </span>
@@ -171,7 +204,10 @@ export default function SubsidiariesInteractiveRow() {
                   </span>
                 </div>
 
-                <div className="pb-7 mb-7 border-b border-hairline">
+                <div
+                  className="stagger-item pb-7 mb-7 border-b border-hairline"
+                  style={{ "--stagger-delay": "60ms" } as CSSProperties}
+                >
                   <h2 className="editorial-h2 text-[40px] sm:text-[50px] text-ink leading-[1.06]">
                     {selected.name}
                   </h2>
@@ -180,14 +216,20 @@ export default function SubsidiariesInteractiveRow() {
                   </p>
                 </div>
 
-                <div className="space-y-4 text-[15px] sm:text-base text-ink-secondary leading-[1.75] mb-9">
+                <div
+                  className="stagger-item space-y-4 text-[15px] sm:text-base text-ink-secondary leading-[1.75] mb-9"
+                  style={{ "--stagger-delay": "120ms" } as CSSProperties}
+                >
                   {selected.paragraphs.map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
                 </div>
 
                 {/* Main Website CTA Right Inside the About Section */}
-                <div className="rounded-[18px] bg-surface border border-hairline p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+                <div
+                  className="stagger-item rounded-[18px] bg-surface border border-hairline p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5"
+                  style={{ "--stagger-delay": "180ms" } as CSSProperties}
+                >
                   <div>
                     <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-brand mb-1">
                       {selected.websiteUrl ? "Official Website" : "Direct Inquiry"}
@@ -226,7 +268,10 @@ export default function SubsidiariesInteractiveRow() {
               </div>
 
               {/* Right Fluted-Glass Visual Stage */}
-              <div className="lg:col-span-5 space-y-5">
+              <div
+                className="stagger-item lg:col-span-5 space-y-5"
+                style={{ "--stagger-delay": "95ms" } as CSSProperties}
+              >
                 <div className="fluted-backdrop rounded-[22px] p-5 border border-hairline shadow-lg">
                   <div className="fluted-glass-overlay" />
                   <div className="relative z-10 aspect-[4/3] w-full rounded-[15px] overflow-hidden border border-white/25 shadow-xl bg-[#141416]">

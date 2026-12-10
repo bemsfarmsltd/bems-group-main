@@ -325,6 +325,48 @@ body {
   animation: fadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Crisp staggered panel entry for switching tabs / subsidiaries */
+@keyframes staggerRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stagger-item {
+  animation: staggerRise 0.48s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation-delay: var(--stagger-delay, 0ms);
+}
+
+/* Self-drawing timeline milestone activation */
+.timeline-node[data-reached="true"] .timeline-dot {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 6px rgba(251, 88, 2, 0.18);
+  transform: scale(1.12);
+}
+
+.timeline-node[data-reached="true"] .timeline-card {
+  border-color: var(--accent-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fluted-backdrop,
+  .fluted-backdrop-warm,
+  .fluted-backdrop-slate,
+  .marquee-track,
+  .hero-mask-inner,
+  .hero-rise,
+  .stagger-item,
+  .animate-fadeIn {
+    animation: none !important;
+  }
+}
+
 /* Cursor-Tracking Orange Spotlight Glow Cards */
 .spotlight-card {
   --spot-x: 50%;

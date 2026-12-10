@@ -6,6 +6,7 @@ import HomeCtaBanner from "@/components/HomeCtaBanner";
 import Reveal from "@/components/Reveal";
 import EditorialPageBanner from "@/components/EditorialPageBanner";
 import AnimatedCounter from "@/components/AnimatedCounter";
+import JourneyTimeline from "@/components/JourneyTimeline";
 
 export const metadata: Metadata = {
   title: "About Us | BEMS GROUP – Founded 2004",
@@ -306,10 +307,10 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Milestones Journey */}
+        {/* Self-Drawing Milestones Journey */}
         <section className="py-16 md:py-24">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="max-w-2xl mb-12">
+            <div className="max-w-2xl mb-14">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
                 Milestones
               </p>
@@ -318,22 +319,7 @@ export default function AboutPage() {
               </h2>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5">
-              {TIMELINE.map((m) => (
-                <div
-                  key={m.year}
-                  className="rounded-[18px] bg-surface border border-hairline p-6 flex flex-col"
-                >
-                  <span className="editorial-serif text-3xl text-brand mb-2">
-                    {m.year}
-                  </span>
-                  <h3 className="text-base font-bold text-ink mb-2">{m.title}</h3>
-                  <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
-                    {m.desc}
-                  </p>
-                </div>
-              ))}
-            </div>
+            <JourneyTimeline milestones={TIMELINE} />
           </div>
         </section>
 
