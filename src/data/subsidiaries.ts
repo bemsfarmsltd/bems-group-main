@@ -716,6 +716,8 @@ export const SUBSIDIARIES: Subsidiary[] = [
     ],
     colorClass: "from-slate-900 to-slate-800",
     iconType: "text-straz",
+    logo: "/logos/bemsstraz.png",
+    logoOrientation: "wide",
     heroImage: "/project_housing.png",
     relatedServiceId: "construction",
     relatedServiceLabel: "Construction & Infrastructure",
@@ -984,6 +986,8 @@ export const SUBSIDIARIES: Subsidiary[] = [
     ],
     colorClass: "from-slate-900 to-slate-800",
     iconType: "chevrons",
+    logo: "/logos/swift-logistics.png",
+    logoOrientation: "wide",
     heroImage:
       "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1400&q=85",
     relatedServiceId: "logistics",
