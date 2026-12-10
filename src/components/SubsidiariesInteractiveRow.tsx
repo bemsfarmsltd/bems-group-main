@@ -5,7 +5,6 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { SUBSIDIARIES, type Subsidiary } from "@/data/subsidiaries";
-import SubsidiaryLogoMark from "@/components/SubsidiaryLogoMark";
 
 export default function SubsidiariesInteractiveRow() {
   const searchParams = useSearchParams();
@@ -122,41 +121,35 @@ export default function SubsidiariesInteractiveRow() {
         key={selected.slug}
         className="scroll-mt-[190px] animate-fadeIn"
       >
-        {/* 01 · ABOUT SECTION + MAIN WEBSITE CTA */}
+        {/* ABOUT SECTION + MAIN WEBSITE CTA */}
         <section className="py-16 md:py-24">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
               {/* Left Editorial About */}
               <div className="lg:col-span-7">
-                <div className="flex flex-wrap items-center gap-2.5 mb-5">
+                <div className="flex flex-wrap items-center gap-3 mb-4">
                   <span className="text-xs font-semibold uppercase tracking-[0.2em] text-brand">
-                    01 &middot; About Subsidiary
+                    About
                   </span>
-                  <span className="text-hairline-strong">|</span>
+                  <span
+                    className="w-1 h-1 rounded-full bg-hairline-strong"
+                    aria-hidden="true"
+                  />
                   <span className="px-3 py-1 rounded-full bg-surface border border-hairline text-[11px] font-medium text-ink-secondary">
                     {selected.sector}
                   </span>
                 </div>
 
-                <div className="flex flex-col sm:flex-row sm:items-center gap-5 mb-6">
-                  <SubsidiaryLogoMark
-                    logo={selected.logo}
-                    logoOrientation={selected.logoOrientation}
-                    badgeText={selected.badgeText}
-                    name={selected.name}
-                    size="lg"
-                  />
-                  <div>
-                    <h2 className="editorial-h2 text-[36px] sm:text-[46px] text-ink leading-tight">
-                      {selected.name}
-                    </h2>
-                    <p className="text-sm sm:text-base font-medium text-brand mt-1">
-                      {selected.tagline}
-                    </p>
-                  </div>
+                <div className="pb-7 mb-7 border-b border-hairline">
+                  <h2 className="editorial-h2 text-[40px] sm:text-[50px] text-ink leading-[1.06]">
+                    {selected.name}
+                  </h2>
+                  <p className="text-[15px] sm:text-[17px] font-medium text-brand mt-2.5 leading-snug">
+                    {selected.tagline}
+                  </p>
                 </div>
 
-                <div className="space-y-4 text-[15px] sm:text-base text-ink-secondary leading-[1.7] mb-9">
+                <div className="space-y-4 text-[15px] sm:text-base text-ink-secondary leading-[1.75] mb-9">
                   {selected.paragraphs.map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
@@ -180,22 +173,17 @@ export default function SubsidiariesInteractiveRow() {
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-2.5 flex-shrink-0">
+                  <div className="flex-shrink-0">
                     {selected.websiteUrl ? (
-                      <>
-                        <a
-                          href={selected.websiteUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="btn-accent"
-                        >
-                          <span>Visit {selected.websiteLabel}</span>
-                          <span>↗</span>
-                        </a>
-                        <Link href={contactHref} className="btn-secondary">
-                          <span>Inquire</span>
-                        </Link>
-                      </>
+                      <a
+                        href={selected.websiteUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn-accent"
+                      >
+                        <span>Visit {selected.websiteLabel}</span>
+                        <span>↗</span>
+                      </a>
                     ) : (
                       <Link href={contactHref} className="btn-accent">
                         <span>Contact {selected.shortName}</span>
@@ -268,13 +256,13 @@ export default function SubsidiariesInteractiveRow() {
           </div>
         </section>
 
-        {/* 02 · SERVICES RENDERED */}
+        {/* SERVICES RENDERED */}
         <section className="py-16 md:py-24 bg-surface border-y border-hairline">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
               <div className="max-w-2xl">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-2.5">
-                  02 &middot; Services Rendered
+                  Services Rendered
                 </p>
                 <h2 className="editorial-h2 text-[34px] sm:text-[46px] text-ink">
                   What {selected.name} delivers
@@ -312,13 +300,13 @@ export default function SubsidiariesInteractiveRow() {
           </div>
         </section>
 
-        {/* 03 · PRODUCTS & SOLUTIONS */}
+        {/* PRODUCTS & SOLUTIONS */}
         <section className="py-16 md:py-24">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
               <div className="max-w-2xl">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-2.5">
-                  03 &middot; Products &amp; Offerings
+                  Products &amp; Offerings
                 </p>
                 <h2 className="editorial-h2 text-[34px] sm:text-[46px] text-ink">
                   Products by {selected.name}
