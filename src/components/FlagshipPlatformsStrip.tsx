@@ -34,8 +34,8 @@ const PLATFORMS = [
     description:
       "Proprietary software spanning real-time air quality management, online payment gateways, 247 Security monitoring, and SalesPoint POS.",
     href: "/subsidiaries?company=bemssoft-hub",
-    externalUrl: "https://www.bemssoft.ng",
-    externalLabel: "www.bemssoft.ng",
+    externalUrl: "https://bemssoft.com",
+    externalLabel: "bemssoft.com",
     backdrop: "fluted-backdrop-slate",
     image: "/project_smartairs.png",
   },
