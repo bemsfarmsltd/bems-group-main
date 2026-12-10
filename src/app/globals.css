@@ -309,33 +309,18 @@ body {
   animation: fadeIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-/* Cinematic Ken Burns drift for full-bleed Hero wallpaper */
+/* Smooth cinematic Ken Burns drift for full-bleed Hero wallpaper */
 @keyframes heroKenBurns {
   0% {
-    transform: scale(1.02) translate3d(-0.8%, 0, 0);
+    transform: scale(1.02) translate3d(-0.5%, 0, 0);
   }
   100% {
-    transform: scale(1.13) translate3d(0.8%, -1.6%, 0);
+    transform: scale(1.1) translate3d(0.5%, -1.1%, 0);
   }
 }
 
 .hero-kenburns {
-  animation: heroKenBurns 14s ease-in-out infinite alternate;
-  will-change: transform;
-}
-
-@keyframes reelProgress {
-  from {
-    transform: scaleX(0);
-  }
-  to {
-    transform: scaleX(1);
-  }
-}
-
-.reel-progress-bar {
-  transform-origin: left;
-  animation: reelProgress 6500ms linear forwards;
+  animation: heroKenBurns 20s ease-in-out infinite alternate;
   will-change: transform;
 }
 
@@ -392,7 +377,6 @@ body {
   .hero-mask-inner,
   .hero-rise,
   .hero-kenburns,
-  .reel-progress-bar,
   .stagger-item,
   .animate-fadeIn {
     animation: none !important;
