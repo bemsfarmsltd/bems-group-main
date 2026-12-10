@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import { SUBSIDIARIES, type Subsidiary } from "@/data/subsidiaries";
+import SpotlightCard from "@/components/SpotlightCard";
 
 export default function SubsidiariesInteractiveRow() {
   const searchParams = useSearchParams();
@@ -308,23 +309,26 @@ export default function SubsidiariesInteractiveRow() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
               {selected.servicesRendered.map((svc, idx) => (
-                <div
+                <SpotlightCard
                   key={svc.title}
-                  className="rounded-[18px] bg-elevated border border-hairline hover:border-brand/45 p-6 transition-all duration-200 hover:-translate-y-0.5"
+                  as="div"
+                  className="rounded-[18px] bg-elevated border border-hairline hover:border-brand/35 p-6 transition-all duration-200 hover:-translate-y-0.5"
                 >
-                  <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs font-bold text-brand tabular-nums">
-                      {String(idx + 1).padStart(2, "0")}
-                    </span>
-                    <span className="w-6 h-px bg-hairline-strong" />
+                  <div>
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="text-xs font-bold text-brand tabular-nums">
+                        {String(idx + 1).padStart(2, "0")}
+                      </span>
+                      <span className="w-6 h-px bg-hairline-strong" />
+                    </div>
+                    <h3 className="text-[17px] font-semibold text-ink mb-2 leading-snug">
+                      {svc.title}
+                    </h3>
+                    <p className="text-sm text-ink-secondary leading-relaxed">
+                      {svc.description}
+                    </p>
                   </div>
-                  <h3 className="text-[17px] font-semibold text-ink mb-2 leading-snug">
-                    {svc.title}
-                  </h3>
-                  <p className="text-sm text-ink-secondary leading-relaxed">
-                    {svc.description}
-                  </p>
-                </div>
+                </SpotlightCard>
               ))}
             </div>
           </div>
@@ -362,9 +366,10 @@ export default function SubsidiariesInteractiveRow() {
               } gap-5`}
             >
               {selected.products.map((product, idx) => (
-                <div
+                <SpotlightCard
                   key={product.name}
-                  className="group rounded-[18px] bg-surface border border-hairline hover:border-brand/50 p-6 flex flex-col justify-between transition-all duration-200 hover:-translate-y-1"
+                  as="div"
+                  className="group rounded-[18px] bg-surface border border-hairline hover:border-brand/40 p-6 transition-all duration-200 hover:-translate-y-1"
                 >
                   <div>
                     <div className="flex items-start justify-between gap-3 mb-4">
@@ -421,7 +426,7 @@ export default function SubsidiariesInteractiveRow() {
                       </Link>
                     )}
                   </div>
-                </div>
+                </SpotlightCard>
               ))}
             </div>
           </div>

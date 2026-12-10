@@ -325,6 +325,63 @@ body {
   animation: fadeIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Cursor-Tracking Orange Spotlight Glow Cards */
+.spotlight-card {
+  --spot-x: 50%;
+  --spot-y: 50%;
+}
+
+.spotlight-surface {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 0.32s ease;
+  background: radial-gradient(
+    360px circle at var(--spot-x) var(--spot-y),
+    rgba(251, 88, 2, 0.11),
+    transparent 70%
+  );
+}
+
+.dark .spotlight-surface {
+  background: radial-gradient(
+    380px circle at var(--spot-x) var(--spot-y),
+    rgba(251, 88, 2, 0.18),
+    transparent 70%
+  );
+}
+
+.spotlight-border {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  padding: 1.5px;
+  opacity: 0;
+  transition: opacity 0.32s ease;
+  background: radial-gradient(
+    260px circle at var(--spot-x) var(--spot-y),
+    rgba(251, 88, 2, 0.85),
+    transparent 72%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+.spotlight-card:hover .spotlight-surface,
+.spotlight-card:hover .spotlight-border {
+  opacity: 1;
+}
+
 /* Subtle Architectural Coordinate Grid Wallpaper */
 .bg-arch-grid {
   background-image:

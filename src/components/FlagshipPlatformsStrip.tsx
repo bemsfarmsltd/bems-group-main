@@ -2,6 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import TopoNetworkBackdrop from "@/components/TopoNetworkBackdrop";
+import SpotlightCard from "@/components/SpotlightCard";
 
 const PLATFORMS = [
   {
@@ -66,7 +67,7 @@ export default function FlagshipPlatformsStrip() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {PLATFORMS.map((item, idx) => (
             <Reveal key={item.name} delayMs={idx * 90}>
-              <article className="group h-full rounded-[20px] bg-surface border border-hairline hover:border-brand/50 p-4 flex flex-col transition-all duration-300 hover:-translate-y-1">
+              <SpotlightCard className="group h-full rounded-[20px] bg-surface border border-hairline hover:border-brand/40 p-4 transition-all duration-300 hover:-translate-y-1">
                 {/* Fluted Glass Stage */}
                 <div
                   className={`${item.backdrop} rounded-[14px] h-56 p-5 flex items-center justify-center mb-5`}
@@ -135,7 +136,7 @@ export default function FlagshipPlatformsStrip() {
                     )}
                   </div>
                 </div>
-              </article>
+              </SpotlightCard>
             </Reveal>
           ))}
         </div>

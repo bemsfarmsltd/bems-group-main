@@ -10,6 +10,7 @@ import {
   type ServicePracticeGroup,
 } from "@/data/services";
 import TopoNetworkBackdrop from "@/components/TopoNetworkBackdrop";
+import SpotlightCard from "@/components/SpotlightCard";
 
 const ENGAGEMENT_STEPS = [
   {
@@ -97,10 +98,10 @@ export default function ServicesCatalog() {
         <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {items.map((svc) => (
-              <article
+              <SpotlightCard
                 key={svc.id}
                 id={svc.id}
-                className="scroll-mt-36 group rounded-[20px] bg-surface border border-hairline hover:border-brand/55 p-4 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 target:border-brand target:ring-2 target:ring-brand/25"
+                className="scroll-mt-36 group rounded-[20px] bg-surface border border-hairline hover:border-brand/40 p-4 transition-all duration-300 hover:-translate-y-1 target:border-brand target:ring-2 target:ring-brand/25"
               >
                 <div>
                   {/* Fluted Visual Header */}
@@ -160,7 +161,7 @@ export default function ServicesCatalog() {
                     View details →
                   </button>
                 </div>
-              </article>
+              </SpotlightCard>
             ))}
           </div>
         </div>
