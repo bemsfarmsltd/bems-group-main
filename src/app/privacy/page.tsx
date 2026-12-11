@@ -23,7 +23,7 @@ export default function PrivacyPage() {
       <Navbar />
       <main className="flex-grow pt-24 pb-24">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 md:pt-12">
-          <nav className="flex items-center gap-2 text-xs text-ink-muted mb-6">
+          <nav className="flex items-center justify-center gap-2 text-xs text-ink-muted mb-6">
             <Link href="/" className="hover:text-brand transition-colors">
               Home
             </Link>
@@ -31,7 +31,7 @@ export default function PrivacyPage() {
             <span className="text-ink font-medium">Privacy &amp; Cookie Policy</span>
           </nav>
 
-          <div className="max-w-3xl mb-12">
+          <div className="max-w-3xl mx-auto text-center mb-12">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Data Protection
             </p>

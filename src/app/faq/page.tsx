@@ -17,8 +17,8 @@ export default function FaqPage() {
       <Navbar />
       <main className="flex-grow pt-24">
         <section className="pt-8 pb-8 md:pt-12 md:pb-10">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <nav className="flex items-center gap-2 text-xs text-ink-muted mb-5">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <nav className="flex items-center justify-center gap-2 text-xs text-ink-muted mb-5">
               <Link href="/" className="hover:text-brand transition-colors">
                 Home
               </Link>

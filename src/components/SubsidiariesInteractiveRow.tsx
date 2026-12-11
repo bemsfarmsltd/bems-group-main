@@ -335,8 +335,8 @@ export default function SubsidiariesInteractiveRow() {
         {/* SERVICES RENDERED */}
         <section className="py-16 md:py-24 bg-surface border-y border-hairline">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-              <div className="max-w-2xl">
+            <div className="flex flex-col items-center text-center gap-5 mb-12">
+              <div className="max-w-3xl mx-auto">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-2.5">
                   Services Rendered
                 </p>
@@ -346,7 +346,7 @@ export default function SubsidiariesInteractiveRow() {
               </div>
               <Link
                 href={contactHref}
-                className="text-sm font-medium text-ink hover:text-brand border-b border-hairline-strong hover:border-brand pb-0.5 self-start md:self-auto transition-colors"
+                className="text-sm font-medium text-ink hover:text-brand border-b border-hairline-strong hover:border-brand pb-0.5 transition-colors"
               >
                 Request a tailored quote →
               </Link>
@@ -382,8 +382,8 @@ export default function SubsidiariesInteractiveRow() {
         {/* PRODUCTS & SOLUTIONS */}
         <section className="py-16 md:py-24">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-              <div className="max-w-2xl">
+            <div className="flex flex-col items-center text-center gap-5 mb-12">
+              <div className="max-w-3xl mx-auto">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-2.5">
                   Products &amp; Offerings
                 </p>
@@ -396,7 +396,7 @@ export default function SubsidiariesInteractiveRow() {
                   href={selected.websiteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm font-semibold text-brand hover:underline self-start md:self-auto"
+                  className="text-sm font-semibold text-brand hover:underline"
                 >
                   Visit {selected.websiteLabel} ↗
                 </a>

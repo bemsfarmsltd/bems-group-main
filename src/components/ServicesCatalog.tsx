@@ -170,7 +170,7 @@ export default function ServicesCatalog() {
       {/* 4-Stage Conglomerate Delivery Process */}
       <section className="py-16 md:py-24 bg-surface border-y border-hairline">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-2xl mb-12">
+          <div className="max-w-3xl mx-auto text-center mb-12">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               How We Deliver
             </p>

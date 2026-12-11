@@ -18,7 +18,7 @@ export default function TestimonialsPage() {
       <main className="flex-grow pt-24">
         <section className="pt-8 pb-12 md:pt-12 md:pb-16">
           <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-            <nav className="flex items-center gap-2 text-xs text-ink-muted mb-5">
+            <nav className="flex items-center justify-center gap-2 text-xs text-ink-muted mb-5">
               <Link href="/" className="hover:text-brand transition-colors">
                 Home
               </Link>
@@ -26,7 +26,7 @@ export default function TestimonialsPage() {
               <span className="text-ink font-medium">Testimonials</span>
             </nav>
 
-            <div className="max-w-3xl">
+            <div className="max-w-3xl mx-auto text-center">
               <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
                 Client &amp; Partner Voices
               </p>

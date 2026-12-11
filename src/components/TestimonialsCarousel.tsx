@@ -21,8 +21,8 @@ export default function TestimonialsCarousel() {
   return (
     <section className="py-20 md:py-28">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
+        <Reveal className="flex flex-col items-center text-center gap-5 mb-12">
+          <div className="max-w-3xl mx-auto">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Client &amp; Partner Voices
             </p>

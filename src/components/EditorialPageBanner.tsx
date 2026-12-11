@@ -52,7 +52,7 @@ export default function EditorialPageBanner({
       </div>
 
       <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <nav className="flex items-center gap-2 text-xs text-white/60 mb-6">
+        <nav className="flex items-center justify-center gap-2 text-xs text-white/60 mb-6">
           <Link href="/" className="hover:text-[#FF8A4C] transition-colors">
             Home
           </Link>
@@ -60,14 +60,14 @@ export default function EditorialPageBanner({
           <span className="text-white font-medium">{breadcrumb}</span>
         </nav>
 
-        <div className="max-w-4xl">
+        <div className="max-w-4xl mx-auto text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF7A33] mb-3">
             {eyebrow}
           </p>
           <h1 className="editorial-h1 text-[42px] sm:text-[60px] text-[#F5F4F0] mb-5">
             {title}
           </h1>
-          <p className="text-[16px] sm:text-[18.5px] text-white/75 leading-[1.6] max-w-3xl">
+          <p className="text-[16px] sm:text-[18.5px] text-white/75 leading-[1.6] max-w-3xl mx-auto">
             {description}
           </p>
         </div>

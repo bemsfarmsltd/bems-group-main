@@ -17,7 +17,7 @@ export default function ContactPage() {
       <Navbar />
       <main className="flex-grow pt-24 pb-24">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pt-8 md:pt-12">
-          <nav className="flex items-center gap-2 text-xs text-ink-muted mb-6">
+          <nav className="flex items-center justify-center gap-2 text-xs text-ink-muted mb-6">
             <Link href="/" className="hover:text-brand transition-colors">
               Home
             </Link>
@@ -25,24 +25,25 @@ export default function ContactPage() {
             <span className="text-ink font-medium">Contact us</span>
           </nav>
 
+          {/* Centered Editorial Page Header */}
+          <div className="max-w-3xl mx-auto text-center mb-12 md:mb-14">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+              Get In Touch
+            </p>
+            <h1 className="editorial-h1 text-[42px] sm:text-[56px] text-ink mb-4">
+              Tell us about your{" "}
+              <span className="italic text-brand">project.</span>
+            </h1>
+            <p className="text-[15.5px] sm:text-[17px] text-ink-secondary leading-relaxed">
+              Reach out for a tailored proposal, enterprise partnership, or direct
+              connection with any of our ten operating subsidiaries.
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* Left Split Info (matching Framer's editorial Contact split) */}
             <div className="lg:col-span-5 space-y-8">
-              <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
-                  Get In Touch
-                </p>
-                <h1 className="editorial-h1 text-[42px] sm:text-[56px] text-ink mb-4">
-                  Tell us about your{" "}
-                  <span className="italic text-brand">project.</span>
-                </h1>
-                <p className="text-[15.5px] text-ink-secondary leading-relaxed">
-                  Reach out for a tailored proposal, enterprise partnership, or direct
-                  connection with any of our ten operating subsidiaries.
-                </p>
-              </div>
-
-              <div className="space-y-5 pt-6 border-t border-hairline text-sm">
+              <div className="space-y-5 text-sm">
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted mb-1">
                     Email

@@ -96,8 +96,8 @@ export default function StickyEcosystemStack() {
       <TopoNetworkBackdrop variant="ecosystem" />
       <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
-          <div className="max-w-2xl">
+        <Reveal className="flex flex-col items-center text-center gap-6 mb-14">
+          <div className="max-w-3xl mx-auto">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Our Ecosystem &middot; 10 Operating Companies
             </p>
@@ -109,7 +109,7 @@ export default function StickyEcosystemStack() {
               sector while sharing BEMS GROUP’s standard of innovation and execution.
             </p>
           </div>
-          <Link href="/subsidiaries" className="btn-primary self-start md:self-auto">
+          <Link href="/subsidiaries" className="btn-primary">
             <span>Open interactive directory</span>
             <span>→</span>
           </Link>

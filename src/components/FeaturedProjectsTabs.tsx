@@ -35,8 +35,8 @@ export default function FeaturedProjectsTabs() {
   return (
     <section className="py-20 md:py-28">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-        <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-          <div>
+        <Reveal className="flex flex-col items-center text-center gap-5 mb-10">
+          <div className="max-w-3xl mx-auto">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Selected Portfolio
             </p>
@@ -46,7 +46,7 @@ export default function FeaturedProjectsTabs() {
           </div>
           <Link
             href="/projects"
-            className="text-sm font-medium text-ink hover:text-brand border-b border-hairline-strong hover:border-brand pb-0.5 inline-flex items-center gap-1.5 transition-colors self-start md:self-auto"
+            className="text-sm font-medium text-ink hover:text-brand border-b border-hairline-strong hover:border-brand pb-0.5 inline-flex items-center gap-1.5 transition-colors"
           >
             <span>View all projects</span>
             <span>→</span>
