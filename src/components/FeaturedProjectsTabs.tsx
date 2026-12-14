@@ -176,8 +176,9 @@ export default function FeaturedProjectsTabs() {
                 src={current.image}
                 alt={current.title}
                 fill
-                sizes="(max-width: 1024px) 100vw, 680px"
-                className="object-cover"
+                unoptimized
+                sizes="(max-width: 1024px) 100vw, 760px"
+                className="object-cover object-center"
               />
               <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
                 <span className="px-3 py-1 rounded-lg bg-black/65 backdrop-blur-md text-[11px] font-semibold text-white border border-white/15">

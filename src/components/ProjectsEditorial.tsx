@@ -66,18 +66,19 @@ export default function ProjectsEditorial() {
             >
               {/* Fluted Photo Column */}
               <div
-                className={`lg:col-span-5 fluted-backdrop p-5 sm:p-6 flex items-center justify-center min-h-[300px] ${
+                className={`lg:col-span-5 fluted-backdrop p-5 sm:p-7 flex items-center justify-center min-h-[320px] ${
                   idx % 2 === 1 ? "lg:order-2" : ""
                 }`}
               >
                 <div className="fluted-glass-overlay" />
-                <div className="relative z-10 w-full h-full min-h-[280px] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl">
+                <div className="relative z-10 w-full aspect-[4/3] lg:aspect-square max-h-[440px] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl bg-[#141416]">
                   <Image
                     src={study.image}
                     alt={study.title}
                     fill
-                    sizes="(max-width: 1024px) 100vw, 500px"
-                    className="object-cover"
+                    unoptimized
+                    sizes="(max-width: 1024px) 100vw, 680px"
+                    className="object-cover object-center"
                   />
                   <div className="absolute top-4 left-4 right-4 flex items-center justify-between">
                     <span className="px-3 py-1 rounded-full bg-black/65 backdrop-blur-md text-[10px] font-semibold uppercase tracking-wider text-white border border-white/15">

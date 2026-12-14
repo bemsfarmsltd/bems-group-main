@@ -91,8 +91,9 @@ export default function FlagshipPlatformsStrip() {
                         src={item.image as string}
                         alt={item.name}
                         fill
-                        sizes="(max-width: 768px) 100vw, 380px"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        unoptimized
+                        sizes="(max-width: 768px) 100vw, 480px"
+                        className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                       />
                     </div>
                   )}
