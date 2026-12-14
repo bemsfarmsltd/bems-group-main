@@ -33,7 +33,7 @@ export default function SubsidiaryMarquee() {
           href="/subsidiaries"
           className="text-xs font-semibold text-brand hover:underline"
         >
-          Explore all 10 subsidiaries →
+          Explore all {SUBSIDIARIES.length} subsidiaries →
         </Link>
       </div>
 

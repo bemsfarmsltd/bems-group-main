@@ -14,6 +14,7 @@ export interface SubsidiaryServiceItem {
 
 export type SubsidiarySector =
   | "Technology & ICT"
+  | "GovTech & Public Revenue"
   | "Education & Training"
   | "Energy & Oil/Gas"
   | "Media & Audio"
@@ -61,6 +62,7 @@ export interface Subsidiary {
 
 export const SUBSIDIARY_SECTORS: SubsidiarySector[] = [
   "Technology & ICT",
+  "GovTech & Public Revenue",
   "Education & Training",
   "Energy & Oil/Gas",
   "Media & Audio",
@@ -79,11 +81,6 @@ const BEMSSOFT_PRODUCTS: FlagshipProduct[] = [
     logo: "/logos/educlouds.png",
     websiteUrl: "https://educlouds.app",
     websiteLabel: "educlouds.app",
-  },
-  {
-    name: "SmartAirs",
-    category: "Environmental IoT",
-    description: "Air quality management system for healthier indoor and urban spaces.",
   },
   {
     name: "Event Ease",
@@ -131,7 +128,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     navSubtitle: "Software, AI & Digital Platforms",
     tagline: "Evolve! Create!! Thrive!!! — Advanced Technology & Digital Innovation",
     summary:
-      "Premier technology arm delivering custom software, web & mobile apps, AI, cloud solutions, and flagship digital platforms including EduClouds, SmartAirs, and BemsPay.",
+      "Premier technology arm delivering custom software, web & mobile apps, AI, cloud solutions, and flagship digital platforms including EduClouds, Event Ease, and BemsPay.",
     paragraphs: [
       "BemsSoft Hub Limited is a premier technology company within BEMS GROUP, specializing in advanced technology solutions and digital innovation. Our expertise spans across custom software development, web and mobile app creation, business automation, and comprehensive IT consulting services. We are committed to helping organizations of all sizes leverage technology to streamline operations, enhance user experience, and drive digital transformation.",
       "At BemsSoft Hub, we integrate cutting-edge advancements in artificial intelligence, machine learning, cloud solutions, and data analytics to provide scalable and effective solutions. Our focus on innovation allows us to build tailored applications and platforms that address specific business challenges, enabling clients to achieve efficiency and remain competitive in a dynamic market.",
@@ -185,6 +182,118 @@ export const SUBSIDIARIES: Subsidiary[] = [
     logoOrientation: "wide",
     websiteUrl: "https://bemssoft.com",
     websiteLabel: "bemssoft.com",
+    heroImage:
+      "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&q=85",
+    relatedServiceId: "technology",
+    relatedServiceLabel: "Technology Solutions",
+  },
+  {
+    slug: "smartairs-gov",
+    name: "SmartAIRS Gov Technologies Ltd",
+    shortName: "SmartAIRS",
+    badgeText: "SA",
+    sector: "GovTech & Public Revenue",
+    navSubtitle: "Digital Tax & IGR Systems",
+    tagline: "Smart Tax & Revenue Management Systems — Powering State IGR Across Nigeria",
+    summary:
+      "GovTech subsidiary delivering digital Internally Generated Revenue (IGR) collection, optimization, and management via the SmartIRS platform across Nigerian states including Edo (Smarteirs), Abia (SmartAirs), and Imo (SmartIIRS).",
+    paragraphs: [
+      "SmartAIRS Gov Technologies Ltd is BEMS GROUP's dedicated GovTech and public revenue infrastructure subsidiary, eliminating revenue leakages caused by manual cash handling, paper receipts, and fragmented collection accounts for national and sub-national governments across Nigeria.",
+      "Powered by the SmartIRS platform (www.smartairs.tax), SmartAIRS operates localized state revenue rails — including Smarteirs (live in Edo State), SmartAirs (built for the Abia State Internal Revenue Service), and SmartIIRS (deployed in Imo State) — serving over 1.1 million taxpayers and processing more than ₦180M+ in platform revenue since March 2024.",
+      "Connecting Ministries, Departments, and Agencies (MDAs), commercial banks (Access Bank, Signature Bank), payment switches (Interswitch, Hydrogen, Blusalt), and taxpayers across web portals, mobile apps, USSD, POS terminals, and 10,000+ deployed NFC cards, SmartAIRS gives governments end-to-end fiscal visibility while making compliance effortless for citizens and businesses.",
+    ],
+    capabilities: [
+      "State Internally Generated Revenue (IGR) Collection",
+      "SmartIRS Portal, Mobile App & USSD Remittance",
+      "POS Terminal & Wrapper SDK Banking Integrations",
+      "SmartTrip Connect & NFC Tap-and-Pay Transit",
+      "NIN/BVN Verification & Tax Clearance Certificates (TCC)",
+      "MDA Revenue Reconciliation & TSA Integration",
+    ],
+    servicesRendered: [
+      {
+        title: "Digital State IGR Collection & Optimization",
+        description:
+          "Centralized B2G, B2C, and B2B revenue collection eliminating cash leakages and reconciling directly across MDAs and LGAs.",
+      },
+      {
+        title: "Multi-Channel Tax Filing & Payment",
+        description:
+          "Accessible remittance for citizens and corporate entities across web portals, mobile apps, USSD, and authorized local agents.",
+      },
+      {
+        title: "Payment Switch & Terminal Integration",
+        description:
+          "Certified integrations with Access Bank, Signature Bank terminals, Interswitch, Hydrogen, and Blusalt backed by the SmartIRS Wrapper SDK.",
+      },
+      {
+        title: "Transport & Mobility Levy Automation",
+        description:
+          "SmartTrip Connect transit collection live in Edo State with 10,000+ NFC Tap-and-Pay cards deployed for daily bus and transport levies.",
+      },
+      {
+        title: "Identity & Tax Clearance Verification",
+        description:
+          "Seamless NIN and BVN taxpayer onboarding alongside instant digital receipts and verifiable Tax Clearance Certificates (TCC).",
+      },
+      {
+        title: "Municipal & Sector Levy Digitization",
+        description:
+          "Specialized billing and enforcement tools, including the EWAMAC waste management revenue system deployed in Imo State.",
+      },
+    ],
+    products: [
+      {
+        name: "SmartIRS Core Platform",
+        category: "GovTech Revenue OS",
+        description:
+          "Unified digital tax and IGR infrastructure powering state platforms including Smarteirs (Edo), SmartAirs (Abia), and SmartIIRS (Imo).",
+        logo: "/logos/smartairs.png",
+        websiteUrl: "https://www.smartairs.tax",
+        websiteLabel: "www.smartairs.tax",
+      },
+      {
+        name: "SmartIRS Terminal & Wrapper SDK",
+        category: "POS & Banking Rail",
+        description:
+          "POS collection hardware and developer Wrapper SDK integrated with Signature Bank, Access Bank, Interswitch, Hydrogen, and Blusalt.",
+      },
+      {
+        name: "SmartTrip Connect & NFC Cards",
+        category: "Transport IGR",
+        description:
+          "Contactless NFC bus and transport levy collection system live in Edo State with 10,000+ cards deployed.",
+      },
+      {
+        name: "EWAMAC Waste Revenue System",
+        category: "Municipal Levies",
+        description:
+          "Digital waste management assessment, billing, and collection suite deployed in Imo State.",
+      },
+    ],
+    flagshipProducts: [
+      {
+        name: "SmartIRS Core Platform",
+        category: "GovTech Revenue OS",
+        description:
+          "Digital IGR collection, tax calculation, NIN/BVN verification, TCC issuance, and TSA reconciliation operating across Nigerian states.",
+        logo: "/logos/smartairs.png",
+        websiteUrl: "https://www.smartairs.tax",
+        websiteLabel: "www.smartairs.tax",
+      },
+      {
+        name: "SmartTrip Connect & NFC Cards",
+        category: "Transport IGR",
+        description:
+          "Contactless transit levy collection operational in Edo State with 10,000+ NFC Tap-and-Pay cards deployed.",
+      },
+    ],
+    colorClass: "from-emerald-950 to-slate-900",
+    iconType: "text-bs",
+    logo: "/logos/smartairs.png",
+    logoOrientation: "wide",
+    websiteUrl: "https://www.smartairs.tax",
+    websiteLabel: "www.smartairs.tax",
     heroImage: "/project_smartairs.png",
     relatedServiceId: "technology",
     relatedServiceLabel: "Technology Solutions",

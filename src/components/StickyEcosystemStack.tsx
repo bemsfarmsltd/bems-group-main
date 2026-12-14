@@ -99,13 +99,13 @@ export default function StickyEcosystemStack() {
         <Reveal className="flex flex-col items-center text-center gap-6 mb-14">
           <div className="max-w-3xl mx-auto">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
-              Our Ecosystem &middot; 10 Operating Companies
+              Our Ecosystem &middot; {SUBSIDIARIES.length} Operating Companies
             </p>
             <h2 className="editorial-h2 text-[36px] sm:text-[52px] text-ink">
               A family of specialized industry leaders.
             </h2>
             <p className="text-base text-ink-secondary mt-4 leading-relaxed">
-              Scroll through our ten operating subsidiaries—each engineered to lead its
+              Scroll through our eleven operating subsidiaries—each engineered to lead its
               sector while sharing BEMS GROUP’s standard of innovation and execution.
             </p>
           </div>
@@ -163,7 +163,7 @@ export default function StickyEcosystemStack() {
                           {sub.sector}
                         </span>
                         <span className="px-2.5 py-1 rounded-full bg-brand text-white text-[11px] font-bold tabular-nums">
-                          {String(idx + 1).padStart(2, "0")} / 10
+                          {String(idx + 1).padStart(2, "0")} / {SUBSIDIARIES.length}
                         </span>
                       </div>
 

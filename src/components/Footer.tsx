@@ -26,7 +26,7 @@ export default function Footer() {
             </Link>
             <p className="text-sm text-ink-secondary leading-relaxed max-w-xs">
               An indigenous, technology-driven African conglomerate founded in 2004,
-              delivering sustainable innovation across 10 specialized subsidiaries.
+              delivering sustainable innovation across 11 specialized subsidiaries.
             </p>
             <div className="flex items-center gap-2 pt-1">
               {[
@@ -154,8 +154,16 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link
+                  href="/subsidiaries?company=smartairs-gov"
+                  className="hover:text-brand transition-colors"
+                >
+                  SmartAIRS Gov
+                </Link>
+              </li>
+              <li>
                 <Link href="/subsidiaries" className="text-brand font-medium hover:underline">
-                  All 10 companies →
+                  All 11 companies →
                 </Link>
               </li>
             </ul>

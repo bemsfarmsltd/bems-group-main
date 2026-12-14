@@ -30,7 +30,7 @@ const HERO_SCENES = [
 
 const GROUP_METRICS = [
   { value: "2004", label: "Founded in Nigeria" },
-  { value: "10", label: "Operating Subsidiaries" },
+  { value: "11", label: "Operating Subsidiaries" },
   { value: "300+", label: "Projects Delivered" },
   { value: "500+", label: "Satisfied Clients" },
   { value: "5", label: "Industry Awards" },
@@ -167,7 +167,7 @@ export default function HeroEditorial() {
               href="/subsidiaries"
               className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
             >
-              <span>View 10 subsidiaries</span>
+              <span>View 11 subsidiaries</span>
             </Link>
           </div>
 

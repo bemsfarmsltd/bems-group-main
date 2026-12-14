@@ -36,7 +36,7 @@ export default function ContactPage() {
             </h1>
             <p className="text-[15.5px] sm:text-[17px] text-ink-secondary leading-relaxed">
               Reach out for a tailored proposal, enterprise partnership, or direct
-              connection with any of our ten operating subsidiaries.
+              connection with any of our eleven operating subsidiaries.
             </p>
           </div>
 

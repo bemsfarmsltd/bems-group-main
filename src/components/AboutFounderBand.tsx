@@ -45,7 +45,7 @@ export default function AboutFounderBand() {
                     Africa.
                   </p>
                   <p>
-                    Today, our dedicated teams operate across 10 specialized subsidiaries—from
+                    Today, our dedicated teams operate across 11 specialized subsidiaries—from
                     custom software, AI education, and telecommunications to sustainable
                     agribusiness, civil engineering, energy distribution, and logistics.
                   </p>

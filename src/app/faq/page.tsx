@@ -34,7 +34,7 @@ export default function FaqPage() {
               <span className="italic text-brand">questions.</span>
             </h1>
             <p className="text-[16px] sm:text-[18px] text-ink-secondary leading-relaxed">
-              Everything you need to know about partnering with BEMS GROUP and our ten
+              Everything you need to know about partnering with BEMS GROUP and our eleven
               operating subsidiaries.
             </p>
           </div>

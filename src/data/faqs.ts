@@ -25,7 +25,7 @@ export const FAQS: FaqItem[] = [
     id: "industries-served",
     question: "What industries does BEMS GROUP serve?",
     answer:
-      "We specialize in multiple sectors, including Information and Communication Technology (ICT), Construction, Agribusiness, Real Estate, Oil & Gas, Logistics & Supply Chain, Media Production, Fashion & Events, and Consultancy Services. Our versatile expertise across 10 operating subsidiaries allows us to meet the diverse needs of individuals, enterprises, and public institutions.",
+      "We specialize in multiple sectors, including Information and Communication Technology (ICT), GovTech & Public Revenue, Construction, Agribusiness, Real Estate, Oil & Gas, Logistics & Supply Chain, Media Production, Fashion & Events, and Consultancy Services. Our versatile expertise across 11 operating subsidiaries allows us to meet the diverse needs of individuals, enterprises, and public institutions.",
     category: "Company & Sectors",
     ctaLabel: "Explore Our Subsidiaries",
     ctaHref: "/subsidiaries",

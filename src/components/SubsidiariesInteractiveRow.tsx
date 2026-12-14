@@ -61,7 +61,7 @@ export default function SubsidiariesInteractiveRow() {
 
   return (
     <>
-      {/* ── STICKY HORIZONTAL 10-SUBSIDIARY SELECTOR ROW ────────────── */}
+      {/* ── STICKY HORIZONTAL 11-SUBSIDIARY SELECTOR ROW ────────────── */}
       <div className="sticky top-16 z-30 bg-page/95 backdrop-blur-md border-y border-hairline shadow-xs">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
           <div className="flex items-center justify-between gap-4 mb-2.5">
@@ -76,7 +76,7 @@ export default function SubsidiariesInteractiveRow() {
           <div
             role="tablist"
             aria-label="BEMS GROUP Subsidiaries"
-            className="relative flex xl:grid xl:grid-cols-10 gap-2 overflow-x-auto scrollbar-hide pb-2"
+            className="relative flex xl:grid xl:grid-cols-11 gap-2 overflow-x-auto scrollbar-hide pb-2"
           >
             {SUBSIDIARIES.map((sub, idx) => {
               const active = sub.slug === selected.slug;

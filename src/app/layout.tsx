@@ -21,7 +21,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "BEMS GROUP | Empowering Growth & Innovation Across Africa",
   description:
-    "Founded in 2004 by Dr. Pastra Arinze Etie, BEMS GROUP is an indigenous, technology-driven African conglomerate operating 10 subsidiaries across ICT, Construction, Agribusiness, Energy, Logistics, Real Estate, Education, and Media.",
+    "Founded in 2004 by Dr. Pastra Arinze Etie, BEMS GROUP is an indigenous, technology-driven African conglomerate operating 11 subsidiaries across ICT, GovTech, Construction, Agribusiness, Energy, Logistics, Real Estate, Education, and Media.",
 };
 
 const themeInitScript = `

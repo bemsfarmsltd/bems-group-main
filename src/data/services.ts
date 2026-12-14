@@ -41,7 +41,8 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "BemsSoft Hub Ltd",
     subsidiarySlug: "bemssoft-hub",
-    previewImage: "/project_smartairs.png",
+    previewImage:
+      "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=85",
   },
   {
     id: "institute",

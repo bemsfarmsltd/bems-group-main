@@ -11,12 +11,12 @@ import JourneyTimeline from "@/components/JourneyTimeline";
 export const metadata: Metadata = {
   title: "About Us | BEMS GROUP – Founded 2004",
   description:
-    "Founded in 2004 by Dr. Pastra Arinze Etie, BEMS GROUP is an indigenous, results-focused African conglomerate driving innovation across 10 subsidiaries.",
+    "Founded in 2004 by Dr. Pastra Arinze Etie, BEMS GROUP is an indigenous, results-focused African conglomerate driving innovation across 11 subsidiaries.",
 };
 
 const STATS = [
   { value: "2004", label: "Founded in Nigeria" },
-  { value: "10", label: "Operating Subsidiaries" },
+  { value: "11", label: "Operating Subsidiaries" },
   { value: "300+", label: "Successful Projects" },
   { value: "500+", label: "Satisfied Clients" },
 ];
@@ -102,12 +102,12 @@ const TIMELINE = [
   {
     year: "2020",
     title: "Conglomerate Growth",
-    desc: "Consolidated 10 operating subsidiaries spanning ICT, Energy, Agribusiness, Media, Fashion, and Logistics.",
+    desc: "Consolidated 10 operating subsidiaries and expanded into GovTech public revenue systems spanning ICT, Energy, Agribusiness, Media, Fashion, and Logistics.",
   },
   {
     year: "2025+",
     title: "Pan-African Future",
-    desc: "Scaling proprietary platforms like EduClouds, PetroSwift, and SmartAirs across Africa and beyond.",
+    desc: "Scaling proprietary platforms like EduClouds, PetroSwift, and SmartAIRS across Africa and beyond.",
   },
 ];
 
@@ -125,7 +125,7 @@ export default function AboutPage() {
               <span className="italic text-[#FF7A33]">Two decades</span> of impact.
             </>
           }
-          description="Founded in 2004 by Dr. Pastra Arinze Etie as Bems Network Ltd, The BEMS Group has grown into an indigenous, results-focused African conglomerate blending digital expertise with hands-on project execution across ten specialized subsidiaries."
+          description="Founded in 2004 by Dr. Pastra Arinze Etie as Bems Network Ltd, The BEMS Group has grown into an indigenous, results-focused African conglomerate blending digital expertise with hands-on project execution across eleven specialized subsidiaries."
         >
           {/* 4-Stat Editorial Bar */}
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">

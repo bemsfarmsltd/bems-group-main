@@ -8,7 +8,7 @@ import EditorialPageBanner from "@/components/EditorialPageBanner";
 export const metadata: Metadata = {
   title: "Our Subsidiaries | BEMS GROUP",
   description:
-    "Explore all 10 specialized subsidiaries of BEMS GROUP—each with its overview, services rendered, products, and official website.",
+    "Explore all 11 specialized subsidiaries of BEMS GROUP—each with its overview, services rendered, products, and official website.",
 };
 
 export default function SubsidiariesPage() {
@@ -21,7 +21,7 @@ export default function SubsidiariesPage() {
           eyebrow="BEMS GROUP Ecosystem"
           title={
             <>
-              Ten subsidiaries.{" "}
+              Eleven subsidiaries.{" "}
               <span className="italic text-[#FF7A33]">One shared vision.</span>
             </>
           }

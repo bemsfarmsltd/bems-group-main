@@ -44,7 +44,7 @@ export default function HomeCtaBanner() {
                   <span className="italic text-[#FF7A33]">together?</span>
                 </h2>
                 <p className="text-[15.5px] text-white/75 leading-relaxed max-w-xl mb-8">
-                  Partner with BEMS GROUP and our ten operating subsidiaries to deliver
+                  Partner with BEMS GROUP and our eleven operating subsidiaries to deliver
                   technology-driven, sustainable solutions for enterprises, institutions,
                   and communities across Africa.
                 </p>
@@ -81,7 +81,7 @@ export default function HomeCtaBanner() {
                     Pan-African Execution
                   </p>
                   <p className="editorial-serif text-xl text-white mt-0.5">
-                    10 Subsidiaries &middot; 12 Service Verticals
+                    11 Subsidiaries &middot; 12 Service Verticals
                   </p>
                   <p className="text-xs text-white/65 mt-1.5 leading-relaxed">
                     Coordinated enterprise delivery across ICT, Energy, Construction,
