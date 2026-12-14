@@ -63,16 +63,7 @@ export default function SubsidiariesInteractiveRow() {
     <>
       {/* ── STICKY HORIZONTAL 11-SUBSIDIARY SELECTOR ROW ────────────── */}
       <div className="sticky top-16 z-30 bg-page/95 backdrop-blur-md border-y border-hairline shadow-xs">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
-          <div className="flex items-center justify-between gap-4 mb-2.5">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-ink-muted">
-              Select Operating Company ({selectedIndex + 1} / {SUBSIDIARIES.length})
-            </p>
-            <p className="text-[11px] font-medium text-brand hidden sm:block">
-              Hover &amp; click any subsidiary to load its profile below
-            </p>
-          </div>
-
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3">
           <div
             role="tablist"
             aria-label="BEMS GROUP Subsidiaries"
