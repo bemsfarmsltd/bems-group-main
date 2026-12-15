@@ -90,12 +90,14 @@ const BEMSSOFT_PRODUCTS: FlagshipProduct[] = [
   {
     name: "247 Security",
     category: "Safety & Monitoring",
-    description: "Real-time security monitoring platform built for rapid situational awareness.",
+    description:
+      "Real-time surveillance, threat detection, reporting, and coordinated security monitoring platform (launched 2023).",
   },
   {
     name: "BemsPay",
-    category: "Fintech",
-    description: "Reliable online payment gateway enabling seamless digital transactions.",
+    category: "Fintech & IFMS",
+    description:
+      "Digital payment gateway and Intelligence Financial Management System enabling P2P, B2B, and government reconciliations.",
   },
   {
     name: "SalesPoint",
@@ -103,21 +105,22 @@ const BEMSSOFT_PRODUCTS: FlagshipProduct[] = [
     description: "Comprehensive sales tracking and point-of-sale (POS) management suite.",
   },
   {
-    name: "Omnipresent App",
-    category: "Future of Work",
-    description: "Remote work connectivity tool keeping distributed teams aligned and productive.",
+    name: "OmniPresence",
+    category: "Community & Church Tech",
+    description:
+      "Digital community and church management platform (launched 2021) uniting member management, events, ministries, and social fellowship.",
   },
   {
     name: "Swift Workflow",
     category: "Process Automation",
     description:
-      "Streamlined enterprise workflow automation and operational task orchestration engine.",
+      "Enterprise workflow and process automation system streamlining internal approvals, coordination, and execution speed (launched 2023).",
   },
   {
     name: "SchoolCloud",
     category: "EdTech Platform",
     description:
-      "Integrated academic records, e-learning, and campus administrative suite.",
+      "Unified digital school management platform (launched 2020) for student records, academic processes, payments, and campus communication.",
   },
 ];
 
@@ -126,7 +129,7 @@ const ZIBEMS_FLAGSHIP: FlagshipProduct[] = [
     name: "PetroSwift",
     category: "Digital Energy Platform",
     description:
-      "Seamless fuel and energy ordering app with flexible payment options, transparent pricing, account management, and live delivery tracking.",
+      "Dedicated fuel station and energy ordering app (launched 2022) offering bulk procurement, pump/inventory tracking, flexible payments, and live delivery monitoring.",
   },
 ];
 
@@ -138,13 +141,13 @@ export const SUBSIDIARIES: Subsidiary[] = [
     badgeText: "BS",
     sector: "Technology & ICT",
     navSubtitle: "Software, AI & Digital Platforms",
-    tagline: "Evolve! Create!! Thrive!!! — Advanced Technology & Digital Innovation",
+    tagline: "Evolve! Create!! Succeed!!! — Enterprise Software & Digital Systems",
     summary:
-      "Premier technology arm delivering custom software, web & mobile apps, AI, cloud solutions, and flagship digital platforms including EduClouds, Event Ease, and BemsPay.",
+      "Registered technology powerhouse (RC 7270518) delivering custom enterprise software, web & mobile apps, AI automation, and flagship platforms including EduClouds, SchoolCloud, BemsPay, OmniPresence, Swift, PetrolSwift, and 247 Security.",
     paragraphs: [
-      "BemsSoft Hub Limited is a premier technology company within BEMS GROUP, specializing in advanced technology solutions and digital innovation. Our expertise spans across custom software development, web and mobile app creation, business automation, and comprehensive IT consulting services. We are committed to helping organizations of all sizes leverage technology to streamline operations, enhance user experience, and drive digital transformation.",
-      "At BemsSoft Hub, we integrate cutting-edge advancements in artificial intelligence, machine learning, cloud solutions, and data analytics to provide scalable and effective solutions. Our focus on innovation allows us to build tailored applications and platforms that address specific business challenges, enabling clients to achieve efficiency and remain competitive in a dynamic market.",
-      "Our portfolio includes projects in fintech, education technology, security solutions, e-commerce platforms, and digital infrastructure, all crafted with the latest technologies to ensure reliability, security, and scalability. By fostering a culture of innovation and technical excellence, BemsSoft Hub Limited stands as a trusted partner in the digital evolution of businesses across industries.",
+      "BemsSoft Hub Ltd (RC 7270518, formally incorporated December 2023 after years of engineering under Bems Network Ltd) is BEMS GROUP's dedicated software and digital systems company, delivering scalable custom software, web and mobile applications, e-commerce platforms, and enterprise digital transformation consulting.",
+      "Our institutional portfolio includes developing a security application for the Nigerian Army Headquarters (Abuja), building the digital Revenue Management System for the Abia State Government, implementing the Digital Library System for Michael Okpara University of Agriculture (MOUAU), and deploying OmniPresence church management solutions for UK client Life Line Assembly Inc.",
+      "Operating across B2B systems architecture, fintech, EdTech, AI automation, and real-time monitoring, BemsSoft Hub powers proprietary platforms including EduClouds, SchoolCloud (2020), OmniPresence (2021), PetrolSwift (2022), Swift (2023), 247 Security (2023), and BemsPay.",
     ],
     capabilities: [
       "Custom Software Development",
@@ -408,21 +411,21 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "Zi-Bems Oil",
     badgeText: "ZIB",
     sector: "Energy & Oil/Gas",
-    navSubtitle: "Oil, Gas & PetroSwift Platform",
-    tagline: "Reliable, Technology-Driven Energy Solutions",
+    navSubtitle: "Petroleum Supply, Bulk Procurement & PetroSwift",
+    tagline: "Petroleum Supply, Bulk Fuel Procurement & Digital Logistics Tracking",
     summary:
-      "Core oil and gas subsidiary delivering reliable individual and commercial energy supply, powered by the PetroSwift digital ordering and tracking platform.",
+      "Registered petroleum and energy services subsidiary (RC 1853071) delivering bulk fuel procurement, commercial and retail petroleum distribution, and digital order tracking via PetroSwift.",
     paragraphs: [
-      "Zi-Bems Oil & Gas Limited is a core subsidiary of BEMS GROUP, providing reliable, efficient, and technology-driven energy solutions across the oil and gas sector. With a focus on convenience, accessibility, and exceptional service quality, Zi-Bems stands out as a trusted provider committed to meeting diverse energy needs in today's rapidly evolving market.",
-      "In line with our commitment to innovation, Zi-Bems Oil & Gas Limited has developed PetroSwift, an advanced digital platform that integrates seamlessly with our services. Through PetroSwift, clients and partners can access fuel and energy products with ease, benefiting from flexible payment options, transparent pricing, and reliable delivery tracking. This app brings unmatched convenience by allowing users to make orders, manage accounts, and receive support all in one intuitive interface.",
-      "Our team is dedicated to maintaining high standards of quality and reliability at every step, from procurement and distribution to customer support. Zi-Bems Oil & Gas Limited is here to meet both individual and commercial energy requirements with efficiency, ensuring complete satisfaction in every transaction.",
+      "Zi-Bems Oil Ltd (RC 1853071, incorporated October 2021) is BEMS GROUP's dedicated petroleum and energy services subsidiary, providing dependable petroleum supply, bulk fuel procurement, and commercial logistics across Nigeria.",
+      "Through our dedicated digital logistics and energy management platform PetroSwift, commercial fleets, filling stations, and individual clients benefit from streamlined order management, inventory and pump tracking, flexible payment options, and real-time delivery monitoring.",
+      "From wholesale industrial bulk fuel fulfillment to station-level automation and safety compliance, Zi-Bems combines physical energy logistics with software visibility to guarantee reliability on every transaction.",
     ],
     capabilities: [
-      "Commercial & Individual Energy Supply",
-      "Fuel Procurement & Distribution",
-      "PetroSwift Digital Fuel Ordering",
-      "Transparent Pricing & Flexible Payments",
-      "Real-Time Delivery Tracking",
+      "Petroleum Supply & Commercial Distribution",
+      "Bulk Fuel Procurement & Fleet Logistics",
+      "PetroSwift Digital Order & Delivery Tracking",
+      "Filling Station Inventory & Pump Monitoring",
+      "Transparent Pricing & Flexible Settlement",
       "Dedicated Energy Account Support",
     ],
     servicesRendered: [
@@ -577,10 +580,10 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "Studio Arella",
     badgeText: "SA",
     sector: "Media & Audio",
-    navSubtitle: "Podcast & Audio Production",
-    tagline: "Cutting-Edge Podcast Production & Sound Engineering",
+    navSubtitle: "Audio/Visual Production & Podcast Studio",
+    tagline: "Audio/Visual Production, Podcasting & Sound Engineering",
     summary:
-      "State-of-the-art podcast and audio studio offering end-to-end recording, sound engineering, editing, mixing, and distribution for creators and brands.",
+      "Media and production arm delivering audio/visual production, podcast recording, creative content development, sound engineering, mixing, and distribution for creators and brands.",
     paragraphs: [
       "Studio Arella is a cutting-edge podcast production studio under BEMS GROUP, dedicated to high-quality audio production and creative content creation. Specializing in both podcasting and sound engineering, Studio Arella offers a professional environment with advanced recording equipment and expert technical support, ensuring exceptional audio quality for every project.",
       "Our studio provides a seamless experience for individuals, brands, and businesses looking to share their stories, insights, and messages with the world. Whether you're an established podcaster or launching your first series, Studio Arella's services cover recording, editing, mixing, and distribution, tailored to help you connect authentically with your audience and create impactful audio content.",
@@ -668,10 +671,10 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "Bems Farms",
     badgeText: "BF",
     sector: "Agribusiness",
-    navSubtitle: "Sustainable Farming & Agri-R&D",
-    tagline: "Modern Sustainable Agriculture & Food Security",
+    navSubtitle: "Agriculture, Agro-Processing & Agri-R&D",
+    tagline: "...the land is the Lord's — Sustainable Farming, Agro-Processing & Food Security",
     summary:
-      "Modern agricultural venture advancing food security through precision crop production, humane livestock farming, eco-friendly practices, and agri-R&D.",
+      "Recognized agricultural subsidiary driving food security through precision crop production, agro-processing, humane livestock farming, supply chain distribution, and farm development.",
     paragraphs: [
       "Bems Farms, a subsidiary of the BEMS GROUP, is a modern agricultural venture dedicated to enhancing food security, promoting sustainable farming practices, and delivering high-quality agricultural products. Through a blend of innovation and traditional agricultural expertise, Bems Farms serves both local and international markets, advancing the agricultural industry with a strong focus on sustainability.",
       "Bems Farms specializes in crop production by cultivating a diverse range of crops using advanced farming techniques, including precision irrigation, soil management, and organic practices that maximize yield while preserving soil health. Additionally, livestock farming at Bems Farms ensures the highest standards of quality and safety, with animals raised in humane and optimal conditions to support a range of healthy livestock products.",
@@ -760,54 +763,53 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "BemsStraz",
     badgeText: "BSC",
     sector: "Construction & Real Estate",
-    navSubtitle: "Civil Engineering & Real Estate",
-    tagline: "Transforming Landscapes with Quality, Safety & Precision",
+    navSubtitle: "Design & Build Construction, Boreholes & Real Estate",
+    tagline: "Design & Build Construction, Water Systems & Facility Management",
     summary:
-      "Full-service construction and real estate company delivering modern commercial and residential buildings, large-scale civil engineering, and renovations.",
+      "Full-service civil and building construction company executing turnkey 'design and build' contracts, architectural approvals, renovations, facility management, and solar-powered borehole & water systems.",
     paragraphs: [
-      "BemsStraz Construction Ltd, a core subsidiary of BEMS GROUP, is a full-service construction and real estate company that specializes in delivering high-quality infrastructure, building projects, and innovative construction solutions across various sectors. Established on a foundation of excellence, integrity, and precision, BemsStraz Construction is committed to transforming landscapes, creating sustainable structures, and enhancing communities.",
-      "BemsStraz excels in constructing modern, sustainable commercial and residential buildings tailored to clients' visions. From design to final construction, we ensure every project meets the highest standards of quality, safety, and functionality, providing clients with spaces that combine aesthetic appeal with structural integrity. Our expertise extends to large-scale civil engineering projects, including roadways, bridges, and public infrastructure. BemsStraz Construction partners with government and private sector clients to deliver projects that serve communities, improve connectivity, and contribute to economic growth.",
-      "BemsStraz offers end-to-end project management and consultancy services, from the initial planning stages through to execution and completion. Our team ensures that projects are completed on time, within budget, and to the client's exact specifications, leveraging our extensive industry knowledge to optimize efficiency and quality.",
-      "We specialize in transformative renovation and remodeling services for commercial and residential properties, breathing new life into existing structures while preserving their functional and aesthetic integrity.",
+      "BemsStraz Construction Ltd is BEMS GROUP's building, civil engineering, and water infrastructure subsidiary, delivering complete 'design and build' contracts that unify architectural design, planning approval, renovation, and turnkey construction to shorten timelines and maximize cost efficiency.",
+      "With extensive field experience in solar-powered borehole drilling, water management systems, residential estates, commercial buildings, roadways, and public infrastructure, BemsStraz builds structures that pair aesthetic quality with enduring structural integrity.",
+      "Beyond construction completion, our team provides ongoing building maintenance, property remodeling, and full facility management solutions for institutional, commercial, and residential asset owners.",
     ],
     capabilities: [
-      "Sustainable Commercial & Residential Buildings",
-      "Roadways, Bridges & Civil Engineering",
-      "Government & Private Public Infrastructure",
-      "End-to-End Project Management & Consultancy",
-      "Structural Integrity & Safety Compliance",
-      "Commercial & Residential Renovation",
+      "Complete 'Design & Build' Contracts",
+      "Architectural Design & Planning Approvals",
+      "Solar-Powered Borehole Drilling & Water Systems",
+      "Commercial, Residential & Civil Construction",
+      "Building Maintenance & Facility Management",
+      "Property Renovation & Remodeling",
     ],
     servicesRendered: [
       {
-        title: "Residential & Commercial Construction",
+        title: "Turnkey 'Design & Build' Construction",
         description:
-          "Design-to-completion delivery of durable, aesthetically refined buildings tailored to client specs.",
+          "Integrated execution spanning architectural design, statutory approvals, procurement, and structural completion.",
       },
       {
-        title: "Civil Engineering & Public Infrastructure",
+        title: "Solar Boreholes & Water Management",
         description:
-          "Large-scale roadways, bridges, and community infrastructure executed with public and private partners.",
+          "Proven borehole drilling, clean water reticulation, and solar-powered pumping systems for communities and institutions.",
       },
       {
-        title: "Green Building & Eco-Friendly Solutions",
+        title: "Residential, Commercial & Civil Engineering",
         description:
-          "Sustainable construction techniques engineered to lower environmental impact and lifecycle costs.",
+          "Modern estates, corporate complexes, roadways, and public infrastructure built to exacting safety benchmarks.",
       },
       {
-        title: "Project Management & Site Supervision",
+        title: "Facility Management & Building Maintenance",
         description:
-          "Disciplined planning, cost control, and on-site quality assurance keeping projects on schedule.",
+          "Scheduled lifecycle building upkeep, systems maintenance, and operational property supervision.",
       },
       {
         title: "Renovation & Property Remodeling",
         description:
-          "Transformative upgrades that modernize existing structures while honoring structural integrity.",
+          "Transformative upgrades modernizing existing structures while honoring structural integrity.",
       },
       {
-        title: "Real Estate Development & Advisory",
+        title: "Project Management & Real Estate Advisory",
         description:
-          "Property investment planning, sales, leasing, valuation, and ongoing asset management.",
+          "Cost-disciplined project oversight, development feasibility, and asset advisory.",
       },
     ],
     products: [
@@ -850,10 +852,10 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "ICThub",
     badgeText: "ICT",
     sector: "Technology & ICT",
-    navSubtitle: "Sales, Procurement & Digital Store",
-    tagline: "One Stop Digital Store — Sales, Procurement & Supplies",
+    navSubtitle: "Int'l Procurement, Sales & Digital Store",
+    tagline: "One Stop Digital Store — Sales, International Procurement & Supplies",
     summary:
-      "Dedicated technology retail and procurement center supplying trusted laptops, tablets, computer components, networking equipment, and full setup and after-sales care.",
+      "International technology procurement and retail hub sourcing enterprise IT equipment, laptops, computer components, networking hardware, and bulk institutional supplies.",
     paragraphs: [
       "ICT Hub is a dedicated center within BEMS GROUP focused on the sales of high-quality computer accessories and tech peripherals. We provide a wide range of technology products, including laptops, tablets, computer components, networking equipment, and essential accessories like keyboards, mice, and storage devices. Our commitment is to meet the evolving tech needs of both individuals and businesses, offering trusted brands and ensuring superior quality, reliable service, and competitive pricing.",
       "At ICT Hub, we prioritize customer satisfaction and after-sales support, making it easy for clients to find the right products for both personal and professional use. From setup guidance to maintenance tips, ICT Hub offers a full-service experience to help clients leverage technology for efficiency and productivity.",

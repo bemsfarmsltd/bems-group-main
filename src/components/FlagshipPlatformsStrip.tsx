@@ -32,7 +32,7 @@ const PLATFORMS = [
     category: "GovTech & IGR Platform",
     subsidiary: "SmartAIRS Gov Technologies Ltd",
     description:
-      "Digital tax and Internally Generated Revenue (IGR) platform powering state collections across Edo (Smarteirs), Abia (SmartAirs), and Imo via web, USSD, POS terminals, and NFC cards.",
+      "Digital tax and Internally Generated Revenue (IGR) platform (SmartIRS) powering state collections across Edo (Smarteirs), Abia (SmartAirs), and Imo (SmartIIRS) via web, USSD, POS terminals, and NFC cards.",
     href: "/subsidiaries?company=smartairs-gov",
     externalUrl: "https://www.smartairs.tax",
     externalLabel: "smartairs.tax",
