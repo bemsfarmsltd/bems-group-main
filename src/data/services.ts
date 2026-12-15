@@ -121,7 +121,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "Zi-Bems Oil Ltd",
     subsidiarySlug: "zi-bems-oil",
-    previewImage: "/project_petroswift.png",
+    previewImage: "/images/petroleum-depot.jpg",
   },
   {
     id: "construction",
@@ -140,7 +140,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "BemsStraz Construction Ltd",
     subsidiarySlug: "bemsstraz-construction",
-    previewImage: "/project_housing.png",
+    previewImage: "/images/construction-site.jpg",
   },
   {
     id: "real-estate",
@@ -159,7 +159,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "BemsStraz Construction Ltd",
     subsidiarySlug: "bemsstraz-construction",
-    previewImage: "/project_green_city.png",
+    previewImage: "/images/urban-apartments.jpg",
   },
   {
     id: "agriculture",
@@ -178,7 +178,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "Bems Farms",
     subsidiarySlug: "bems-farms",
-    previewImage: "/project_farms.png",
+    previewImage: "/images/farm-cassava-maize.jpg",
   },
   {
     id: "logistics",

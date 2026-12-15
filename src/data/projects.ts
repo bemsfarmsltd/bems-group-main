@@ -42,7 +42,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "bemsstraz-construction",
     year: "2024",
     status: "Completed",
-    image: "/project_housing.png",
+    image: "/images/urban-apartments.jpg",
     summary:
       "Large-scale sustainable urban residential development combining structural resilience, modern architectural aesthetics, and cost-efficient green building methods.",
     challenge:
@@ -90,7 +90,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "bems-farms",
     year: "2024",
     status: "Ongoing",
-    image: "/project_farms.png",
+    image: "/images/farm-cassava-maize.jpg",
     summary:
       "Modern multi-crop agricultural expansion integrating precision irrigation, soil health research, humane livestock operations, and renewable farm infrastructure.",
     challenge:
@@ -114,7 +114,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "zi-bems-oil",
     year: "2024",
     status: "Active Platform",
-    image: "/project_petroswift.png",
+    image: "/images/petroleum-depot.jpg",
     summary:
       "End-to-end digital fuel procurement and delivery platform uniting transparent pricing, flexible payment workflows, and real-time order tracking.",
     challenge:
@@ -137,7 +137,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "bemsstraz-construction",
     year: "2025",
     status: "Ongoing",
-    image: "/project_green_city.png",
+    image: "/images/abuja-towers.jpg",
     summary:
       "Master-planned residential and mixed-use estate combining eco-conscious urban design, dependable utilities, and long-term property management.",
     challenge:

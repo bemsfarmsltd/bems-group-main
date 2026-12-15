@@ -25,7 +25,7 @@ const PLATFORMS = [
       "Intuitive fuel and energy ordering app offering flexible payment options, transparent pricing, account control, and live delivery tracking.",
     href: "/subsidiaries?company=zi-bems-oil",
     backdrop: "fluted-backdrop",
-    image: "/project_petroswift.png",
+    image: "/images/petroleum-depot.jpg",
   },
   {
     name: "SmartAIRS (SmartIRS)",

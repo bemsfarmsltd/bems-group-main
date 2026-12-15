@@ -66,8 +66,8 @@ export default function HomeCtaBanner() {
                 <div className="w-full max-w-sm rounded-[18px] bg-black/55 backdrop-blur-xl border border-white/15 p-5 shadow-2xl">
                   <div className="relative aspect-[16/10] w-full rounded-[12px] overflow-hidden border border-white/15 mb-4">
                     <Image
-                      src="/project_green_city.png"
-                      alt="BEMS GROUP Sustainable Infrastructure"
+                      src="/images/abuja-towers.jpg"
+                      alt="BEMS GROUP Infrastructure & Commercial Development"
                       fill
                       sizes="(max-width: 1024px) 100vw, 380px"
                       className="object-cover"
