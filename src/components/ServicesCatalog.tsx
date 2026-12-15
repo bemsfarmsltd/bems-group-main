@@ -105,7 +105,10 @@ export default function ServicesCatalog() {
               >
                 <div>
                   {/* Fluted Visual Header */}
-                  <div className="fluted-backdrop-slate rounded-[14px] h-44 p-3.5 mb-5">
+                  <Link
+                    href={`/services/${svc.id}`}
+                    className="block fluted-backdrop-slate rounded-[14px] h-44 p-3.5 mb-5"
+                  >
                     <div className="fluted-glass-overlay" />
                     <div className="relative z-10 w-full h-full rounded-[10px] overflow-hidden border border-white/20 shadow-lg">
                       <Image
@@ -119,14 +122,16 @@ export default function ServicesCatalog() {
                         {svc.code} / 12
                       </span>
                     </div>
-                  </div>
+                  </Link>
 
                   <div className="px-2">
                     <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-brand mb-1.5">
                       {svc.group}
                     </p>
                     <h2 className="editorial-serif text-[26px] text-ink leading-tight mb-2 group-hover:text-brand transition-colors">
-                      {svc.title}
+                      <Link href={`/services/${svc.id}`} className="hover:underline">
+                        {svc.title}
+                      </Link>
                     </h2>
                     <p className="text-sm text-ink-secondary leading-relaxed mb-4">
                       {svc.summary}
@@ -153,13 +158,12 @@ export default function ServicesCatalog() {
                   >
                     {svc.subsidiaryName}
                   </Link>
-                  <button
-                    type="button"
-                    onClick={() => setSelected(svc)}
-                    className="text-xs font-semibold text-brand hover:underline cursor-pointer flex-shrink-0"
+                  <Link
+                    href={`/services/${svc.id}`}
+                    className="text-xs font-semibold text-brand hover:underline flex-shrink-0"
                   >
                     View details →
-                  </button>
+                  </Link>
                 </div>
               </SpotlightCard>
             ))}

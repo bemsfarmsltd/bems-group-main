@@ -317,7 +317,7 @@ export default function Navbar() {
                               return (
                                 <li key={svc.id}>
                                   <Link
-                                    href={`/services#${svc.id}`}
+                                    href={`/services/${svc.id}`}
                                     onMouseEnter={() => setPreviewServiceId(svc.id)}
                                     onClick={closeAll}
                                     className={`block px-2.5 py-2 -mx-2.5 rounded-lg border-l-2 transition-all ${
@@ -372,7 +372,7 @@ export default function Navbar() {
                     </div>
                     <div className="pt-3 border-t border-hairline flex items-center justify-between text-xs">
                       <Link
-                        href={`/services#${activeService.id}`}
+                        href={`/services/${activeService.id}`}
                         onClick={closeAll}
                         className="font-semibold text-brand hover:underline"
                       >
@@ -449,7 +449,7 @@ export default function Navbar() {
                   {SERVICE_NAV_ITEMS.map((svc) => (
                     <Link
                       key={svc.id}
-                      href={`/services#${svc.id}`}
+                      href={`/services/${svc.id}`}
                       onClick={closeAll}
                       className="block py-1 text-sm text-ink-secondary hover:text-brand"
                     >

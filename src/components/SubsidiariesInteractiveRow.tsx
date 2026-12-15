@@ -311,7 +311,7 @@ export default function SubsidiariesInteractiveRow() {
                   <div className="col-span-2 pt-4 border-t border-hairline flex items-center justify-between text-xs">
                     <span className="text-ink-muted">Aligned Group Service</span>
                     <Link
-                      href={`/services#${selected.relatedServiceId}`}
+                      href={`/services/${selected.relatedServiceId}`}
                       className="font-semibold text-brand hover:underline"
                     >
                       {selected.relatedServiceLabel} →

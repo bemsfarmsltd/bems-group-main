@@ -91,22 +91,22 @@ export default function Footer() {
             </h4>
             <ul className="space-y-2.5 text-sm text-ink-secondary">
               <li>
-                <Link href="/services#technology" className="hover:text-brand transition-colors">
+                <Link href="/services/technology" className="hover:text-brand transition-colors">
                   Technology Solutions
                 </Link>
               </li>
               <li>
-                <Link href="/services#oil-gas" className="hover:text-brand transition-colors">
+                <Link href="/services/oil-gas" className="hover:text-brand transition-colors">
                   Oil &amp; Gas
                 </Link>
               </li>
               <li>
-                <Link href="/services#construction" className="hover:text-brand transition-colors">
+                <Link href="/services/construction" className="hover:text-brand transition-colors">
                   Construction
                 </Link>
               </li>
               <li>
-                <Link href="/services#agriculture" className="hover:text-brand transition-colors">
+                <Link href="/services/agriculture" className="hover:text-brand transition-colors">
                   Agribusiness
                 </Link>
               </li>

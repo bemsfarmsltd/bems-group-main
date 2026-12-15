@@ -245,7 +245,7 @@ export default function StickyEcosystemStack() {
                           </a>
                         ) : (
                           <Link
-                            href={`/services#${sub.relatedServiceId}`}
+                            href={`/services/${sub.relatedServiceId}`}
                             className="text-xs font-medium text-ink-muted hover:text-ink transition-colors"
                           >
                             {sub.relatedServiceLabel} →
