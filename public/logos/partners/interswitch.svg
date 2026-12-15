@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
-  <rect x="10" y="10" width="36" height="36" rx="9" fill="#00425F"/>
-  <path d="M19 23.5h15.5l-3.6-3.8M36 32.5H20.5l3.6 3.8" stroke="#EE312A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="38" cy="18" r="3" fill="#EE312A"/>
-  <text x="56" y="34" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.4" fill="#00425F">Interswitch</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 56" fill="none">
+  <!-- Stylized forward/upward human figure in Pomegranate Red (#EE312C) + Deep Navy (#08435F) wordmark -->
+  <circle cx="29" cy="14.5" r="4.2" fill="#EE312C"/>
+  <path d="M16 25.5c5.5-4.5 13-5.2 21-2.5 2.5.8 5 2 6.8 3.2-3-.5-6.2-.7-9.3-.1-1.5 5.2-2.6 11-2.2 16.5-1.9-4.5-3.4-9.8-5.1-13.8-4 1.6-7.6 4.8-11.2 8.2 1.2-4.6 3.1-8.5 6-11.5z" fill="#EE312C"/>
+  <text x="51" y="34.5" font-family="'Segoe UI', Inter, system-ui, -apple-system, sans-serif" font-size="21.5" font-weight="700" letter-spacing="-0.4" fill="#08435F">Interswitch</text>
 </svg>

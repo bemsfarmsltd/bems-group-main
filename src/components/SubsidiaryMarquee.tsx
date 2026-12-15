@@ -16,7 +16,7 @@ function PartnerTile({ partner }: { partner: PartnerBrand }) {
       {partner.logo ? (
         <div
           className={`relative ${
-            partner.logo.endsWith("educlouds.png") ? "w-14 h-12" : "w-36 h-10"
+            partner.logo.endsWith("educlouds.png") ? "w-14 h-12" : "w-36 h-11"
           }`}
         >
           <Image
