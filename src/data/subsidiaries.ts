@@ -928,7 +928,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     iconType: "text-ict",
     logo: "/logos/ict-hub.png",
     logoOrientation: "wide",
-    heroImage: "/images/ict-hub-workspace.jpg",
+    heroImage: "/images/computer-retail.jpg",
     relatedServiceId: "retail",
     relatedServiceLabel: "Retail Services",
   },

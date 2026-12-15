@@ -481,7 +481,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "The ICT Hub",
     subsidiarySlug: "the-ict-hub",
-    previewImage: "/images/ict-hub-workspace.jpg",
+    previewImage: "/images/ict-networking-rack.jpg",
   },
   {
     id: "fashion",
