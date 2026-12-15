@@ -21,7 +21,7 @@ export default function ProjectsPage() {
           eyebrow="Portfolio & Impact"
           title={
             <>
-              300+ projects{" "}
+              Proven projects{" "}
               <span className="italic text-[#FF7A33]">delivered</span> across Africa.
             </>
           }

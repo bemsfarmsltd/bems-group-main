@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 const STATS = [
   { value: "2004", label: "Founded in Nigeria" },
   { value: "11", label: "Operating Subsidiaries" },
-  { value: "300+", label: "Successful Projects" },
+  { value: "12", label: "Service Verticals" },
   { value: "500+", label: "Satisfied Clients" },
 ];
 

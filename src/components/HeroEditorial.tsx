@@ -34,7 +34,7 @@ const HERO_SCENES = [
 const GROUP_METRICS = [
   { value: "2004", label: "Founded in Nigeria" },
   { value: "11", label: "Operating Subsidiaries" },
-  { value: "300+", label: "Projects Delivered" },
+  { value: "12", label: "Service Verticals" },
   { value: "500+", label: "Satisfied Clients" },
   { value: "12+", label: "Awards & Honors", href: "/about#awards" },
 ];
