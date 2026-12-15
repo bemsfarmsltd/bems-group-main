@@ -36,7 +36,7 @@ const GROUP_METRICS = [
   { value: "11", label: "Operating Subsidiaries" },
   { value: "300+", label: "Projects Delivered" },
   { value: "500+", label: "Satisfied Clients" },
-  { value: "8+", label: "Awards & Honors" },
+  { value: "12+", label: "Awards & Honors", href: "/about#awards" },
 ];
 
 export default function HeroEditorial() {
@@ -256,16 +256,31 @@ export default function HeroEditorial() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
-            {GROUP_METRICS.map((m) => (
-              <div key={m.label} className="px-5 py-4 sm:py-5 text-left">
-                <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
-                  <AnimatedCounter value={m.value} />
-                </p>
-                <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
-                  {m.label}
-                </p>
-              </div>
-            ))}
+            {GROUP_METRICS.map((m) =>
+              m.href ? (
+                <Link
+                  key={m.label}
+                  href={m.href}
+                  className="px-5 py-4 sm:py-5 text-left hover:bg-white/5 transition-colors group"
+                >
+                  <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none group-hover:text-[#FF8A4C] transition-colors">
+                    <AnimatedCounter value={m.value} />
+                  </p>
+                  <p className="text-[11px] text-white/70 mt-1.5 leading-snug group-hover:text-white transition-colors">
+                    {m.label} &rarr;
+                  </p>
+                </Link>
+              ) : (
+                <div key={m.label} className="px-5 py-4 sm:py-5 text-left">
+                  <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
+                    <AnimatedCounter value={m.value} />
+                  </p>
+                  <p className="text-[11px] text-white/70 mt-1.5 leading-snug">
+                    {m.label}
+                  </p>
+                </div>
+              )
+            )}
           </div>
         </div>
       </div>

@@ -5,6 +5,7 @@ import FlagshipPlatformsStrip from "@/components/FlagshipPlatformsStrip";
 import StickyEcosystemStack from "@/components/StickyEcosystemStack";
 import FeaturedProjectsTabs from "@/components/FeaturedProjectsTabs";
 import AboutFounderBand from "@/components/AboutFounderBand";
+import AwardsGallery from "@/components/AwardsGallery";
 import TestimonialsCarousel from "@/components/TestimonialsCarousel";
 import HomeFaqSection from "@/components/HomeFaqSection";
 import HomeCtaBanner from "@/components/HomeCtaBanner";
@@ -21,6 +22,11 @@ export default function HomePage() {
         <StickyEcosystemStack />
         <FeaturedProjectsTabs />
         <AboutFounderBand />
+        <section className="py-20 md:py-24 bg-page border-b border-hairline">
+          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <AwardsGallery variant="preview" />
+          </div>
+        </section>
         <TestimonialsCarousel />
         <HomeFaqSection />
         <HomeCtaBanner />

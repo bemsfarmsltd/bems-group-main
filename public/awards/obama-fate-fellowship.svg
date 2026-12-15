@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17171B"/>
+      <stop offset="100%" stop-color="#241D18"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4A65A"/>
+      <stop offset="50%" stop-color="#FB5802"/>
+      <stop offset="100%" stop-color="#E6BA73"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="26" y="26" width="748" height="548" fill="none" stroke="url(#gold)" stroke-width="2" rx="8"/>
+  <rect x="38" y="38" width="724" height="524" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1" rx="4"/>
+  <circle cx="400" cy="145" r="46" fill="#FB5802" fill-opacity="0.14" stroke="#FB5802" stroke-width="1.5"/>
+  <path d="M400 112 L410 132 L432 135 L416 150 L420 172 L400 161 L380 172 L384 150 L368 135 L390 132 Z" fill="none" stroke="#FF8A4C" stroke-width="2" stroke-linejoin="round"/>
+  <text x="400" y="232" text-anchor="middle" fill="#FF8A4C" font-family="Georgia, serif" font-size="14" letter-spacing="4">INSTITUTIONAL FELLOWSHIP</text>
+  <text x="400" y="285" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="34" font-weight="bold">Obama Foundation &amp;</text>
+  <text x="400" y="330" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="34" font-weight="bold">Fate Institute Fellow</text>
+  <line x1="250" y1="364" x2="550" y2="364" stroke="url(#gold)" stroke-width="1.5"/>
+  <text x="400" y="405" text-anchor="middle" fill="#E5E1DA" font-family="Arial, sans-serif" font-size="18">Conferred upon Dr. Pastra Arinze Etie</text>
+  <text x="400" y="438" text-anchor="middle" fill="#A19D96" font-family="Arial, sans-serif" font-size="14">Entrepreneurship &amp; Civic Leadership Alumni Recognition</text>
+  <rect x="295" y="476" width="210" height="36" rx="18" fill="#FB5802" fill-opacity="0.18" stroke="#FB5802" stroke-opacity="0.6"/>
+  <text x="400" y="499" text-anchor="middle" fill="#FFA472" font-family="Arial, sans-serif" font-size="12" font-weight="bold" letter-spacing="2">EXECUTIVE LEADERSHIP ARCHIVE</text>
+</svg>

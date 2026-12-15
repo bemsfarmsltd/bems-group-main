@@ -25,11 +25,22 @@ export interface ExecutiveLeader {
   hasPortrait?: boolean;
 }
 
+export type HonorCategory =
+  | "Industry Award"
+  | "Leadership & Peace"
+  | "Institutional Fellowship"
+  | "Academic & Patronage";
+
 export interface HonorRecognition {
+  id: string;
   title: string;
   issuer: string;
+  recipient: string;
   year: string;
-  category: "Industry Award" | "Leadership & Peace" | "Institutional Fellowship";
+  category: HonorCategory;
+  image: string;
+  citation: string;
+  featured?: boolean;
 }
 
 export interface VerifiedProjectEntry {
@@ -208,52 +219,140 @@ export const SUBSIDIARY_DIRECTORS: ExecutiveLeader[] = [
 
 export const HONORS_AND_AWARDS: HonorRecognition[] = [
   {
+    id: "napps-ict-provider",
     title: "Outstanding ICT Provider of the Year",
     issuer: "National Association of Proprietors of Private Schools (NAPPS), Abia State",
-    year: "2017",
+    recipient: "Dr. Arinze P. Etie",
+    year: "Oct 2017",
     category: "Industry Award",
+    image: "/awards/napps-ict-provider.jpg",
+    citation:
+      "Award for Excellence presented at the 13th NAPPS Day Anniversary Celebration at Ibeku High School, Umuahia, honoring pioneering institutional ICT delivery.",
+    featured: true,
   },
   {
-    title: "Peace Ambassador",
-    issuer: "Partners for Peace in the Niger Delta (P4P)",
-    year: "2022",
-    category: "Leadership & Peace",
-  },
-  {
+    id: "wasup-kwame-nkrumah",
     title: "Kwame Nkrumah Exemplary Leadership Honor",
-    issuer: "West African Students Union Parliament (WASUP)",
+    issuer: "West Africa Students Union Parliament (WASUP)",
+    recipient: "Engr. Pastra Arinze Etie (Bems Network Ltd)",
     year: "Regional",
     category: "Leadership & Peace",
+    image: "/awards/wasup-kwame-nkrumah.jpg",
+    citation:
+      "Presented across West Africa for hard work, transformational leadership, and sustained dedication to youth development and nation building.",
+    featured: true,
   },
   {
-    title: "Icon of Societal Transformation",
-    issuer: "Nigerian Heroes Patriotism Awards",
-    year: "National",
+    id: "p4p-peace-ambassador",
+    title: "Peace Ambassador Award",
+    issuer: "Partners for Peace in the Niger Delta (P4P)",
+    recipient: "Dr. Arinze Pastra Etie",
+    year: "Nov 2022",
     category: "Leadership & Peace",
+    image: "/awards/p4p-peace-ambassador.jpg",
+    citation:
+      "Conferred on 17th November, 2022 in recognition of sustained investment in humanitarian services aimed at peaceable community living.",
+    featured: true,
   },
   {
-    title: "Global Ambassador",
-    issuer: "Commonwealth Entrepreneurs Club",
-    year: "Global",
-    category: "Institutional Fellowship",
-  },
-  {
+    id: "bems-farms-innovative",
     title: "Farmer's Innovative Award",
-    issuer: "Agricultural Innovation Recognition (Bems Farms)",
+    issuer: "Agricultural Sector Recognition",
+    recipient: "Bems Farms",
     year: "Sector Award",
     category: "Industry Award",
+    image: "/awards/bems-farms-innovative.jpg",
+    citation:
+      "Presented directly to Bems Farms in recognition and appreciation of agricultural innovation, institutional contributions, and enterprise support.",
+    featured: true,
   },
   {
+    id: "nigerian-heroes-icon",
+    title: "Icon of Societal Transformation",
+    issuer: "Nigerian Heroes Patriotism Awards",
+    recipient: "Dr. Pastra Arinze Etie (GMD, Bems Group)",
+    year: "National",
+    category: "Leadership & Peace",
+    image: "/awards/nigerian-heroes-icon.jpg",
+    citation:
+      "Certificate of Excellence recognizing ethical governance, societal mentorship, and impactful leadership in national development.",
+  },
+  {
+    id: "morris-cerullo-doctorate",
+    title: "Honorary Doctorate Degree in Humanities (Honoris Causa)",
+    issuer: "Morris Cerullo Christian University (affil. Pacific Western University, Denver, CO)",
+    recipient: "Dr. Pastra Arinze Etie",
+    year: "Apr 2012",
+    category: "Academic & Patronage",
+    image: "/awards/morris-cerullo-doctorate.jpg",
+    citation:
+      "Conferred by the Board of Trustees on 8th April, 2012 (Umuahia Campus) in recognition of philanthropy, civic leadership, and humanitarian service.",
+  },
+  {
+    id: "ompan-patron",
+    title: "Special Recognition as Patron",
+    issuer: "Abia Online Media Publishers (OMPAN)",
+    recipient: "Dr. Pastra Arinze Etie",
+    year: "Dec 2023",
+    category: "Academic & Patronage",
+    image: "/awards/ompan-patron.jpg",
+    citation:
+      "Crystal plaque presented on 12th December, 2023 honoring encouragement and support toward digital media growth and practitioner wellbeing in Abia State and beyond.",
+  },
+  {
+    id: "commonwealth-global-ambassador",
+    title: "Global Ambassador",
+    issuer: "Commonwealth Entrepreneurs Club (thece.club)",
+    recipient: "Pastra Arinze Etie",
+    year: "Global",
+    category: "Institutional Fellowship",
+    image: "/awards/commonwealth-global-ambassador.jpg",
+    citation:
+      "Appointed Global Ambassador championing cross-border trade, entrepreneurial partnerships, and private-sector innovation across the Commonwealth.",
+  },
+  {
+    id: "ihrp-country-coordinator",
+    title: "Country Co-ordinator — Nigeria",
+    issuer: "International Human Rights Protection (IHRP)",
+    recipient: "Dr. Pastra Arinze Etie",
+    year: "2021",
+    category: "Leadership & Peace",
+    image: "/awards/ihrp-country-coordinator.jpg",
+    citation:
+      "Official appointment (Ref. IHRP/Nigeria/Apt/2021/01) recognizing consistent social welfare advocacy and civic service across Nigeria.",
+  },
+  {
+    id: "cnmadps-morocco",
+    title: "Certificate of Membership — CNMADPS",
+    issuer: "Moroccan National Authority for Self-Defense & Special Protection",
+    recipient: "Pastra Arinze Etie",
+    year: "2021–2022",
+    category: "Institutional Fellowship",
+    image: "/awards/cnmadps-morocco.jpg",
+    citation:
+      "Official international membership registration conferred by the General President of CNMADPS, Kingdom of Morocco (01/06/2021 – 01/06/2022).",
+  },
+  {
+    id: "yali-fellowship",
+    title: "YALI Network Entrepreneurship Certification",
+    issuer: "Young African Leaders Initiative (U.S. Dept. of State)",
+    recipient: "Arinze Etie",
+    year: "Jan 2015",
+    category: "Institutional Fellowship",
+    image: "/awards/yali-fellowship.jpg",
+    citation:
+      "Certified completion on January 7, 2015 of the YALI Network Business and Entrepreneurship leadership curriculum.",
+  },
+  {
+    id: "obama-fate-fellowship",
     title: "Obama Foundation & Fate Institute Fellow",
     issuer: "Entrepreneurship & Civic Leadership Fellowships",
+    recipient: "Dr. Pastra Arinze Etie",
     year: "Fellowship",
     category: "Institutional Fellowship",
-  },
-  {
-    title: "YALI Network Entrepreneurship Certification",
-    issuer: "Young African Leaders Initiative (YALI)",
-    year: "2015",
-    category: "Institutional Fellowship",
+    image: "/awards/obama-fate-fellowship.svg",
+    citation:
+      "Alumni fellow in African enterprise leadership, institutional governance, and sustainable public-private innovation.",
   },
 ];
 

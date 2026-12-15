@@ -7,6 +7,7 @@ import Reveal from "@/components/Reveal";
 import EditorialPageBanner from "@/components/EditorialPageBanner";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import JourneyTimeline from "@/components/JourneyTimeline";
+import AwardsGallery from "@/components/AwardsGallery";
 import {
   EXECUTIVE_LEADERSHIP,
   SUBSIDIARY_DIRECTORS,
@@ -14,7 +15,6 @@ import {
   PARTNERS_ROW_TECH,
   PARTNERS_ROW_CLIENTS,
   ADDITIONAL_INSTITUTIONAL_DIRECTORY,
-  HONORS_AND_AWARDS,
   CSR_FOUNDATION,
   CORPORATE_CONTACT,
 } from "@/data/corporate";
@@ -525,42 +525,9 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* Curated Honors & Industry Recognitions */}
-            <div>
-              <div className="max-w-3xl mx-auto text-center mb-10">
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
-                  Awards &amp; Recognition
-                </p>
-                <h2 className="editorial-h2 text-[34px] sm:text-[44px] text-ink">
-                  Selected honors, awards &amp; fellowships
-                </h2>
-              </div>
-
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-                {HONORS_AND_AWARDS.map((item) => (
-                  <div
-                    key={item.title}
-                    className="rounded-[16px] bg-elevated border border-hairline p-5 flex flex-col justify-between"
-                  >
-                    <div>
-                      <div className="flex items-center justify-between gap-2 mb-3">
-                        <span className="text-[10px] font-bold uppercase tracking-wider text-brand">
-                          {item.category}
-                        </span>
-                        <span className="text-[11px] font-semibold text-ink-muted">
-                          {item.year}
-                        </span>
-                      </div>
-                      <h3 className="text-sm font-bold text-ink mb-1.5 leading-snug">
-                        {item.title}
-                      </h3>
-                    </div>
-                    <p className="text-xs text-ink-secondary leading-relaxed">
-                      {item.issuer}
-                    </p>
-                  </div>
-                ))}
-              </div>
+            {/* Interactive Honors, Awards & Plaques Gallery */}
+            <div id="awards" className="scroll-mt-24">
+              <AwardsGallery variant="full" />
             </div>
           </div>
         </section>
