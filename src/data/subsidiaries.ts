@@ -197,8 +197,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     logoOrientation: "wide",
     websiteUrl: "https://bemssoft.com",
     websiteLabel: "bemssoft.com",
-    heroImage:
-      "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1400&q=85",
+    heroImage: "/images/software-engineering.jpg",
     relatedServiceId: "technology",
     relatedServiceLabel: "Technology Solutions",
   },
@@ -400,8 +399,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     logoOrientation: "square",
     websiteUrl: "https://www.bemsinstitute.com",
     websiteLabel: "www.bemsinstitute.com",
-    heroImage:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1400&q=85",
+    heroImage: "/images/tech-institute-lab.jpg",
     relatedServiceId: "institute",
     relatedServiceLabel: "Institute of Technology",
   },
@@ -930,8 +928,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     iconType: "text-ict",
     logo: "/logos/ict-hub.png",
     logoOrientation: "wide",
-    heroImage:
-      "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1400&q=85",
+    heroImage: "/images/ict-hub-workspace.jpg",
     relatedServiceId: "retail",
     relatedServiceLabel: "Retail Services",
   },

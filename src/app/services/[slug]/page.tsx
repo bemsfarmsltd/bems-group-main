@@ -79,9 +79,24 @@ export default async function ServiceDetailPage({
               fill
               priority
               sizes="100vw"
-              className="object-cover object-center opacity-25"
+              className={`object-cover opacity-65 ${
+                service.id === "fashion" ? "object-[50%_22%]" : "object-center"
+              }`}
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-[#111113]/85 via-[#111113]/80 to-[#111113]" />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "linear-gradient(180deg, rgba(14,14,17,0.58) 0%, rgba(14,14,17,0.44) 48%, rgba(14,14,17,0.84) 100%)",
+              }}
+            />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "radial-gradient(ellipse 68% 58% at 50% 48%, rgba(12,12,15,0.42) 0%, transparent 72%)",
+              }}
+            />
           </div>
 
           <div className="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">

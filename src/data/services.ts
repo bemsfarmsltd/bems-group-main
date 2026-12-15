@@ -87,8 +87,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "BemsSoft Hub Ltd",
     subsidiarySlug: "bemssoft-hub",
-    previewImage:
-      "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=85",
+    previewImage: "/images/software-engineering.jpg",
   },
   {
     id: "institute",
@@ -144,8 +143,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "Bems Institute of Technology",
     subsidiarySlug: "bems-institute-of-technology",
-    previewImage:
-      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=85",
+    previewImage: "/images/tech-institute-lab.jpg",
   },
   {
     id: "oil-gas",
@@ -483,8 +481,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "The ICT Hub",
     subsidiarySlug: "the-ict-hub",
-    previewImage:
-      "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&q=85",
+    previewImage: "/images/ict-hub-workspace.jpg",
   },
   {
     id: "fashion",
@@ -709,8 +706,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "The ICT Hub",
     subsidiarySlug: "the-ict-hub",
-    previewImage:
-      "https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1200&q=85",
+    previewImage: "/images/computer-retail.jpg",
   },
 ];
 
