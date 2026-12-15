@@ -487,78 +487,79 @@ export const SUBSIDIARIES: Subsidiary[] = [
     shortName: "Bems Network",
     badgeText: "BN",
     sector: "Technology & ICT",
-    navSubtitle: "Telecoms, Tech Support & Hardware",
-    tagline: "Robust Connectivity & Enterprise Network Infrastructure",
+    navSubtitle: "Telecoms, Digital Security & ICT Infrastructure",
+    tagline: "Tech Support · Tech Project & Tech Hardware+ Since 2004",
     summary:
-      "The founding pillar of BEMS GROUP delivering end-to-end telecommunications, network design, infrastructure setup, data protection, and ongoing support.",
+      "The founding pillar of BEMS GROUP (RC 504,912, est. 2004) delivering enterprise ICT infrastructure, 1,000-mast broadband connectivity, biometric access control, remote surveillance, personal identification centres, and solar engineering across Nigeria & Ghana.",
     paragraphs: [
-      "Bems Network Ltd, a key subsidiary of BEMS GROUP, specializes in telecommunications and networking solutions that empower businesses, institutions, and organizations with robust and reliable connectivity. Our focus on state-of-the-art data and communication technology ensures seamless communication, enhanced security, and optimized information flow across sectors.",
-      "With tailored solutions that prioritize productivity, data protection, and operational efficiency, Bems Network Ltd provides end-to-end services that include network design, infrastructure setup, data management, and ongoing technical support. From small businesses to large institutions, we offer customizable and scalable connectivity solutions that adapt to evolving needs and help clients stay competitive in an increasingly digital world.",
+      "Founded in February 2004 (RC 504,912), Bems Network Ltd is the original operating pillar of BEMS GROUP and one of Nigeria's leading integrated information, digital security, telecommunications, and hardware engineering firms—also incubating BemsSoft Hub's earliest software deployments prior to BemsSoft's formal 2023 registration.",
+      "Operating across Digital Security, Internet Service Provision, ICT Infrastructure, Access Control, Personal Identification Centres, and Solar Power Systems, our engineering teams have delivered the MOUAU (2016) and Abia State (2018) E-Libraries, Gregory University smart classrooms, Gombe State Guest House computerization, Saclux Industries and Okigwe Microfinance Bank networking, and Customary Court of Appeal Umuahia deployments.",
+      "Our field track record spans rigging a 1,000-mast high-speed internet backbone around Umuahia and environs (2019), over 100 digital security and facial-detection surveillance installations across Nigeria and Ghana (including Nigeria Labour Building Abuja, Grace & Mercy Pharmacy, and Major General N. Ijomah Foundation), biometric hotel management and filling-station leak detection systems, and USAID/WADA solar-powered boreholes and streetlights across Abuja, Abia, Anambra, and Akwa Ibom.",
     ],
     capabilities: [
-      "Telecommunications & Data Connectivity",
-      "Enterprise Network Architecture & Design",
-      "IT Infrastructure Deployment",
-      "Data Management & Security Protection",
-      "Scalable Institutional Connectivity",
-      "Ongoing Technical Support & Maintenance",
+      "Digital Security & Facial-Detection CCTV",
+      "1,000-Mast Telecom & Broadband Infrastructure",
+      "E-Libraries & University Smart Classrooms",
+      "Biometric Access Control & Personal Identification Centres",
+      "Enterprise Networking (Banking, Legal & Industrial)",
+      "Solar Boreholes, Streetlights & Hardware Support",
     ],
     servicesRendered: [
       {
-        title: "Enterprise Network Design",
+        title: "Digital Security & Remote Surveillance",
         description:
-          "Custom LAN, WAN, and high-availability communications architecture for seamless information flow.",
+          "Over 100 security deployments across Nigeria & Ghana including CCTV, facial-detection cameras, and walk-through metal detection screening.",
       },
       {
-        title: "IT Infrastructure Setup & Rollout",
+        title: "High-Speed Internet & Mast Infrastructure",
         description:
-          "Turnkey server rooms, structured cabling, and institutional hardware installations.",
+          "Turnkey wireless rigging—proven across 1,000-mast regional connectivity networks—and institutional LAN/WAN deployments.",
       },
       {
-        title: "Telecommunications & Connectivity",
+        title: "Biometric Access & Identification Centres",
         description:
-          "Reliable high-uptime connectivity solutions tailored to small businesses and large enterprises.",
+          "Biometric door access control, hotel management automation, and personal identification centre hardware setups.",
       },
       {
-        title: "Data Management & Security Protection",
+        title: "E-Libraries & Smart Academic Labs",
         description:
-          "Hardened security controls safeguarding organizational data and communications.",
+          "Full-stack e-library and smart classroom installations delivered for MOUAU Umudike, Abia State Government, and Gregory University.",
       },
       {
-        title: "On-Site & Remote Technical Support",
+        title: "Solar Water & Municipal Streetlight Systems",
         description:
-          "Proactive monitoring, rapid troubleshooting, and lifecycle hardware maintenance.",
+          "Solar-powered borehole deployments (for WADA & USAID across Abia and Akwa Ibom) and solar streetlighting in Abuja, Abia, and Anambra.",
       },
       {
-        title: "System Optimization & Scaling",
+        title: "Industrial Automation & SLA Maintenance",
         description:
-          "Continuous performance tuning ensuring network capacity scales smoothly with growth.",
+          "Automated filling-station management and leak detection alongside ongoing enterprise IT hardware maintenance (Customary Court of Appeal, Okigwe MFB, Saclux).",
       },
     ],
     products: [
       {
-        name: "BemsNet Enterprise Connectivity",
+        name: "BemsNet Broadband & Mast Grid",
         category: "Telecommunications",
         description:
-          "Customizable high-reliability data and communications connectivity built for institutions.",
+          "High-speed regional wireless and enterprise fiber/LAN infrastructure proven across 1,000+ rigged masts.",
       },
       {
-        name: "Managed Network Security Suite",
-        category: "Security & Data",
+        name: "Digital Security & Biometric Suite",
+        category: "Security & Access Control",
         description:
-          "End-to-end perimeter protection, secure access controls, and resilient data management.",
+          "Facial-detection CCTV, walk-through screening, biometric door locks, and hotel/institutional management software.",
       },
       {
-        name: "Enterprise Hardware & Rack Solutions",
-        category: "Infrastructure",
+        name: "Institutional E-Library & Smart Classrooms",
+        category: "EdTech Infrastructure",
         description:
-          "Commercial routers, switches, structured cabling, and enterprise IT hardware deployments.",
+          "Turnkey digital library computing labs and interactive university classrooms for public and private institutions.",
       },
       {
-        name: "24/7 Tech Support & SLA Plans",
-        category: "Managed Services",
+        name: "Filling Station Leak & Solar Control",
+        category: "Industrial & Clean Energy",
         description:
-          "Ongoing on-site and remote technical support packages minimizing operational downtime.",
+          "Filling-station management and fuel leak detection software alongside solar borehole and municipal streetlighting packages.",
       },
     ],
     colorClass: "from-slate-900 to-slate-800",
