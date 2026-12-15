@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import AnimatedCounter from "@/components/AnimatedCounter";
@@ -13,18 +13,21 @@ const HERO_SCENES = [
     src: "/wallpapers/hero-skyline.jpg",
     alt: "Pan-African commercial waterfront skyline and suspension bridge at golden hour",
     delay: "0s",
+    typedLine: "Design & Build Infrastructure, Real Estate & Logistics",
   },
   {
     id: "technology",
     src: "/wallpapers/hero-tech.jpg",
     alt: "Modern glass-and-steel African technology innovation hub overlooking the city at dusk",
     delay: "-6.5s",
+    typedLine: "Enterprise Software, GovTech (SmartIRS), Telecoms & AI",
   },
   {
     id: "energy-agri",
     src: "/wallpapers/hero-energy-agri.jpg",
     alt: "Precision-irrigated African farmland, agribusiness silos, and clean solar energy arrays at sunset",
     delay: "-13s",
+    typedLine: "Precision Agribusiness, Petroleum Supply & Clean Solar",
   },
 ];
 
@@ -38,12 +41,13 @@ const GROUP_METRICS = [
 
 export default function HeroEditorial() {
   const [activeScene, setActiveScene] = useState(0);
+  const [typedText, setTypedText] = useState("");
+  const typedRef = useRef("");
 
   useEffect(() => {
-    const prefersReduced =
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReduced) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
 
     const timer = window.setInterval(() => {
       setActiveScene((prev) => (prev + 1) % HERO_SCENES.length);
@@ -51,6 +55,55 @@ export default function HeroEditorial() {
 
     return () => window.clearInterval(timer);
   }, []);
+
+  useEffect(() => {
+    const target = HERO_SCENES[activeScene].typedLine;
+    let cancelled = false;
+    let timeoutId: ReturnType<typeof setTimeout>;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      timeoutId = setTimeout(() => {
+        if (cancelled) return;
+        typedRef.current = target;
+        setTypedText(target);
+      }, 0);
+      return () => {
+        cancelled = true;
+        clearTimeout(timeoutId);
+      };
+    }
+
+    let deleting =
+      typedRef.current.length > 0 && !target.startsWith(typedRef.current);
+
+    const tick = () => {
+      if (cancelled) return;
+      const current = typedRef.current;
+
+      if (deleting) {
+        const next = current.slice(0, -1);
+        typedRef.current = next;
+        setTypedText(next);
+        if (next.length === 0) {
+          deleting = false;
+          timeoutId = setTimeout(tick, 140);
+        } else {
+          timeoutId = setTimeout(tick, 18);
+        }
+      } else if (current.length < target.length) {
+        const next = target.slice(0, current.length + 1);
+        typedRef.current = next;
+        setTypedText(next);
+        timeoutId = setTimeout(tick, 36);
+      }
+    };
+
+    timeoutId = setTimeout(tick, 120);
+    return () => {
+      cancelled = true;
+      clearTimeout(timeoutId);
+    };
+  }, [activeScene]);
 
   return (
     <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 min-h-[min(860px,100svh)] pt-28 pb-10 md:pt-32 md:pb-12 flex flex-col justify-between">
@@ -171,12 +224,18 @@ export default function HeroEditorial() {
             </Link>
           </div>
 
-          <p
-            className="hero-rise text-[11px] font-semibold uppercase tracking-[0.26em] text-white/65"
+          <div
+            aria-live="polite"
+            className="hero-rise min-h-[42px] sm:min-h-[28px] flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-white/80"
             style={{ animationDelay: "500ms" }}
           >
-            Innovate &middot; Build &middot; Transform
-          </p>
+            <span className="text-[#FF8A4C]">Innovative &bull; Timely &bull; Dependable</span>
+            <span className="hidden sm:inline text-white/30">|</span>
+            <span className="text-white/95 tracking-[0.12em]">
+              {typedText}
+              <span aria-hidden="true" className="typewriter-cursor" />
+            </span>
+          </div>
         </div>
       </div>
 
