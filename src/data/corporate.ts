@@ -280,7 +280,7 @@ export const VERIFIED_PROJECT_LEDGER: VerifiedProjectEntry[] = [
   },
   {
     year: "2022–2024",
-    title: "SmartAIRS Digital Tax & Revenue Management System",
+    title: "SmartIRS Digital Tax & Revenue Management System",
     client: "Abia State & Edo State Internal Revenue Services",
     sector: "GovTech & Software",
     subsidiary: "SmartAIRS Gov Technologies Ltd",

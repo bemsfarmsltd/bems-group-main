@@ -58,7 +58,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
   },
   {
     slug: "smartairs-platform",
-    title: "SmartAIRS Digital IGR Platform",
+    title: "SmartIRS Digital IGR Platform",
     category: "Technology",
     location: "Edo, Abia & Imo States, Nigeria",
     client: "Nigerian State Internal Revenue Services (Edo, Abia & Imo)",
