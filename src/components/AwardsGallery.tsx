@@ -202,21 +202,21 @@ export default function AwardsGallery({
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-5xl rounded-[24px] bg-elevated border border-hairline shadow-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 max-h-[90vh]"
+            className="relative w-full max-w-5xl rounded-[24px] bg-elevated border border-hairline shadow-2xl overflow-y-auto lg:overflow-hidden grid grid-cols-1 lg:grid-cols-12 max-h-[90vh]"
           >
             {/* Close Button */}
             <button
               type="button"
               onClick={() => setSelectedAward(null)}
               aria-label="Close certificate preview"
-              className="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-surface/90 border border-hairline text-ink hover:text-brand flex items-center justify-center text-sm font-bold shadow-md cursor-pointer"
+              className="sticky lg:absolute top-3 right-3 sm:top-4 sm:right-4 ml-auto mt-3 mr-3 lg:m-0 z-20 w-9 h-9 rounded-full bg-surface/95 border border-hairline text-ink hover:text-brand flex items-center justify-center text-sm font-bold shadow-md cursor-pointer"
             >
               ✕
             </button>
 
             {/* Left Visual Plaque Stage */}
-            <div className="lg:col-span-7 bg-[#EAE6DC] dark:bg-[#141418] p-6 sm:p-10 flex items-center justify-center min-h-[320px] sm:min-h-[460px] relative border-b lg:border-b-0 lg:border-r border-hairline">
-              <div className="relative w-full h-[300px] sm:h-[460px]">
+            <div className="lg:col-span-7 bg-[#EAE6DC] dark:bg-[#141418] p-4 sm:p-8 lg:p-10 -mt-9 lg:mt-0 flex items-center justify-center min-h-[240px] sm:min-h-[340px] lg:min-h-[460px] relative border-b lg:border-b-0 lg:border-r border-hairline">
+              <div className="relative w-full h-[220px] sm:h-[340px] lg:h-[460px]">
                 <Image
                   src={selectedAward.image}
                   alt={selectedAward.title}

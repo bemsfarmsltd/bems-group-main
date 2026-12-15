@@ -35,11 +35,11 @@ export default function HomeCtaBanner() {
             </div>
 
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 items-center">
-              <div className="lg:col-span-7 p-8 sm:p-12 md:p-14 flex flex-col justify-center">
+              <div className="lg:col-span-7 p-6 sm:p-12 md:p-14 flex flex-col justify-center">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF7A33] mb-3">
                   Partner With BEMS GROUP
                 </p>
-                <h2 className="editorial-h2 text-[36px] sm:text-[50px] text-[#F5F4F0] mb-5">
+                <h2 className="editorial-h2 text-[32px] sm:text-[50px] text-[#F5F4F0] mb-4 sm:mb-5">
                   Ready to build the future{" "}
                   <span className="italic text-[#FF7A33]">together?</span>
                 </h2>

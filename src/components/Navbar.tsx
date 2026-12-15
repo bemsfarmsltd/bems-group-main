@@ -35,6 +35,13 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    document.body.style.overflow = mobileOpen ? "hidden" : "";
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [mobileOpen]);
+
+  useEffect(() => {
     return () => {
       if (closeTimerRef.current) clearTimeout(closeTimerRef.current);
     };
@@ -263,8 +270,17 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(!mobileOpen)}
                 aria-expanded={mobileOpen}
                 aria-label="Toggle mobile menu"
-                className="lg:hidden h-10 px-3.5 rounded-[10px] bg-cta text-cta-text text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                className="lg:hidden h-10 px-3 rounded-[10px] bg-cta text-cta-text text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
               >
+                {mobileOpen ? (
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+                  </svg>
+                ) : (
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+                  </svg>
+                )}
                 <span>{mobileOpen ? "Close" : "Menu"}</span>
               </button>
             </div>
@@ -396,17 +412,18 @@ export default function Navbar() {
 
       {/* Mobile Menu Overlay */}
       {mobileOpen && (
-        <div className="lg:hidden fixed inset-0 top-16 z-40 bg-page overflow-y-auto px-5 py-6 animate-fadeIn">
+        <div className="lg:hidden fixed inset-0 top-16 z-40 bg-page overflow-y-auto px-5 pt-6 pb-24 animate-fadeIn">
           <div className="space-y-1">
             {[
               { label: "Home", href: "/" },
               { label: "About us", href: "/about" },
+              { label: "Awards & Honors", href: "/about#awards" },
             ].map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
                 onClick={closeAll}
-                className={`block py-3.5 text-lg editorial-serif border-b border-hairline ${
+                className={`block py-3 text-lg editorial-serif border-b border-hairline ${
                   isActive(item.href) ? "text-brand" : "text-ink"
                 }`}
               >
@@ -445,13 +462,13 @@ export default function Navbar() {
                 </button>
               </div>
               {mobileServicesOpen && (
-                <div className="pb-3 pl-3 space-y-1.5 border-l-2 border-brand/40 ml-1">
+                <div className="pb-3 pl-3 space-y-1 border-l-2 border-brand/40 ml-1">
                   {SERVICE_NAV_ITEMS.map((svc) => (
                     <Link
                       key={svc.id}
                       href={`/services/${svc.id}`}
                       onClick={closeAll}
-                      className="block py-1 text-sm text-ink-secondary hover:text-brand"
+                      className="block py-2 text-sm text-ink-secondary hover:text-brand"
                     >
                       {svc.title}
                     </Link>

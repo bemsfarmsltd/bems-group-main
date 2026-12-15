@@ -28,12 +28,12 @@ export default function AboutFounderBand() {
         <Reveal>
           <div className="rounded-[24px] bg-elevated border border-hairline overflow-hidden grid grid-cols-1 lg:grid-cols-12">
             {/* Left Copy */}
-            <div className="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-between">
+            <div className="lg:col-span-7 p-6 sm:p-12 flex flex-col justify-between">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
                   Heritage &amp; Leadership
                 </p>
-                <h2 className="editorial-h2 text-[36px] sm:text-[50px] text-ink mb-6">
+                <h2 className="editorial-h2 text-[30px] sm:text-[50px] text-ink mb-5 sm:mb-6">
                   Building solutions.{" "}
                   <span className="italic text-brand">Transforming lives.</span>
                 </h2>

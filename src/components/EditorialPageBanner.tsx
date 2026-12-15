@@ -64,10 +64,10 @@ export default function EditorialPageBanner({
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#FF7A33] mb-3">
             {eyebrow}
           </p>
-          <h1 className="editorial-h1 text-[42px] sm:text-[60px] text-[#F5F4F0] mb-5">
+          <h1 className="editorial-h1 text-[34px] sm:text-[60px] text-[#F5F4F0] mb-4 sm:mb-5">
             {title}
           </h1>
-          <p className="text-[16px] sm:text-[18.5px] text-white/75 leading-[1.6] max-w-3xl mx-auto">
+          <p className="text-[15px] sm:text-[18.5px] text-white/75 leading-[1.6] max-w-3xl mx-auto">
             {description}
           </p>
         </div>

@@ -62,12 +62,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
   background-color: var(--bg-page);
   color: var(--text-primary);
   font-family: var(--font-sans);
+  overflow-x: clip;
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 

@@ -29,7 +29,7 @@ export default function FaqPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Help &amp; Information
             </p>
-            <h1 className="editorial-h1 text-[42px] sm:text-[58px] text-ink mb-4">
+            <h1 className="editorial-h1 text-[34px] sm:text-[58px] text-ink mb-4">
               Frequently asked{" "}
               <span className="italic text-brand">questions.</span>
             </h1>

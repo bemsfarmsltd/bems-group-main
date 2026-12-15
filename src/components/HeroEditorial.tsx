@@ -106,7 +106,7 @@ export default function HeroEditorial() {
   }, [activeScene]);
 
   return (
-    <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 min-h-[min(860px,100svh)] pt-28 pb-10 md:pt-32 md:pb-12 flex flex-col justify-between">
+    <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 min-h-[min(860px,100svh)] pt-24 pb-8 md:pt-32 md:pb-12 flex flex-col justify-between">
       {/* 3-Scene Unified Golden-Hour Conglomerate Cross-Fade Reel */}
       <div
         aria-hidden="true"
@@ -167,17 +167,17 @@ export default function HeroEditorial() {
       </div>
 
       {/* Centered Editorial Hero Stack (Above the Fold) */}
-      <div className="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-center py-6 md:py-10">
+      <div className="relative z-10 max-w-[1280px] w-full mx-auto px-4 sm:px-6 lg:px-8 flex-1 flex flex-col justify-center py-4 md:py-10">
         <div className="max-w-4xl mx-auto text-center">
           <div
-            className="hero-rise inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/18 text-xs font-medium text-white/90 mb-7 shadow-lg"
+            className="hero-rise inline-flex items-center gap-2 px-3.5 sm:px-4 py-1.5 rounded-full bg-black/45 backdrop-blur-md border border-white/18 text-[11px] sm:text-xs font-medium text-white/90 mb-5 sm:mb-7 shadow-lg"
             style={{ animationDelay: "40ms" }}
           >
             <span className="w-2 h-2 rounded-full bg-brand animate-pulse" />
             <span>Diversified African Conglomerate &middot; Since 2004</span>
           </div>
 
-          <h1 className="editorial-h1 text-[44px] sm:text-[62px] lg:text-[76px] text-[#F7F6F2] mb-6 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
+          <h1 className="editorial-h1 text-[36px] sm:text-[62px] lg:text-[76px] text-[#F7F6F2] mb-4 sm:mb-6 drop-shadow-[0_4px_24px_rgba(0,0,0,0.45)]">
             <span className="hero-mask-line">
               <span className="hero-mask-inner" style={{ animationDelay: "120ms" }}>
                 Empowering Growth &amp;
@@ -191,7 +191,7 @@ export default function HeroEditorial() {
           </h1>
 
           <p
-            className="hero-rise text-[16.5px] sm:text-[19px] text-white/85 leading-[1.58] max-w-2xl mx-auto mb-9 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]"
+            className="hero-rise text-[15px] sm:text-[19px] text-white/85 leading-[1.55] sm:leading-[1.58] max-w-2xl mx-auto mb-6 sm:mb-9 drop-shadow-[0_2px_12px_rgba(0,0,0,0.4)]"
             style={{ animationDelay: "340ms" }}
           >
             BEMS GROUP is an indigenous, technology-driven conglomerate delivering
@@ -200,25 +200,25 @@ export default function HeroEditorial() {
           </p>
 
           <div
-            className="hero-rise flex flex-wrap items-center justify-center gap-3 mb-6"
+            className="hero-rise flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-5 sm:mb-6"
             style={{ animationDelay: "430ms" }}
           >
             <Link
               href="/contact"
-              className="btn-accent shadow-[0_12px_32px_-8px_rgba(251,88,2,0.55)]"
+              className="btn-accent !px-4 sm:!px-5 !text-[13px] sm:!text-sm shadow-[0_12px_32px_-8px_rgba(251,88,2,0.55)]"
             >
               <span>Start a conversation</span>
               <span>→</span>
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[10px] bg-white/12 hover:bg-white/22 text-white border border-white/25 text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2 h-[44px] px-4 sm:px-5 rounded-[10px] bg-white/12 hover:bg-white/22 text-white border border-white/25 text-[13px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
             >
               <span>Explore our services</span>
             </Link>
             <Link
               href="/subsidiaries"
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-2 h-[44px] px-4 sm:px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-[13px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
             >
               <span>View 11 subsidiaries</span>
             </Link>
@@ -226,7 +226,7 @@ export default function HeroEditorial() {
 
           <div
             aria-live="polite"
-            className="hero-rise min-h-[42px] sm:min-h-[28px] flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[11px] sm:text-xs font-semibold uppercase tracking-[0.16em] text-white/80"
+            className="hero-rise min-h-[52px] sm:min-h-[28px] flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[10.5px] sm:text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/80"
             style={{ animationDelay: "500ms" }}
           >
             <span className="text-[#FF8A4C]">Innovative &bull; Timely &bull; Dependable</span>
@@ -255,23 +255,30 @@ export default function HeroEditorial() {
             </span>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-5 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
-            {GROUP_METRICS.map((m) =>
+          <div className="grid grid-cols-2 sm:grid-cols-5 border-t border-white/10">
+            {GROUP_METRICS.map((m, idx) =>
               m.href ? (
                 <Link
                   key={m.label}
                   href={m.href}
-                  className="px-5 py-4 sm:py-5 text-left hover:bg-white/5 transition-colors group"
+                  className="col-span-2 sm:col-span-1 px-4 sm:px-5 py-3.5 sm:py-5 border-t sm:border-t-0 sm:border-l border-white/10 flex sm:block items-center justify-between text-left hover:bg-white/5 transition-colors group"
                 >
                   <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none group-hover:text-[#FF8A4C] transition-colors">
                     <AnimatedCounter value={m.value} />
                   </p>
-                  <p className="text-[11px] text-white/70 mt-1.5 leading-snug group-hover:text-white transition-colors">
+                  <p className="text-[11px] text-white/70 sm:mt-1.5 leading-snug group-hover:text-white transition-colors">
                     {m.label} &rarr;
                   </p>
                 </Link>
               ) : (
-                <div key={m.label} className="px-5 py-4 sm:py-5 text-left">
+                <div
+                  key={m.label}
+                  className={`px-4 sm:px-5 py-3.5 sm:py-5 text-left ${
+                    idx > 0 ? "sm:border-l border-white/10" : ""
+                  } ${idx % 2 === 1 ? "border-l border-white/10" : ""} ${
+                    idx >= 2 ? "border-t sm:border-t-0 border-white/10" : ""
+                  }`}
+                >
                   <p className="editorial-serif text-2xl sm:text-3xl text-white leading-none">
                     <AnimatedCounter value={m.value} />
                   </p>

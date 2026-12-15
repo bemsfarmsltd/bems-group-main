@@ -30,7 +30,7 @@ export default function ContactPage() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Get In Touch
             </p>
-            <h1 className="editorial-h1 text-[42px] sm:text-[56px] text-ink mb-4">
+            <h1 className="editorial-h1 text-[34px] sm:text-[56px] text-ink mb-4">
               Tell us about your{" "}
               <span className="italic text-brand">project.</span>
             </h1>

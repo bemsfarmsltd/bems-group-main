@@ -39,6 +39,14 @@ export default function SubsidiariesInteractiveRow() {
     };
 
     syncIndicator();
+    const activeBtn = tabRefs.current[selectedIndex];
+    if (activeBtn) {
+      activeBtn.scrollIntoView({
+        behavior: "smooth",
+        inline: "center",
+        block: "nearest",
+      });
+    }
     window.addEventListener("resize", syncIndicator);
     return () => window.removeEventListener("resize", syncIndicator);
   }, [selectedIndex]);
@@ -63,7 +71,7 @@ export default function SubsidiariesInteractiveRow() {
     <>
       {/* ── STICKY HORIZONTAL 11-SUBSIDIARY SELECTOR ROW ────────────── */}
       <div className="sticky top-16 z-30 bg-page/95 backdrop-blur-md border-y border-hairline shadow-xs">
-        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-3">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3">
           <div
             role="tablist"
             aria-label="BEMS GROUP Subsidiaries"
@@ -82,13 +90,13 @@ export default function SubsidiariesInteractiveRow() {
                   aria-selected={active}
                   aria-controls={`sub-panel-${sub.slug}`}
                   onClick={() => handleSelect(sub.slug, true)}
-                  className={`group relative flex-shrink-0 w-[122px] xl:w-auto rounded-[12px] border px-2 py-2.5 flex flex-col items-center justify-between text-center transition-all duration-200 cursor-pointer ${
+                  className={`group relative flex-shrink-0 w-[96px] sm:w-[122px] xl:w-auto rounded-[12px] border px-2 py-2 sm:py-2.5 flex flex-col items-center justify-between text-center transition-all duration-200 cursor-pointer ${
                     active
                       ? "bg-elevated border-brand shadow-sm -translate-y-0.5"
                       : "bg-surface/80 border-hairline hover:border-brand/60 hover:bg-elevated hover:-translate-y-0.5"
                   }`}
                 >
-                  <div className="w-full h-10 rounded-lg bg-white border border-black/6 flex items-center justify-center p-1 mb-1.5 overflow-hidden">
+                  <div className="w-full h-8 sm:h-10 rounded-lg bg-white border border-black/6 flex items-center justify-center p-1 mb-1 sm:mb-1.5 overflow-hidden">
                     {sub.logo ? (
                       <div className="relative w-full h-full">
                         <Image
@@ -141,7 +149,7 @@ export default function SubsidiariesInteractiveRow() {
         id={`sub-panel-${selected.slug}`}
         role="tabpanel"
         key={selected.slug}
-        className="scroll-mt-[190px] animate-fadeIn"
+        className="scroll-mt-[146px] sm:scroll-mt-[190px] animate-fadeIn"
       >
         {/* ABOUT SECTION + MAIN WEBSITE CTA */}
         <section className="relative overflow-hidden py-16 md:py-24">
@@ -199,7 +207,7 @@ export default function SubsidiariesInteractiveRow() {
                   className="stagger-item pb-7 mb-7 border-b border-hairline"
                   style={{ "--stagger-delay": "60ms" } as CSSProperties}
                 >
-                  <h2 className="editorial-h2 text-[40px] sm:text-[50px] text-ink leading-[1.06]">
+                  <h2 className="editorial-h2 text-[32px] sm:text-[50px] text-ink leading-[1.08]">
                     {selected.name}
                   </h2>
                   <p className="text-[15px] sm:text-[17px] font-medium text-brand mt-2.5 leading-snug">

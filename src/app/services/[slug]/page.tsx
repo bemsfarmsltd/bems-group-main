@@ -122,7 +122,7 @@ export default async function ServiceDetailPage({
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF7A33] mb-3">
                 {service.group} &bull; Vertical {service.code} / 12
               </p>
-              <h1 className="editorial-h1 text-[40px] sm:text-[56px] text-white mb-4">
+              <h1 className="editorial-h1 text-[34px] sm:text-[56px] text-white mb-4">
                 {service.title}
               </h1>
               <p className="editorial-serif italic text-xl sm:text-2xl text-white/85 mb-5">

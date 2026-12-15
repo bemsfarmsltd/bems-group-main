@@ -30,6 +30,17 @@ export default function StickyEcosystemStack() {
     const updateDepth = () => {
       rafId = 0;
       const count = SUBSIDIARIES.length;
+      const isDesktop = window.innerWidth >= 1024;
+
+      if (!isDesktop) {
+        for (let i = 0; i < count; i++) {
+          const cardEl = cardRefs.current[i];
+          const veilEl = veilRefs.current[i];
+          if (cardEl) cardEl.style.transform = "";
+          if (veilEl) veilEl.style.opacity = "0";
+        }
+        return;
+      }
 
       for (let i = 0; i < count; i++) {
         const currWrap = wrapperRefs.current[i];
@@ -101,7 +112,7 @@ export default function StickyEcosystemStack() {
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
               Our Ecosystem &middot; {SUBSIDIARIES.length} Operating Companies
             </p>
-            <h2 className="editorial-h2 text-[36px] sm:text-[52px] text-ink">
+            <h2 className="editorial-h2 text-[32px] sm:text-[52px] text-ink">
               A family of specialized industry leaders.
             </h2>
             <p className="text-base text-ink-secondary mt-4 leading-relaxed">
@@ -115,8 +126,8 @@ export default function StickyEcosystemStack() {
           </Link>
         </Reveal>
 
-        {/* Sticky Stacking Cards Container with Scroll-Linked 3D Depth */}
-        <div className="relative space-y-6 pb-8">
+        {/* Sticky Stacking Cards Container (sticky 3D depth on lg+, unclipped clean stack on mobile) */}
+        <div className="relative space-y-6 pb-4 sm:pb-8">
           {SUBSIDIARIES.map((sub, idx) => {
             const topOffset = 82 + idx * 14;
             const backdropClass = BACKDROPS[idx % BACKDROPS.length];
@@ -131,7 +142,7 @@ export default function StickyEcosystemStack() {
                   top: `${topOffset}px`,
                   zIndex: 10 + idx,
                 }}
-                className="sticky"
+                className="lg:sticky"
               >
                 <article
                   ref={(el) => {
@@ -153,7 +164,7 @@ export default function StickyEcosystemStack() {
                   <div className="grid grid-cols-1 lg:grid-cols-12 min-h-[390px]">
                     {/* Left Visual Stage: Fluted Glass + Real Sector Photography + Official Logo */}
                     <div
-                      className={`lg:col-span-6 ${backdropClass} p-5 sm:p-7 flex flex-col justify-between min-h-[260px]`}
+                      className={`lg:col-span-6 ${backdropClass} p-4 sm:p-7 flex flex-col justify-between min-h-[230px] sm:min-h-[260px]`}
                     >
                       <div className="fluted-glass-overlay" />
 
@@ -196,13 +207,13 @@ export default function StickyEcosystemStack() {
                     </div>
 
                     {/* Right Editorial Content */}
-                    <div className="lg:col-span-6 p-7 sm:p-10 flex flex-col justify-between bg-elevated">
+                    <div className="lg:col-span-6 p-5 sm:p-10 flex flex-col justify-between bg-elevated">
                       <div>
                         <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-brand mb-2.5">
                           Subsidiary {String(idx + 1).padStart(2, "0")} &middot;{" "}
                           {sub.navSubtitle}
                         </p>
-                        <h3 className="editorial-h2 text-[32px] sm:text-[40px] text-ink mb-3">
+                        <h3 className="editorial-h2 text-[26px] sm:text-[40px] text-ink mb-3">
                           {sub.name}
                         </h3>
                         <p className="text-sm sm:text-[15.5px] text-ink-secondary leading-relaxed mb-6">

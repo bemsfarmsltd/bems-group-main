@@ -84,7 +84,7 @@ export default function ProjectsEditorial() {
             >
               {/* Fluted Photo Column */}
               <div
-                className={`lg:col-span-5 fluted-backdrop p-5 sm:p-7 flex items-center justify-center min-h-[320px] ${
+                className={`lg:col-span-5 fluted-backdrop p-4 sm:p-7 flex items-center justify-center min-h-[240px] sm:min-h-[320px] ${
                   idx % 2 === 1 ? "lg:order-2" : ""
                 }`}
               >
@@ -110,7 +110,7 @@ export default function ProjectsEditorial() {
               </div>
 
               {/* Editorial Case Study Body */}
-              <div className="lg:col-span-7 p-7 sm:p-10 flex flex-col justify-between bg-elevated">
+              <div className="lg:col-span-7 p-5 sm:p-10 flex flex-col justify-between bg-elevated">
                 <div>
                   {/* Meta Strip */}
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pb-5 mb-6 border-b border-hairline text-xs">
@@ -145,7 +145,7 @@ export default function ProjectsEditorial() {
                     </div>
                   </div>
 
-                  <h2 className="editorial-h2 text-[30px] sm:text-[38px] text-ink mb-3">
+                  <h2 className="editorial-h2 text-[26px] sm:text-[38px] text-ink mb-3">
                     {study.title}
                   </h2>
                   <p className="text-sm sm:text-[15px] text-ink-secondary leading-relaxed mb-6">
