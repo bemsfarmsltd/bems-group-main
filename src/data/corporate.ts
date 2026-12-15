@@ -1,0 +1,385 @@
+export interface PartnerBrand {
+  name: string;
+  category:
+    | "Technical & Fintech"
+    | "Foreign Collaboration"
+    | "Institutional Client"
+    | "Affiliation";
+  logo?: string;
+  note?: string;
+}
+
+export interface CacRegistration {
+  company: string;
+  rcNumber: string;
+  incorporatedDate: string;
+  role: string;
+}
+
+export interface ExecutiveLeader {
+  name: string;
+  role: string;
+  group: "Executive Leadership" | "GMD Office" | "Subsidiary Leadership";
+  bio?: string;
+  initials: string;
+  hasPortrait?: boolean;
+}
+
+export interface HonorRecognition {
+  title: string;
+  issuer: string;
+  year: string;
+  category: "Industry Award" | "Leadership & Peace" | "Institutional Fellowship";
+}
+
+export interface VerifiedProjectEntry {
+  year: string;
+  title: string;
+  client: string;
+  sector: "GovTech & Software" | "Networking & Security" | "Infrastructure & Solar";
+  subsidiary: string;
+  location: string;
+}
+
+export const CORPORATE_CONTACT = {
+  motto: "Innovative • Timely • Dependable",
+  pillars: ["Integrated Solution", "Technology", "Infrastructure", "Operation"],
+  headquarters: "3 Bende Road, Along Finbarr's Junction, Umuahia, Abia State, Nigeria",
+  regionalFootprint: "Abuja | Umuahia | Okigwe | Accra",
+  globalPresence: "Operating across Nigeria, Ghana & Dubai",
+  email: "Info@thebemsgroup.com",
+  phones: ["+234 803 744 7068", "+234 806 999 1362"],
+  website: "https://www.thebemsgroup.com",
+  hours: "Monday – Friday · 8:00 AM – 5:00 PM (WAT)",
+};
+
+export const PARTNERS_ROW_TECH: PartnerBrand[] = [
+  { name: "Interswitch", category: "Technical & Fintech", logo: "/logos/partners/interswitch.svg" },
+  { name: "Microsoft", category: "Foreign Collaboration", logo: "/logos/partners/microsoft.svg" },
+  { name: "Amazon", category: "Foreign Collaboration", logo: "/logos/partners/amazon.svg" },
+  { name: "Paystack", category: "Technical & Fintech", logo: "/logos/partners/paystack.svg" },
+  { name: "Flutterwave", category: "Technical & Fintech", logo: "/logos/partners/flutterwave.svg" },
+  { name: "GTBank", category: "Technical & Fintech", logo: "/logos/partners/gtbank.svg" },
+  { name: "Moniepoint MFB", category: "Technical & Fintech", logo: "/logos/partners/moniepoint.svg" },
+  { name: "Access Bank", category: "Technical & Fintech", logo: "/logos/partners/access-bank.svg" },
+  { name: "Keystone Bank", category: "Technical & Fintech", logo: "/logos/partners/keystone-bank.svg" },
+  { name: "NIBSS", category: "Technical & Fintech", logo: "/logos/partners/nibss.svg" },
+  { name: "Squad", category: "Technical & Fintech", logo: "/logos/partners/squad.svg" },
+  { name: "Termii", category: "Technical & Fintech", logo: "/logos/partners/termii.svg" },
+  { name: "Grafana Loki", category: "Technical & Fintech", logo: "/logos/partners/grafana-loki.svg" },
+  { name: "Hikvision", category: "Foreign Collaboration", logo: "/logos/partners/hikvision.svg" },
+];
+
+export const PARTNERS_ROW_CLIENTS: PartnerBrand[] = [
+  { name: "USAID", category: "Institutional Client", logo: "/logos/partners/usaid.svg" },
+  { name: "Abia State Government", category: "Institutional Client", logo: "/logos/partners/abia-state.svg" },
+  { name: "Gombe State Government", category: "Institutional Client", logo: "/logos/partners/gombe-state.svg" },
+  { name: "Nigerian Army HQ", category: "Institutional Client", logo: "/logos/partners/nigerian-army-hq.svg" },
+  { name: "UBA", category: "Institutional Client", logo: "/logos/partners/uba.svg" },
+  { name: "MOUAU Umudike", category: "Institutional Client", logo: "/logos/partners/mouau.svg" },
+  { name: "Globacom", category: "Institutional Client", logo: "/logos/partners/glo.svg" },
+  { name: "EduClouds", category: "Technical & Fintech", logo: "/logos/educlouds.png" },
+  { name: "El Roi London University", category: "Technical & Fintech", logo: "/logos/partners/el-roi-london.svg" },
+  { name: "LeibGroup", category: "Foreign Collaboration", logo: "/logos/partners/leibgroup.svg" },
+  { name: "Cyberpact Solutions", category: "Foreign Collaboration", logo: "/logos/partners/cyberpact.svg" },
+  { name: "ATIN", category: "Affiliation", logo: "/logos/partners/atin.svg" },
+  { name: "ISN Hubs", category: "Affiliation", logo: "/logos/partners/isn-hubs.svg" },
+];
+
+export const ADDITIONAL_INSTITUTIONAL_DIRECTORY = [
+  "Nigeria Labour Congress (NLC)",
+  "NRCRI Umudike",
+  "ASOPADEC",
+  "Customary Court of Appeal, Umuahia",
+  "Gregory University, Uturu",
+  "Okigwe Microfinance Bank",
+  "Saclux Industries Ltd",
+  "Lifeline Assembly Inc. (UK)",
+  "Dial a Doctor Direct",
+  "Hyperia",
+  "Tonimas Group",
+  "International Human Rights Parliament (IHRP)",
+  "Astra",
+  "WADA",
+];
+
+export const CAC_REGISTRATIONS: CacRegistration[] = [
+  {
+    company: "Bems Network Limited",
+    rcNumber: "RC 504,912",
+    incorporatedDate: "February 18, 2004",
+    role: "Founding Engineering, Telecommunications & Security Infrastructure Entity",
+  },
+  {
+    company: "Zi-Bems Oil Ltd",
+    rcNumber: "RC 1853071",
+    incorporatedDate: "October 22, 2021",
+    role: "Energy Distribution, Petroleum Logistics & Allied Services Entity",
+  },
+  {
+    company: "BemsSoft Hub Ltd",
+    rcNumber: "RC 7270518",
+    incorporatedDate: "December 19, 2023",
+    role: "Enterprise Software, AI, GovTech & Cloud Platforms Entity",
+  },
+];
+
+export const EXECUTIVE_LEADERSHIP: ExecutiveLeader[] = [
+  {
+    name: "Dr. Pastra Arinze Etie",
+    role: "Founder & Group Managing Director",
+    group: "Executive Leadership",
+    initials: "PE",
+    hasPortrait: true,
+    bio: "25+ years of cross-sector entrepreneurship. Co-founder of the Abia State Innovation Network (since 2002); Fellow of the Fate Institute and Obama Foundation.",
+  },
+  {
+    name: "Grace Onyinyechi Nwosu",
+    role: "Group Executive Director, Corporate Administration",
+    group: "Executive Leadership",
+    initials: "GN",
+    bio: "Leads corporate administration, institutional governance, regulatory compliance, and administrative operations across all group entities.",
+  },
+  {
+    name: "Ugodu Kelechi Emmanuel",
+    role: "Group Executive Director, Operations",
+    group: "Executive Leadership",
+    initials: "UE",
+    bio: "Directs multi-sector project execution, engineering field delivery, partner integration, and operational excellence across Nigeria and West Africa.",
+  },
+];
+
+export const SUBSIDIARY_DIRECTORS: ExecutiveLeader[] = [
+  {
+    name: "John Etim Okon",
+    role: "Executive Director, Bems Network Limited",
+    group: "Subsidiary Leadership",
+    initials: "JO",
+  },
+  {
+    name: "Similowo Odayomi",
+    role: "Team Leader, BemsSoft Hub Ltd",
+    group: "Subsidiary Leadership",
+    initials: "SO",
+  },
+  {
+    name: "Ebuka Etie",
+    role: "Executive Director, Bems Knowledge Transfer Center",
+    group: "Subsidiary Leadership",
+    initials: "EE",
+  },
+  {
+    name: "Walter Onyema",
+    role: "Director, BemsFarms",
+    group: "Subsidiary Leadership",
+    initials: "WO",
+  },
+  {
+    name: "Justice Okeke",
+    role: "Director, The ICT Hub",
+    group: "Subsidiary Leadership",
+    initials: "JK",
+  },
+  {
+    name: "Obi Onydikachi",
+    role: "Executive Director",
+    group: "Subsidiary Leadership",
+    initials: "OO",
+  },
+  {
+    name: "Daramola Mercy Omolade",
+    role: "Secretary, GMD's Office",
+    group: "GMD Office",
+    initials: "DO",
+  },
+  {
+    name: "Frank Dozie Hart",
+    role: "Business Development Officer, GMD's Office",
+    group: "GMD Office",
+    initials: "FH",
+  },
+  {
+    name: "Ngozika Nnabuife",
+    role: "Executive Director, The Baby Angels Foundation",
+    group: "GMD Office",
+    initials: "NN",
+  },
+];
+
+export const HONORS_AND_AWARDS: HonorRecognition[] = [
+  {
+    title: "Outstanding ICT Provider of the Year",
+    issuer: "National Association of Proprietors of Private Schools (NAPPS), Abia State",
+    year: "2017",
+    category: "Industry Award",
+  },
+  {
+    title: "Peace Ambassador",
+    issuer: "Partners for Peace in the Niger Delta (P4P)",
+    year: "2022",
+    category: "Leadership & Peace",
+  },
+  {
+    title: "Kwame Nkrumah Exemplary Leadership Honor",
+    issuer: "West African Students Union Parliament (WASUP)",
+    year: "Regional",
+    category: "Leadership & Peace",
+  },
+  {
+    title: "Icon of Societal Transformation",
+    issuer: "Nigerian Heroes Patriotism Awards",
+    year: "National",
+    category: "Leadership & Peace",
+  },
+  {
+    title: "Global Ambassador",
+    issuer: "Commonwealth Entrepreneurs Club",
+    year: "Global",
+    category: "Institutional Fellowship",
+  },
+  {
+    title: "Farmer's Innovative Award",
+    issuer: "Agricultural Innovation Recognition (Bems Farms)",
+    year: "Sector Award",
+    category: "Industry Award",
+  },
+  {
+    title: "Obama Foundation & Fate Institute Fellow",
+    issuer: "Entrepreneurship & Civic Leadership Fellowships",
+    year: "Fellowship",
+    category: "Institutional Fellowship",
+  },
+  {
+    title: "YALI Network Entrepreneurship Certification",
+    issuer: "Young African Leaders Initiative (YALI)",
+    year: "2015",
+    category: "Institutional Fellowship",
+  },
+];
+
+export const CSR_FOUNDATION = {
+  name: "The Baby Angels Foundation",
+  founded: "2020",
+  founders: "Dr. & Mrs. Pastra Arinze Etie",
+  executiveDirector: "Ngozika Nnabuife",
+  summary:
+    "BEMS GROUP's dedicated corporate social responsibility arm established in 2020 to champion humanitarian outreach, maternal and child welfare, education access, and community upliftment.",
+  website: "https://www.thebabyangelsfoundation.com",
+  email: "info@thebabyangelsfoundation.com",
+  phone: "+234 803 744 7068",
+};
+
+export const VERIFIED_PROJECT_LEDGER: VerifiedProjectEntry[] = [
+  {
+    year: "2023",
+    title: "Enterprise Security Application Deployment",
+    client: "Nigerian Army Headquarters",
+    sector: "GovTech & Software",
+    subsidiary: "BemsSoft Hub Ltd",
+    location: "Abuja, Nigeria",
+  },
+  {
+    year: "2022–2024",
+    title: "SmartAIRS Digital Tax & Revenue Management System",
+    client: "Abia State & Edo State Internal Revenue Services",
+    sector: "GovTech & Software",
+    subsidiary: "SmartAIRS Gov Technologies Ltd",
+    location: "Umuahia & Benin City",
+  },
+  {
+    year: "2022",
+    title: "Judicial IT Infrastructure & Systems Deployment",
+    client: "Customary Court of Appeal",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Umuahia, Abia State",
+  },
+  {
+    year: "2022",
+    title: "Core Banking Local Area Network & Enterprise Setup",
+    client: "Okigwe Microfinance Bank",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Okigwe, Imo State",
+  },
+  {
+    year: "2021",
+    title: "Automated Filling Station Management & Leak Detection",
+    client: "Commercial Petroleum Retailers",
+    sector: "GovTech & Software",
+    subsidiary: "Bems Network Ltd / Zi-Bems",
+    location: "Nigeria",
+  },
+  {
+    year: "2020",
+    title: "100+ Digital Surveillance & Security Deployments",
+    client: "Public & Enterprise Institutions",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Nigeria & Ghana",
+  },
+  {
+    year: "2020",
+    title: "Industrial Campus Networking Infrastructure",
+    client: "Saclux Industries",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Umuahia, Abia State",
+  },
+  {
+    year: "2019",
+    title: "1,000-Mast High-Speed Internet Backbone Rigging",
+    client: "Regional Telecommunications Rollout",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Umuahia & Environs",
+  },
+  {
+    year: "2019",
+    title: "USAID & WADA Solar-Powered Borehole Installations",
+    client: "WADA & USAID Community Water Projects",
+    sector: "Infrastructure & Solar",
+    subsidiary: "BemsStraz / Bems Network",
+    location: "Abia & Akwa Ibom States",
+  },
+  {
+    year: "2019",
+    title: "Solar Street Light Infrastructure Installations",
+    client: "Municipal & Private Estate Stakeholders",
+    sector: "Infrastructure & Solar",
+    subsidiary: "Bems Network Ltd / BemsStraz",
+    location: "Abuja, Abia & Anambra",
+  },
+  {
+    year: "2018",
+    title: "Abia State E-Library & MOUAU Digital Library Systems",
+    client: "Abia State Government & Michael Okpara University",
+    sector: "GovTech & Software",
+    subsidiary: "Bems Network / BemsSoft",
+    location: "Umuahia & Umudike",
+  },
+  {
+    year: "2018",
+    title: "Smart Classroom & Dial-a-Doc Platform Customization",
+    client: "Gregory University & Dial a Doctor Direct",
+    sector: "GovTech & Software",
+    subsidiary: "Bems Network Ltd",
+    location: "Uturu / Regional",
+  },
+  {
+    year: "2017",
+    title: "Nigeria Labour Building CCTV & Gombe Guest House ICT",
+    client: "Nigeria Labour Congress & Gombe State Government",
+    sector: "Networking & Security",
+    subsidiary: "Bems Network Ltd",
+    location: "Abuja & Gombe",
+  },
+  {
+    year: "2016",
+    title: "University E-Library Infrastructure Implementation",
+    client: "Michael Okpara University of Agriculture (MOUAU)",
+    sector: "GovTech & Software",
+    subsidiary: "Bems Network Ltd",
+    location: "Umudike, Abia State",
+  },
+];

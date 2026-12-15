@@ -26,7 +26,10 @@ export default function Footer() {
             </Link>
             <p className="text-sm text-ink-secondary leading-relaxed max-w-xs">
               An indigenous, technology-driven African conglomerate founded in 2004,
-              delivering sustainable innovation across 11 specialized subsidiaries.
+              delivering integrated solutions across 11 specialized subsidiaries.
+            </p>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-brand">
+              Innovative &bull; Timely &bull; Dependable
             </p>
             <div className="flex items-center gap-2 pt-1">
               {[
@@ -177,22 +180,33 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm text-ink-secondary">
               <li>
                 <a
-                  href="mailto:info@bemsgroup.com"
+                  href="mailto:Info@thebemsgroup.com"
                   className="hover:text-brand transition-colors break-all"
                 >
-                  info@bemsgroup.com
+                  Info@thebemsgroup.com
                 </a>
               </li>
               <li>
                 <a
-                  href="tel:+2341234567890"
+                  href="tel:+2348037447068"
                   className="hover:text-brand transition-colors"
                 >
-                  +234 (0) 123 456 7890
+                  +234 803 744 7068
+                </a>
+              </li>
+              <li>
+                <a
+                  href="tel:+2348069991362"
+                  className="hover:text-brand transition-colors"
+                >
+                  +234 806 999 1362
                 </a>
               </li>
               <li className="text-xs text-ink-muted leading-relaxed pt-1">
-                Plot 123, Conglomerate Way, Victoria Island, Lagos, Nigeria
+                3 Bende Road, Along Finbarr&apos;s Junction, Umuahia, Abia State, Nigeria
+              </li>
+              <li className="text-[11px] font-medium text-ink-secondary pt-0.5">
+                Abuja &bull; Umuahia &bull; Okigwe &bull; Accra
               </li>
             </ul>
           </div>

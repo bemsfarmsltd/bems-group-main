@@ -107,6 +107,18 @@ const BEMSSOFT_PRODUCTS: FlagshipProduct[] = [
     category: "Future of Work",
     description: "Remote work connectivity tool keeping distributed teams aligned and productive.",
   },
+  {
+    name: "Swift Workflow",
+    category: "Process Automation",
+    description:
+      "Streamlined enterprise workflow automation and operational task orchestration engine.",
+  },
+  {
+    name: "SchoolCloud",
+    category: "EdTech Platform",
+    description:
+      "Integrated academic records, e-learning, and campus administrative suite.",
+  },
 ];
 
 const ZIBEMS_FLAGSHIP: FlagshipProduct[] = [

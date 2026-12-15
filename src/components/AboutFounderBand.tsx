@@ -39,15 +39,14 @@ export default function AboutFounderBand() {
                 </h2>
                 <div className="space-y-4 text-[15px] sm:text-base text-ink-secondary leading-relaxed mb-8">
                   <p>
-                    Founded in 2004 by <strong className="text-ink">Dr. Pastra Arinze Etie</strong> as
-                    Bems Network Ltd, BEMS GROUP has evolved into a dynamic indigenous
-                    conglomerate blending digital expertise with hands-on execution across
-                    Africa.
+                    Founded in 2004 by <strong className="text-ink">Dr. Pastra Arinze Etie</strong>{" "}
+                    (Fate Institute &amp; Obama Foundation Fellow; co-founder of the Abia State Innovation Network)
+                    as Bems Network Ltd, BEMS GROUP has grown into a dynamic indigenous conglomerate operating across Nigeria, Ghana, and Dubai.
                   </p>
                   <p>
-                    Today, our dedicated teams operate across 11 specialized subsidiaries—from
-                    custom software, AI education, and telecommunications to sustainable
-                    agribusiness, civil engineering, energy distribution, and logistics.
+                    Guided by our motto — <strong className="text-ink">Innovative &bull; Timely &bull; Dependable</strong> —
+                    our 11 specialized subsidiaries span custom software, GovTech, AI education,
+                    telecommunications, civil engineering, sustainable agribusiness, energy distribution, and logistics.
                   </p>
                 </div>
 

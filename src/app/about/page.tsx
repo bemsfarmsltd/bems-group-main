@@ -7,6 +7,17 @@ import Reveal from "@/components/Reveal";
 import EditorialPageBanner from "@/components/EditorialPageBanner";
 import AnimatedCounter from "@/components/AnimatedCounter";
 import JourneyTimeline from "@/components/JourneyTimeline";
+import {
+  EXECUTIVE_LEADERSHIP,
+  SUBSIDIARY_DIRECTORS,
+  CAC_REGISTRATIONS,
+  PARTNERS_ROW_TECH,
+  PARTNERS_ROW_CLIENTS,
+  ADDITIONAL_INSTITUTIONAL_DIRECTORY,
+  HONORS_AND_AWARDS,
+  CSR_FOUNDATION,
+  CORPORATE_CONTACT,
+} from "@/data/corporate";
 
 export const metadata: Metadata = {
   title: "About Us | BEMS GROUP – Founded 2004",
@@ -173,20 +184,25 @@ export default function AboutPage() {
                   <div className="space-y-4 text-[15.5px] text-ink-secondary leading-[1.7]">
                     <p>
                       Founded in 2004 by Dr. Pastra Arinze Etie, The Bems Group began as
-                      Bems Network Ltd, a bold venture rooted in a commitment to
-                      innovation and quality. Under Dr. Etie’s visionary leadership, Bems
-                      Network Ltd evolved into the dynamic conglomerate it is today.
+                      Bems Network Ltd, a bold venture rooted in 25+ years of cross-sector
+                      entrepreneurial commitment to quality and innovation. A co-founder of
+                      the Abia State Innovation Network (since 2002) and Fellow of both the
+                      Fate Institute and Obama Foundation, Dr. Etie guides the group&apos;s
+                      expansion across Nigeria, Ghana, and Dubai.
                     </p>
                     <p>
-                      Our mission is simple but powerful: to improve the quality of life
-                      and work for clients in both the public and private sectors by
-                      designing, developing, building, procuring, and supporting a wide
-                      array of technology-driven services tailored to evolving demands.
+                      Operating under the corporate motto{" "}
+                      <strong className="text-ink">{CORPORATE_CONTACT.motto}</strong>, our
+                      four foundational pillars —{" "}
+                      <strong className="text-ink">
+                        {CORPORATE_CONTACT.pillars.join(" · ")}
+                      </strong>{" "}
+                      — unite digital engineering with large-scale physical delivery.
                     </p>
                     <p>
-                      Today, The Bems Group stands at the forefront of digital
+                      Today, The Bems Group stands at the forefront of institutional digital
                       transformation, delivering advanced, integrated services that
-                      reshape business practices and elevate communities across Africa.
+                      elevate public agencies, enterprises, and communities across Africa.
                     </p>
                   </div>
                   <blockquote className="pt-3 pl-5 border-l-2 border-brand">
@@ -320,6 +336,267 @@ export default function AboutPage() {
             </div>
 
             <JourneyTimeline milestones={TIMELINE} />
+          </div>
+        </section>
+
+        {/* Executive Leadership & Subsidiary Directors */}
+        <section
+          id="leadership"
+          className="scroll-mt-24 py-16 md:py-24 bg-surface border-y border-hairline"
+        >
+          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-3xl mx-auto text-center mb-12">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+                Governance &amp; Stewardship
+              </p>
+              <h2 className="editorial-h2 text-[36px] sm:text-[48px] text-ink mb-3">
+                Executive leadership &amp; subsidiary directors
+              </h2>
+              <p className="text-sm sm:text-base text-ink-secondary">
+                Cross-disciplinary leaders guiding operations across{" "}
+                {CORPORATE_CONTACT.regionalFootprint}.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+              {EXECUTIVE_LEADERSHIP.map((leader) => (
+                <div
+                  key={leader.name}
+                  className="rounded-[20px] bg-elevated border border-hairline p-7 flex flex-col justify-between"
+                >
+                  <div>
+                    <div className="w-12 h-12 rounded-[12px] bg-[#17171A] text-white border-t-2 border-t-[#FB5802] text-sm font-bold flex items-center justify-center mb-5">
+                      {leader.initials}
+                    </div>
+                    <h3 className="editorial-serif text-2xl text-ink mb-1">
+                      {leader.name}
+                    </h3>
+                    <p className="text-xs font-semibold uppercase tracking-[0.14em] text-brand mb-3">
+                      {leader.role}
+                    </p>
+                    {leader.bio && (
+                      <p className="text-sm text-ink-secondary leading-relaxed">
+                        {leader.bio}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="rounded-[22px] bg-elevated border border-hairline p-7 sm:p-9">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-ink-muted text-center mb-6">
+                GMD&apos;s Office &amp; Operating Company Leadership
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                {SUBSIDIARY_DIRECTORS.map((person) => (
+                  <div
+                    key={person.name}
+                    className="flex items-center gap-3.5 rounded-[14px] bg-surface border border-hairline p-4"
+                  >
+                    <div className="w-10 h-10 rounded-[10px] bg-brand-soft text-brand text-xs font-bold flex items-center justify-center flex-shrink-0">
+                      {person.initials}
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-sm font-bold text-ink truncate">
+                        {person.name}
+                      </p>
+                      <p className="text-xs text-ink-secondary leading-snug">
+                        {person.role}
+                      </p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Partners, Technical Alliances & Institutional Clients Directory */}
+        <section id="partners" className="scroll-mt-24 py-16 md:py-24">
+          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="max-w-3xl mx-auto text-center mb-12">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+                Alliances &amp; Institutional Trust
+              </p>
+              <h2 className="editorial-h2 text-[36px] sm:text-[48px] text-ink mb-3">
+                Partners, technical alliances &amp; clients since 2004
+              </h2>
+              <p className="text-sm sm:text-base text-ink-secondary">
+                Collaborating with leading payment switches, global cloud vendors,
+                financial institutions, and public-sector bodies across Africa and beyond.
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 mb-10">
+              {[...PARTNERS_ROW_TECH, ...PARTNERS_ROW_CLIENTS].map((partner) => (
+                <div
+                  key={`${partner.category}-${partner.name}`}
+                  className="rounded-[16px] bg-elevated border border-hairline p-4 flex flex-col items-center justify-center gap-2.5 hover:border-brand/50 transition-colors"
+                >
+                  <div className="w-full h-14 rounded-[10px] bg-white border border-black/5 px-3 flex items-center justify-center">
+                    {partner.logo ? (
+                      <div
+                        className={`relative ${
+                          partner.logo.endsWith("educlouds.png")
+                            ? "w-12 h-11"
+                            : "w-32 h-9"
+                        }`}
+                      >
+                        <Image
+                          src={partner.logo}
+                          alt={`${partner.name} logo`}
+                          fill
+                          unoptimized
+                          className="object-contain"
+                        />
+                      </div>
+                    ) : (
+                      <span className="text-xs font-bold text-[#17171A]">
+                        {partner.name}
+                      </span>
+                    )}
+                  </div>
+                  <p className="text-[10px] font-semibold uppercase tracking-wider text-ink-muted text-center">
+                    {partner.category}
+                  </p>
+                </div>
+              ))}
+            </div>
+
+            <div className="rounded-[20px] bg-surface border border-hairline p-6 sm:p-8 text-center">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand mb-4">
+                Additional Institutional Clients &amp; Global Affiliations
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                {ADDITIONAL_INSTITUTIONAL_DIRECTORY.map((org) => (
+                  <span
+                    key={org}
+                    className="px-3.5 py-1.5 rounded-full bg-elevated border border-hairline text-xs font-medium text-ink-secondary"
+                  >
+                    {org}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Corporate Registrations (CAC) & Honors */}
+        <section
+          id="governance"
+          className="scroll-mt-24 py-16 md:py-24 bg-surface border-y border-hairline"
+        >
+          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+            <div>
+              <div className="max-w-3xl mx-auto text-center mb-10">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+                  Corporate Governance &amp; Compliance
+                </p>
+                <h2 className="editorial-h2 text-[34px] sm:text-[44px] text-ink mb-3">
+                  Verified CAC registrations &amp; ethical charter
+                </h2>
+                <p className="text-sm text-ink-secondary">
+                  Registered with the Corporate Affairs Commission (Nigeria) and anchored
+                  in Transparency, Accountability, Respect, and Compliance.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+                {CAC_REGISTRATIONS.map((reg) => (
+                  <div
+                    key={reg.rcNumber}
+                    className="rounded-[18px] bg-elevated border border-hairline p-6"
+                  >
+                    <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand mb-2">
+                      {reg.rcNumber}
+                    </p>
+                    <h3 className="editorial-serif text-2xl text-ink mb-1">
+                      {reg.company}
+                    </h3>
+                    <p className="text-xs font-medium text-ink-muted mb-3">
+                      Incorporated {reg.incorporatedDate}
+                    </p>
+                    <p className="text-xs sm:text-sm text-ink-secondary leading-relaxed">
+                      {reg.role}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Curated Honors & Industry Recognitions */}
+            <div>
+              <div className="max-w-3xl mx-auto text-center mb-10">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+                  Awards &amp; Recognition
+                </p>
+                <h2 className="editorial-h2 text-[34px] sm:text-[44px] text-ink">
+                  Selected honors, awards &amp; fellowships
+                </h2>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                {HONORS_AND_AWARDS.map((item) => (
+                  <div
+                    key={item.title}
+                    className="rounded-[16px] bg-elevated border border-hairline p-5 flex flex-col justify-between"
+                  >
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-3">
+                        <span className="text-[10px] font-bold uppercase tracking-wider text-brand">
+                          {item.category}
+                        </span>
+                        <span className="text-[11px] font-semibold text-ink-muted">
+                          {item.year}
+                        </span>
+                      </div>
+                      <h3 className="text-sm font-bold text-ink mb-1.5 leading-snug">
+                        {item.title}
+                      </h3>
+                    </div>
+                    <p className="text-xs text-ink-secondary leading-relaxed">
+                      {item.issuer}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* CSR — The Baby Angels Foundation */}
+        <section className="py-16 md:py-20">
+          <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="rounded-[24px] bg-elevated border border-hairline p-8 sm:p-12 text-center max-w-4xl mx-auto">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+                Corporate Social Responsibility &bull; Est. {CSR_FOUNDATION.founded}
+              </p>
+              <h2 className="editorial-h2 text-[34px] sm:text-[44px] text-ink mb-4">
+                {CSR_FOUNDATION.name}
+              </h2>
+              <p className="text-sm sm:text-base text-ink-secondary leading-relaxed max-w-2xl mx-auto mb-6">
+                {CSR_FOUNDATION.summary} Founded by {CSR_FOUNDATION.founders} and
+                directed by {CSR_FOUNDATION.executiveDirector}.
+              </p>
+              <div className="flex flex-wrap items-center justify-center gap-3">
+                <a
+                  href={CSR_FOUNDATION.website}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary"
+                >
+                  <span>Visit thebabyangelsfoundation.com</span>
+                  <span>→</span>
+                </a>
+                <a
+                  href={`mailto:${CSR_FOUNDATION.email}`}
+                  className="btn-secondary"
+                >
+                  <span>{CSR_FOUNDATION.email}</span>
+                </a>
+              </div>
+            </div>
           </div>
         </section>
 

@@ -8,14 +8,32 @@ import {
   PROJECT_CATEGORIES,
   type ProjectCategory,
 } from "@/data/projects";
+import {
+  VERIFIED_PROJECT_LEDGER,
+  type VerifiedProjectEntry,
+} from "@/data/corporate";
+
+const LEDGER_SECTORS: Array<VerifiedProjectEntry["sector"] | "All"> = [
+  "All",
+  "GovTech & Software",
+  "Networking & Security",
+  "Infrastructure & Solar",
+];
 
 export default function ProjectsEditorial() {
   const [category, setCategory] = useState<ProjectCategory | "All">("All");
+  const [ledgerFilter, setLedgerFilter] =
+    useState<VerifiedProjectEntry["sector"] | "All">("All");
 
   const filtered =
     category === "All"
       ? PROJECTS
       : PROJECTS.filter((p) => p.category === category);
+
+  const filteredLedger =
+    ledgerFilter === "All"
+      ? VERIFIED_PROJECT_LEDGER
+      : VERIFIED_PROJECT_LEDGER.filter((entry) => entry.sector === ledgerFilter);
 
   return (
     <>
@@ -186,6 +204,71 @@ export default function ProjectsEditorial() {
               </div>
             </article>
           ))}
+        </div>
+      </section>
+
+      {/* Verified Multi-Sector Track Record (2016–2024) */}
+      <section className="py-16 md:py-24 bg-surface border-t border-hairline">
+        <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-3xl mx-auto text-center mb-10">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-brand mb-3">
+              Verified Institutional Track Record
+            </p>
+            <h2 className="editorial-h2 text-[34px] sm:text-[46px] text-ink mb-4">
+              Selected deployments &amp; public-sector engagements (2016–2024)
+            </h2>
+            <p className="text-sm sm:text-base text-ink-secondary leading-relaxed">
+              Proven execution across federal institutions, state governments, universities,
+              financial institutions, and international development initiatives.
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center justify-center gap-2 mb-10">
+            {LEDGER_SECTORS.map((sec) => (
+              <button
+                key={sec}
+                type="button"
+                onClick={() => setLedgerFilter(sec)}
+                className={`px-4 py-2 rounded-[10px] text-xs font-semibold transition-all cursor-pointer ${
+                  ledgerFilter === sec
+                    ? "bg-brand text-white"
+                    : "bg-elevated border border-hairline text-ink-secondary hover:text-ink"
+                }`}
+              >
+                {sec}
+              </button>
+            ))}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {filteredLedger.map((entry) => (
+              <div
+                key={`${entry.year}-${entry.title}`}
+                className="rounded-[18px] bg-elevated border border-hairline p-6 flex flex-col justify-between hover:border-brand/50 transition-colors"
+              >
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-3">
+                    <span className="px-2.5 py-1 rounded-full bg-brand-soft text-brand text-[10px] font-bold uppercase tracking-wider">
+                      {entry.sector}
+                    </span>
+                    <span className="text-xs font-bold text-ink tabular-nums">
+                      {entry.year}
+                    </span>
+                  </div>
+                  <h3 className="editorial-serif text-xl text-ink mb-2 leading-snug">
+                    {entry.title}
+                  </h3>
+                  <p className="text-xs font-semibold text-ink-secondary mb-4">
+                    Client: <span className="text-ink">{entry.client}</span>
+                  </p>
+                </div>
+                <div className="pt-3 border-t border-hairline flex items-center justify-between gap-2 text-[11px] text-ink-muted">
+                  <span className="font-medium text-brand">{entry.subsidiary}</span>
+                  <span>{entry.location}</span>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
     </>

@@ -33,7 +33,7 @@ const GROUP_METRICS = [
   { value: "11", label: "Operating Subsidiaries" },
   { value: "300+", label: "Projects Delivered" },
   { value: "500+", label: "Satisfied Clients" },
-  { value: "5", label: "Industry Awards" },
+  { value: "8+", label: "Awards & Honors" },
 ];
 
 export default function HeroEditorial() {

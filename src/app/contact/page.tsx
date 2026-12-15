@@ -8,7 +8,7 @@ import ContactFormFramer from "@/components/ContactFormFramer";
 export const metadata: Metadata = {
   title: "Contact Us | BEMS GROUP",
   description:
-    "Connect with BEMS GROUP headquarters in Lagos, Nigeria for service quotes, project proposals, subsidiary inquiries, and partnerships.",
+    "Connect with BEMS GROUP operational headquarters in Umuahia and offices across Abuja, Okigwe, and Accra for service quotes, project proposals, and strategic partnerships.",
 };
 
 export default function ContactPage() {
@@ -49,10 +49,10 @@ export default function ContactPage() {
                     Email
                   </p>
                   <a
-                    href="mailto:info@bemsgroup.com"
-                    className="editorial-serif text-2xl text-ink hover:text-brand transition-colors"
+                    href="mailto:Info@thebemsgroup.com"
+                    className="editorial-serif text-2xl text-ink hover:text-brand transition-colors break-all"
                   >
-                    info@bemsgroup.com
+                    Info@thebemsgroup.com
                   </a>
                 </div>
 
@@ -60,20 +60,31 @@ export default function ContactPage() {
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted mb-1">
                     Phone
                   </p>
-                  <a
-                    href="tel:+2341234567890"
-                    className="editorial-serif text-2xl text-ink hover:text-brand transition-colors"
-                  >
-                    +234 (0) 123 456 7890
-                  </a>
+                  <div className="space-y-1">
+                    <a
+                      href="tel:+2348037447068"
+                      className="block editorial-serif text-2xl text-ink hover:text-brand transition-colors"
+                    >
+                      +234 803 744 7068
+                    </a>
+                    <a
+                      href="tel:+2348069991362"
+                      className="block text-base font-semibold text-ink-secondary hover:text-brand transition-colors"
+                    >
+                      +234 806 999 1362
+                    </a>
+                  </div>
                 </div>
 
                 <div>
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink-muted mb-1">
-                    Headquarters
+                    Operational Headquarters
                   </p>
                   <p className="text-ink-secondary leading-relaxed">
-                    Plot 123, Conglomerate Way, Victoria Island, Lagos, Nigeria
+                    3 Bende Road, Along Finbarr&apos;s Junction, Umuahia, Abia State, Nigeria
+                  </p>
+                  <p className="text-xs font-medium text-brand mt-1.5">
+                    Abuja &bull; Umuahia &bull; Okigwe &bull; Accra (Nigeria, Ghana &amp; Dubai)
                   </p>
                   <p className="text-xs text-ink-muted mt-1">
                     Monday – Friday &middot; 8:00 AM – 5:00 PM (WAT)

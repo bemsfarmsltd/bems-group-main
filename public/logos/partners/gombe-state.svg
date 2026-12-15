@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 56" fill="none">
+  <path d="M28 11l14 6v12c0 8-6 13-14 16-8-3-14-8-14-16V17l14-6z" fill="#116530"/>
+  <circle cx="28" cy="27" r="6" fill="#E8B923"/>
+  <text x="50" y="26" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="800" fill="#116530">GOMBE STATE</text>
+  <text x="50" y="40" font-family="Inter, 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#4B5563">Government</text>
+</svg>
