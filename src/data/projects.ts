@@ -66,7 +66,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "smartairs-gov",
     year: "2024",
     status: "Active Platform",
-    image: "/project_smartairs.png",
+    image: "/images/project-smartirs-app.jpg",
     summary:
       "Digital Internally Generated Revenue (IGR) and tax collection operating system powering multi-channel state tax assessment, instant e-receipts, and POS/NFC transit collections across Edo (Smarteirs), Abia (SmartAirs), and Imo (SmartIIRS).",
     challenge:
