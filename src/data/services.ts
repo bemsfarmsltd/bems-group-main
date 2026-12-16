@@ -370,7 +370,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "Bems Farms",
     subsidiarySlug: "bems-farms",
-    previewImage: "/images/farm-cassava-maize.jpg",
+    previewImage: "/images/bems-farms-store.jpg",
   },
   {
     id: "construction",

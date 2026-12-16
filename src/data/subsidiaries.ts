@@ -750,7 +750,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     logoOrientation: "wide",
     websiteUrl: "https://bemsfarms.com",
     websiteLabel: "bemsfarms.com",
-    heroImage: "/images/farm-cassava-maize.jpg",
+    heroImage: "/images/bems-farms-store.jpg",
     relatedServiceId: "agriculture",
     relatedServiceLabel: "Agricultural Services",
   },

@@ -90,7 +90,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "bems-farms",
     year: "2024",
     status: "Ongoing",
-    image: "/images/farm-cassava-maize.jpg",
+    image: "/images/bems-farms-store.jpg",
     summary:
       "Modern multi-crop agricultural expansion integrating precision irrigation, soil health research, humane livestock operations, and renewable farm infrastructure.",
     challenge:
