@@ -81,6 +81,54 @@ export const PROJECTS: ProjectCaseStudy[] = [
     featuredCaseStudy: true,
   },
   {
+    slug: "studio-arella-platform",
+    title: "Studio Arella Creator & Digital Screen Platform",
+    category: "Technology",
+    location: "Nigeria (studioarella.com)",
+    client: "Advertisers, Podcasters & Digital Screen Owners",
+    subsidiaryName: "Studio Arella",
+    subsidiarySlug: "studio-arella",
+    year: "2025",
+    status: "Active Platform",
+    image: "/images/studio-arella-headphones.jpg",
+    summary:
+      "Full-stack web and creator mobile platform powering 4K digital billboard campaigns, acoustically treated podcast studio bookings, podcast publishing, ad creative management, and instant NGN wallet settlements.",
+    challenge:
+      "Media buyers, podcasters, and screen owners lacked a unified platform combining live digital screen inventory, studio session reservations, and automated multi-rail Nigerian payment reconciliation without double-booking conflicts.",
+    solution:
+      "Engineered a Next.js, TypeScript, and Node.js/Express + PostgreSQL platform (api.studioarella.com) featuring 5-minute conflict-free slot locking for both billboard campaigns and podcast studio bookings, Google One-Tap + 2FA/OTP authentication, creator show publishing, and integrated NGN Wallet, saved-card, and Monnify checkout rails.",
+    outcomes: [
+      "Unified 2-step hold-and-pay booking engine eliminating scheduling conflicts across screens and studio rooms",
+      "Dual-sided marketplace serving advertisers, podcast creators, and verified screen owners",
+      "Multi-rail NGN settlement combining in-app wallets, saved card authorizations, and Monnify checkout verification",
+    ],
+    featuredCaseStudy: true,
+  },
+  {
+    slug: "bems-farms-ecommerce",
+    title: "Bems Farms Digital Storefront & E-Commerce App",
+    category: "Technology",
+    location: "Nigeria (bemsfarms.com)",
+    client: "Retail Households, Hospitality & Agribusiness Buyers",
+    subsidiaryName: "Bems Farms",
+    subsidiarySlug: "bems-farms",
+    year: "2025",
+    status: "Active Platform",
+    image: "/images/bems-farms-store.jpg",
+    summary:
+      "Direct-to-consumer and wholesale agribusiness e-commerce application connecting fresh Nigerian harvests, processed staples, and livestock produce from Bems Farms and its retail grocery store straight to customers online.",
+    challenge:
+      "Fresh farm harvests and grocery staples faced fragmented ordering workflows and middleman friction between farm production, retail store inventory, and end buyers.",
+    solution:
+      "Built the digital storefront and ordering workflow for Bems Farms (bemsfarms.com) uniting live produce categorization, basket checkout, store inventory sync with Bems Farms Premium Grocery, and coordinated dispatch fulfillment.",
+    outcomes: [
+      "Direct farm-to-door digital ordering for fresh produce, grains, oils, and pantry staples",
+      "Seamless retail and bulk wholesale order management synced with store operations",
+      "Transparent pricing and coordinated delivery logistics across group channels",
+    ],
+    featuredCaseStudy: true,
+  },
+  {
     slug: "bems-farms-expansion",
     title: "BEMS Farms Sustainable Expansion",
     category: "Agriculture",

@@ -3,19 +3,23 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { PROJECTS } from "@/data/projects";
+import { PROJECTS, PROJECT_CATEGORIES, type ProjectCaseStudy } from "@/data/projects";
 import Reveal from "@/components/Reveal";
 
+const HOME_TABS: ProjectCaseStudy[] = PROJECT_CATEGORIES.map((cat) =>
+  PROJECTS.find((p) => p.category === cat)
+).filter((p): p is ProjectCaseStudy => Boolean(p));
+
 export default function FeaturedProjectsTabs() {
-  const [activeSlug, setActiveSlug] = useState(PROJECTS[0].slug);
+  const [activeSlug, setActiveSlug] = useState(HOME_TABS[0].slug);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const pillRef = useRef<HTMLDivElement>(null);
 
   const activeIndex = Math.max(
-    PROJECTS.findIndex((p) => p.slug === activeSlug),
+    HOME_TABS.findIndex((p) => p.slug === activeSlug),
     0
   );
-  const current = PROJECTS[activeIndex] ?? PROJECTS[0];
+  const current = HOME_TABS[activeIndex] ?? HOME_TABS[0];
 
   useEffect(() => {
     const updatePill = () => {
@@ -69,7 +73,7 @@ export default function FeaturedProjectsTabs() {
             <span className="absolute left-4 right-4 bottom-0 h-[2px] rounded-t-full bg-brand" />
           </div>
 
-          {PROJECTS.map((project, idx) => {
+          {HOME_TABS.map((project, idx) => {
             const active = project.slug === current.slug;
             return (
               <button
