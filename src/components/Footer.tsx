@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import ThemeSwitchInline from "@/components/ThemeSwitchInline";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -215,7 +216,7 @@ export default function Footer() {
         {/* Bottom Legal Row */}
         <div className="pt-7 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ink-muted">
           <p>&copy; {year} BEMS GROUP. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             <Link href="/privacy" className="hover:text-brand transition-colors">
               Privacy Policy
             </Link>
@@ -225,6 +226,7 @@ export default function Footer() {
             <Link href="/privacy#cookies" className="hover:text-brand transition-colors">
               Cookie Policy
             </Link>
+            <ThemeSwitchInline compact />
           </div>
         </div>
       </div>

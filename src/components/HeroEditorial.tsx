@@ -226,12 +226,12 @@ export default function HeroEditorial() {
 
           <div
             aria-live="polite"
-            className="hero-rise min-h-[44px] sm:min-h-[28px] flex flex-col sm:flex-row items-center justify-center gap-x-2.5 gap-y-1 text-[10.5px] sm:text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/80"
+            className="hero-rise min-h-[46px] sm:min-h-[28px] flex flex-col sm:flex-row items-center justify-center gap-x-2.5 gap-y-1 text-[10px] sm:text-xs font-semibold uppercase tracking-[0.12em] sm:tracking-[0.16em] text-white/80 px-1"
             style={{ animationDelay: "500ms" }}
           >
             <span className="text-[#FF8A4C]">Innovative &bull; Timely &bull; Dependable</span>
             <span className="hidden sm:inline text-white/30">|</span>
-            <span className="text-white/95 tracking-[0.08em] sm:tracking-[0.12em] text-center">
+            <span className="text-white/95 tracking-[0.04em] sm:tracking-[0.12em] text-center max-w-full">
               {typedText}
               <span aria-hidden="true" className="typewriter-cursor" />
             </span>
