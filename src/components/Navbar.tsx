@@ -217,24 +217,23 @@ export default function Navbar() {
                 Contact us
               </Link>
 
-              {/* Mobile Hamburger */}
+              {/* Mobile Hamburger (Icon-Only) */}
               <button
                 type="button"
                 onClick={() => setMobileOpen(!mobileOpen)}
                 aria-expanded={mobileOpen}
-                aria-label="Toggle mobile menu"
-                className="lg:hidden h-9 sm:h-10 px-3 rounded-[10px] bg-cta text-cta-text text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
+                className="lg:hidden w-10 h-10 rounded-[10px] bg-elevated border border-hairline hover:border-brand text-ink flex items-center justify-center transition-colors cursor-pointer"
               >
                 {mobileOpen ? (
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12" />
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.9" d="M6 18L18 6M6 6l12 12" />
                   </svg>
                 ) : (
-                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.9" d="M4 7h16M4 12h16M4 17h16" />
                   </svg>
                 )}
-                <span>{mobileOpen ? "Close" : "Menu"}</span>
               </button>
             </div>
           </div>
