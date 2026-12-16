@@ -89,7 +89,7 @@ export default function ProjectsEditorial() {
                 }`}
               >
                 <div className="fluted-glass-overlay" />
-                <div className="relative z-10 w-full aspect-[4/3] lg:aspect-square max-h-[440px] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl bg-[#141416]">
+                <div className="relative z-10 w-full aspect-[4/3] max-h-[440px] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl bg-[#141416]">
                   <Image
                     src={study.image}
                     alt={study.title}

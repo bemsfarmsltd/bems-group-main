@@ -90,7 +90,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "studio-arella",
     year: "2025",
     status: "Active Platform",
-    image: "/images/studio-arella-headphones.jpg",
+    image: "/images/project-studio-arella-app.jpg",
     summary:
       "Full-stack web and creator mobile platform powering 4K digital billboard campaigns, acoustically treated podcast studio bookings, podcast publishing, ad creative management, and instant NGN wallet settlements.",
     challenge:
@@ -114,17 +114,17 @@ export const PROJECTS: ProjectCaseStudy[] = [
     subsidiarySlug: "bems-farms",
     year: "2025",
     status: "Active Platform",
-    image: "/images/bems-farms-store.jpg",
+    image: "/images/project-bems-farms-app.jpg",
     summary:
-      "Direct-to-consumer and wholesale agribusiness e-commerce application connecting fresh Nigerian harvests, processed staples, and livestock produce from Bems Farms and its retail grocery store straight to customers online.",
+      "Direct-to-consumer and wholesale agribusiness e-commerce web app (bemsfarms.com) connecting fresh Nigerian harvests, Bems Originals packaged staples, cold-pressed oils, and retail store stock straight to shoppers online.",
     challenge:
-      "Fresh farm harvests and grocery staples faced fragmented ordering workflows and middleman friction between farm production, retail store inventory, and end buyers.",
+      "Fresh farm harvests and everyday pantry staples faced fragmented ordering workflows, low product authenticity transparency, and middleman friction between farm operations, grocery retail, and end buyers.",
     solution:
-      "Built the digital storefront and ordering workflow for Bems Farms (bemsfarms.com) uniting live produce categorization, basket checkout, store inventory sync with Bems Farms Premium Grocery, and coordinated dispatch fulfillment.",
+      "Built the installable BemsFarms web application (PWA) uniting curated category shopping, Bems Originals packaged lines, Chef Bems culinary guides, product verification, live delivery tracking, and instant search across fresh harvests and staples.",
     outcomes: [
-      "Direct farm-to-door digital ordering for fresh produce, grains, oils, and pantry staples",
-      "Seamless retail and bulk wholesale order management synced with store operations",
-      "Transparent pricing and coordinated delivery logistics across group channels",
+      "Unified online storefront for fresh produce, stone-free grains, pantry staples, and Bems Originals",
+      "Installable Progressive Web App (PWA) experience with order history, verification, and delivery tracking",
+      "Real-time inventory alignment with the Bems Farms Premium Grocery physical outlet",
     ],
     featuredCaseStudy: true,
   },
