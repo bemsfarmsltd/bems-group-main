@@ -658,8 +658,7 @@ export const SUBSIDIARIES: Subsidiary[] = [
     logoOrientation: "square",
     websiteUrl: "https://studioarella.com",
     websiteLabel: "studioarella.com",
-    heroImage:
-      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1400&q=85",
+    heroImage: "/images/studio-arella-set.jpg",
     relatedServiceId: "podcast",
     relatedServiceLabel: "Podcast Studio",
   },

@@ -24,6 +24,7 @@ export interface ServiceNavItem {
   subsidiaryName: string;
   subsidiarySlug: string;
   previewImage: string;
+  heroBackdropImage?: string;
 }
 
 export const SERVICE_PRACTICE_GROUPS: ServicePracticeGroup[] = [
@@ -312,8 +313,8 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     ],
     subsidiaryName: "Studio Arella",
     subsidiarySlug: "studio-arella",
-    previewImage:
-      "https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1200&q=85",
+    previewImage: "/images/studio-arella-set.jpg",
+    heroBackdropImage: "/images/studio-arella-headphones.jpg",
   },
   {
     id: "agriculture",

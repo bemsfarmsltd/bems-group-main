@@ -74,7 +74,7 @@ export default async function ServiceDetailPage({
         <section className="relative overflow-hidden bg-[#111113] text-white border-b border-hairline">
           <div className="absolute inset-0 pointer-events-none">
             <Image
-              src={service.previewImage}
+              src={service.heroBackdropImage ?? service.previewImage}
               alt={service.title}
               fill
               priority
