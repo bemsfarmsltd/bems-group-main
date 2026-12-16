@@ -84,12 +84,12 @@ export default function ProjectsEditorial() {
             >
               {/* Fluted Photo Column */}
               <div
-                className={`lg:col-span-5 fluted-backdrop p-4 sm:p-7 flex items-center justify-center min-h-[240px] sm:min-h-[320px] ${
+                className={`lg:col-span-6 fluted-backdrop p-3 sm:p-4 flex items-center justify-center min-h-[260px] sm:min-h-[360px] ${
                   idx % 2 === 1 ? "lg:order-2" : ""
                 }`}
               >
                 <div className="fluted-glass-overlay" />
-                <div className="relative z-10 w-full aspect-[4/3] max-h-[440px] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl bg-[#141416]">
+                <div className="relative z-10 w-full aspect-[4/3] rounded-[16px] overflow-hidden border border-white/25 shadow-2xl bg-[#141416]">
                   <Image
                     src={study.image}
                     alt={study.title}
@@ -110,7 +110,7 @@ export default function ProjectsEditorial() {
               </div>
 
               {/* Editorial Case Study Body */}
-              <div className="lg:col-span-7 p-5 sm:p-10 flex flex-col justify-between bg-elevated">
+              <div className="lg:col-span-6 p-5 sm:p-9 flex flex-col justify-between bg-elevated">
                 <div>
                   {/* Meta Strip */}
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pb-5 mb-6 border-b border-hairline text-xs">
