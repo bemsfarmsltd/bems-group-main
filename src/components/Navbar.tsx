@@ -104,7 +104,7 @@ export default function Navbar() {
             <Link
               href="/"
               onClick={closeAll}
-              className="flex items-center gap-2.5 flex-shrink-0 group"
+              className="flex items-center gap-2 sm:gap-2.5 flex-shrink-0 group"
             >
               <div className="relative w-8 h-8 rounded-[8px] bg-white border border-hairline flex items-center justify-center p-0.5 overflow-hidden shadow-2xs">
                 <Image
@@ -116,7 +116,7 @@ export default function Navbar() {
                   priority
                 />
               </div>
-              <span className="editorial-serif text-[21px] leading-none tracking-[-0.02em] text-ink whitespace-nowrap">
+              <span className="editorial-serif text-[18px] sm:text-[21px] leading-none tracking-[-0.02em] text-ink whitespace-nowrap">
                 Bems Group
               </span>
             </Link>
@@ -198,15 +198,6 @@ export default function Navbar() {
               </Link>
 
               <Link
-                href="/testimonials"
-                onMouseEnter={() => setServicesOpen(false)}
-                onClick={closeAll}
-                className={navLinkClass("/testimonials")}
-              >
-                Testimonials
-              </Link>
-
-              <Link
                 href="/faq"
                 onMouseEnter={() => setServicesOpen(false)}
                 onClick={closeAll}
@@ -217,12 +208,12 @@ export default function Navbar() {
             </nav>
 
             {/* Right Controls: Theme Toggle + Contact CTA */}
-            <div className="flex items-center gap-2.5 flex-shrink-0">
+            <div className="flex items-center gap-2 sm:gap-2.5 flex-shrink-0">
               <button
                 type="button"
                 onClick={toggleTheme}
                 aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
-                className="w-10 h-10 rounded-[10px] bg-elevated border border-hairline hover:border-brand text-ink flex items-center justify-center transition-all duration-150 cursor-pointer"
+                className="w-9 h-9 sm:w-10 sm:h-10 rounded-[10px] bg-elevated border border-hairline hover:border-brand text-ink flex items-center justify-center transition-all duration-150 cursor-pointer"
               >
                 {theme === "dark" ? (
                   <svg
@@ -259,7 +250,7 @@ export default function Navbar() {
                 href="/contact"
                 onMouseEnter={() => setServicesOpen(false)}
                 onClick={closeAll}
-                className="hidden sm:inline-flex btn-primary !h-10 !px-4 !text-[13.5px]"
+                className="hidden lg:inline-flex btn-primary !h-10 !px-4 !text-[13.5px]"
               >
                 Contact us
               </Link>
@@ -270,7 +261,7 @@ export default function Navbar() {
                 onClick={() => setMobileOpen(!mobileOpen)}
                 aria-expanded={mobileOpen}
                 aria-label="Toggle mobile menu"
-                className="lg:hidden h-10 px-3 rounded-[10px] bg-cta text-cta-text text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
+                className="lg:hidden h-9 sm:h-10 px-3 rounded-[10px] bg-cta text-cta-text text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
               >
                 {mobileOpen ? (
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -480,7 +471,6 @@ export default function Navbar() {
             {[
               { label: "Subsidiaries", href: "/subsidiaries" },
               { label: "Projects", href: "/projects" },
-              { label: "Testimonials", href: "/testimonials" },
               { label: "FAQ", href: "/faq" },
             ].map((item) => (
               <Link

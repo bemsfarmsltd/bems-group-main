@@ -106,7 +106,7 @@ export default function HeroEditorial() {
   }, [activeScene]);
 
   return (
-    <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 min-h-[min(860px,100svh)] pt-24 pb-8 md:pt-32 md:pb-12 flex flex-col justify-between">
+    <section className="relative overflow-hidden bg-[#111113] border-b border-hairline dark:border-white/10 lg:min-h-[min(860px,100svh)] pt-22 pb-6 sm:pt-28 sm:pb-10 lg:pt-32 lg:pb-12 flex flex-col justify-between">
       {/* 3-Scene Unified Golden-Hour Conglomerate Cross-Fade Reel */}
       <div
         aria-hidden="true"
@@ -200,38 +200,38 @@ export default function HeroEditorial() {
           </p>
 
           <div
-            className="hero-rise flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-5 sm:mb-6"
+            className="hero-rise grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-5 sm:mb-6 max-w-md sm:max-w-none mx-auto"
             style={{ animationDelay: "430ms" }}
           >
             <Link
               href="/contact"
-              className="btn-accent !px-4 sm:!px-5 !text-[13px] sm:!text-sm shadow-[0_12px_32px_-8px_rgba(251,88,2,0.55)]"
+              className="col-span-2 sm:col-span-1 btn-accent !px-4 sm:!px-5 !text-[13px] sm:!text-sm shadow-[0_12px_32px_-8px_rgba(251,88,2,0.55)]"
             >
               <span>Start a conversation</span>
               <span>→</span>
             </Link>
             <Link
               href="/services"
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-4 sm:px-5 rounded-[10px] bg-white/12 hover:bg-white/22 text-white border border-white/25 text-[13px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-1.5 h-[44px] px-3 sm:px-5 rounded-[10px] bg-white/12 hover:bg-white/22 text-white border border-white/25 text-[12.5px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap"
             >
-              <span>Explore our services</span>
+              <span>Explore services</span>
             </Link>
             <Link
               href="/subsidiaries"
-              className="inline-flex items-center justify-center gap-2 h-[44px] px-4 sm:px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-[13px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5"
+              className="inline-flex items-center justify-center gap-1.5 h-[44px] px-3 sm:px-5 rounded-[10px] bg-black/35 hover:bg-black/55 text-white border border-white/20 text-[12.5px] sm:text-sm font-medium backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 whitespace-nowrap"
             >
-              <span>View 11 subsidiaries</span>
+              <span>11 subsidiaries</span>
             </Link>
           </div>
 
           <div
             aria-live="polite"
-            className="hero-rise min-h-[52px] sm:min-h-[28px] flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1 text-[10.5px] sm:text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/80"
+            className="hero-rise min-h-[44px] sm:min-h-[28px] flex flex-col sm:flex-row items-center justify-center gap-x-2.5 gap-y-1 text-[10.5px] sm:text-xs font-semibold uppercase tracking-[0.14em] sm:tracking-[0.16em] text-white/80"
             style={{ animationDelay: "500ms" }}
           >
             <span className="text-[#FF8A4C]">Innovative &bull; Timely &bull; Dependable</span>
             <span className="hidden sm:inline text-white/30">|</span>
-            <span className="text-white/95 tracking-[0.12em]">
+            <span className="text-white/95 tracking-[0.08em] sm:tracking-[0.12em] text-center">
               {typedText}
               <span aria-hidden="true" className="typewriter-cursor" />
             </span>
@@ -245,11 +245,11 @@ export default function HeroEditorial() {
           className="hero-rise rounded-[20px] bg-black/55 backdrop-blur-xl border border-white/15 shadow-[0_24px_60px_-20px_rgba(0,0,0,0.65)] overflow-hidden"
           style={{ animationDelay: "560ms" }}
         >
-          <div className="px-5 py-2.5 border-b border-white/10 flex items-center justify-between gap-3 text-[11px]">
-            <span className="font-medium text-white/80 tracking-wide">
+          <div className="px-4 sm:px-5 py-2.5 border-b border-white/10 flex flex-wrap items-center justify-between gap-2 text-[10px] sm:text-[11px]">
+            <span className="font-medium text-white/80 tracking-wide whitespace-nowrap">
               BEMS GROUP &middot; Multi-Sector Holding
             </span>
-            <span className="inline-flex items-center gap-1.5 font-semibold text-[#FF8A4C]">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-[#FF8A4C] whitespace-nowrap">
               <span className="w-1.5 h-1.5 rounded-full bg-[#FB5802]" />
               20+ Years of Excellence
             </span>

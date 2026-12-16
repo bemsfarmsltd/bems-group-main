@@ -72,11 +72,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/testimonials" className="hover:text-brand transition-colors">
-                  Testimonials
-                </Link>
-              </li>
-              <li>
                 <Link href="/faq" className="hover:text-brand transition-colors">
                   FAQ
                 </Link>

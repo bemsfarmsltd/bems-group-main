@@ -73,101 +73,103 @@ body {
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
-/* Editorial Display Typography matching Framer's Geist Serif specs */
-.editorial-h1 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.03;
-  letter-spacing: -0.035em;
-  text-wrap: balance;
-}
+@layer components {
+  /* Editorial Display Typography matching Framer's Geist Serif specs */
+  .editorial-h1 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.03;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
 
-.editorial-h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.03em;
-  text-wrap: balance;
-}
+  .editorial-h2 {
+    font-family: var(--font-serif);
+    font-weight: 400;
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
 
-.editorial-serif {
-  font-family: var(--font-serif);
-  font-weight: 400;
-}
+  .editorial-serif {
+    font-family: var(--font-serif);
+    font-weight: 400;
+  }
 
-/* Tactile Buttons matching Framer's 10px radius spec */
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  height: 44px;
-  padding: 0 20px;
-  border-radius: 10px;
-  background-color: var(--cta-bg);
-  color: var(--cta-text);
-  border: 1px solid var(--cta-bg);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.005em;
-  transition: all 0.2s ease;
-  cursor: pointer;
-}
+  /* Tactile Buttons matching Framer's 10px radius spec */
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 10px;
+    background-color: var(--cta-bg);
+    color: var(--cta-text);
+    border: 1px solid var(--cta-bg);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
 
-.btn-primary:hover {
-  background-color: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
-  transform: translateY(-1px);
-}
+  .btn-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+    transform: translateY(-1px);
+  }
 
-.btn-accent {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  height: 44px;
-  padding: 0 20px;
-  border-radius: 10px;
-  background-color: var(--accent);
-  color: #ffffff;
-  border: 1px solid var(--accent);
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: -0.005em;
-  transition: all 0.2s ease;
-  cursor: pointer;
-}
+  .btn-accent {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 10px;
+    background-color: var(--accent);
+    color: #ffffff;
+    border: 1px solid var(--accent);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
 
-.btn-accent:hover {
-  background-color: var(--accent-hover);
-  border-color: var(--accent-hover);
-  transform: translateY(-1px);
-  box-shadow: 0 10px 26px -8px rgba(251, 88, 2, 0.45);
-}
+  .btn-accent:hover {
+    background-color: var(--accent-hover);
+    border-color: var(--accent-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 26px -8px rgba(251, 88, 2, 0.45);
+  }
 
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  height: 44px;
-  padding: 0 20px;
-  border-radius: 10px;
-  background-color: var(--bg-elevated);
-  color: var(--text-primary);
-  border: 1px solid var(--border-subtle);
-  font-size: 0.875rem;
-  font-weight: 500;
-  letter-spacing: -0.005em;
-  transition: all 0.2s ease;
-  cursor: pointer;
-}
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    height: 44px;
+    padding: 0 20px;
+    border-radius: 10px;
+    background-color: var(--bg-elevated);
+    color: var(--text-primary);
+    border: 1px solid var(--border-subtle);
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: -0.005em;
+    transition: all 0.2s ease;
+    cursor: pointer;
+  }
 
-.btn-secondary:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  transform: translateY(-1px);
+  .btn-secondary:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: translateY(-1px);
+  }
 }
 
 /* Fluted-Glass Warm Editorial Gradient Backdrops with Slow Ambient Drift */

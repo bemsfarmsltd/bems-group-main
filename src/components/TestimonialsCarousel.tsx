@@ -1,7 +1,6 @@
 "use client";
 
 import { useRef } from "react";
-import Link from "next/link";
 import { TESTIMONIALS } from "@/data/testimonials";
 import Reveal from "@/components/Reveal";
 
@@ -47,12 +46,6 @@ export default function TestimonialsCarousel() {
             >
               →
             </button>
-            <Link
-              href="/testimonials"
-              className="ml-2 text-xs font-semibold text-brand hover:underline whitespace-nowrap"
-            >
-              View all ({TESTIMONIALS.length}) →
-            </Link>
           </div>
         </Reveal>
 
@@ -60,7 +53,7 @@ export default function TestimonialsCarousel() {
           ref={trackRef}
           className="flex gap-5 overflow-x-auto scrollbar-hide snap-x snap-mandatory pb-4"
         >
-          {TESTIMONIALS.slice(0, 6).map((item) => (
+          {TESTIMONIALS.map((item) => (
             <article
               key={item.id}
               className="snap-start flex-shrink-0 w-[88vw] sm:w-[420px] rounded-[20px] bg-elevated border border-hairline shadow-sm p-7 flex flex-col justify-between"
