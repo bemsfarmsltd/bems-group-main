@@ -129,6 +129,30 @@ export const PROJECTS: ProjectCaseStudy[] = [
     featuredCaseStudy: true,
   },
   {
+    slug: "chef-bems-ai",
+    title: "Chef Bems AI — Culinary & Shopping Assistant",
+    category: "Technology",
+    location: "Abia State & Nationwide",
+    client: "Bems Farms Shoppers & Home Cooks",
+    subsidiaryName: "Bems Farms",
+    subsidiarySlug: "bems-farms",
+    year: "2026",
+    status: "Active Platform",
+    image: "/images/project-chef-bems-ai.jpg",
+    summary:
+      "Integrated Culinary AI assistant built directly into the BemsFarms e-commerce platform (bemsfarms.com/chef-bems), guiding shoppers from Nigerian recipe planning and kitchen-item scanning to live ingredient pricing and one-click cart checkout.",
+    challenge:
+      "Online grocery shoppers often know the meal they want to prepare—such as Egusi, Jollof rice, fried rice, or pasta and beans—but face friction calculating exact ingredient quantities, checking live item prices, staying within a household budget, and adding every item to their cart one by one.",
+    solution:
+      "Built Chef Bems AI directly into the BemsFarms storefront with saved recipe threads, live Naira (₦) catalog pricing breakdowns, budget optimization, serving-size scaling, camera-based kitchen-item scanning, step-by-step cooking instructions, and one-click 'Add all ingredients to my cart' actions.",
+    outcomes: [
+      "Seamless recipe-to-cart shopping experience connected directly to live BemsFarms store inventory and Naira (₦) pricing",
+      "Interactive budget fitting, serving-size adjustments, active cart ingredient reviews, and step-by-step cooking guidance",
+      "Camera kitchen-item scanning alongside persistent saved recipe threads for faster repeat grocery ordering",
+    ],
+    featuredCaseStudy: true,
+  },
+  {
     slug: "bems-farms-expansion",
     title: "BEMS Farms Sustainable Expansion",
     category: "Agriculture",
