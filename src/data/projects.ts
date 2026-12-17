@@ -130,7 +130,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
   },
   {
     slug: "chef-bems-ai",
-    title: "Chef Bems AI — Culinary & Shopping Assistant",
+    title: "Chef Bems — AI Kitchen & Shopping Assistant",
     category: "Technology",
     location: "Abia State & Nationwide",
     client: "Bems Farms Shoppers & Home Cooks",
@@ -140,15 +140,16 @@ export const PROJECTS: ProjectCaseStudy[] = [
     status: "Active Platform",
     image: "/images/project-chef-bems-ai.jpg",
     summary:
-      "Integrated Culinary AI assistant built directly into the BemsFarms e-commerce platform (bemsfarms.com/chef-bems), guiding shoppers from Nigerian recipe planning and kitchen-item scanning to live ingredient pricing and one-click cart checkout.",
+      "Conversational grocery assistant for Bems Farms (bemsfarms.com/chef-bems) that turns 'I want to cook jollof for six' into a priced, in-stock shopping list already in the customer's cart—checking the shelf before it asks a single question.",
     challenge:
-      "Online grocery shoppers often know the meal they want to prepare—such as Egusi, Jollof rice, fried rice, or pasta and beans—but face friction calculating exact ingredient quantities, checking live item prices, staying within a household budget, and adding every item to their cart one by one.",
+      "Online grocery shoppers know what they want to cook—from Egusi and Jollof rice to weekly household meals—but face friction verifying real-time shelf availability, calculating exact ingredient quantities and live Naira (₦) totals, respecting allergies or dietary rules, and adding every item to cart one by one.",
     solution:
-      "Built Chef Bems AI directly into the BemsFarms storefront with saved recipe threads, live Naira (₦) catalog pricing breakdowns, budget optimization, serving-size scaling, camera-based kitchen-item scanning, step-by-step cooking instructions, and one-click 'Add all ingredients to my cart' actions.",
+      "Engineered an n8n-orchestrated agent platform (api.bemsfarms.com) running Claude Sonnet 5.5 over an 11-tool retail stack, featuring deterministic server-side pricing from the inventory price book, category-aware ingredient matching, allergy and dietary hard rules, live substitution with stock re-verification, camera kitchen-item scanning, saved recipe threads, admin health prescriptions, and one-tap cart handoff.",
     outcomes: [
-      "Seamless recipe-to-cart shopping experience connected directly to live BemsFarms store inventory and Naira (₦) pricing",
-      "Interactive budget fitting, serving-size adjustments, active cart ingredient reviews, and step-by-step cooking guidance",
-      "Camera kitchen-item scanning alongside persistent saved recipe threads for faster repeat grocery ordering",
+      "Stock-first meal planning that verifies every core ingredient before asking about servings or budget, so no customer is sold a dish the shelf can't make",
+      "Zero-hallucination pricing rendered strictly from the shop's own inventory records, keeping chat and cart permanently in sync in Naira (₦)",
+      "Allergy-safe substitution engine that finds a swap, confirms real-time stock, and carries the order straight on without restarting the conversation",
+      "Personalized dietary suggestions, weekly meal plans, and daily eating timetables alongside camera kitchen-item scanning and step-by-step cooking instructions",
     ],
     featuredCaseStudy: true,
   },
