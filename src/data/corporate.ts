@@ -55,7 +55,7 @@ export interface VerifiedProjectEntry {
 export const CORPORATE_CONTACT = {
   motto: "Innovative • Timely • Dependable",
   pillars: ["Integrated Solution", "Technology", "Infrastructure", "Operation"],
-  headquarters: "3 Bende Road, Along Finbarr's Junction, Umuahia, Abia State, Nigeria",
+  headquarters: "3 Bende Road, Along Bems Junction, Umuahia, Abia State, Nigeria",
   regionalFootprint: "Abuja | Umuahia | Okigwe | Accra",
   globalPresence: "Operating across Nigeria, Ghana & Dubai",
   email: "Info@thebemsgroup.com",

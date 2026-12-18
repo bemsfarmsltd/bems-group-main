@@ -52,7 +52,7 @@ export const FAQS: FaqItem[] = [
     id: "location",
     question: "Where is BEMS GROUP located?",
     answer:
-      "Our operational headquarters is at 3 Bende Road, Along Finbarr's Junction, Umuahia, Abia State, Nigeria, supported by offices and operations across Abuja, Umuahia, Okigwe, and Accra (serving clients across Nigeria, Ghana, and Dubai). Refer to our Contact Us page for direct phone lines and inquiries.",
+      "Our operational headquarters is at 3 Bende Road, Along Bems Junction, Umuahia, Abia State, Nigeria, supported by offices and operations across Abuja, Umuahia, Okigwe, and Accra (serving clients across Nigeria, Ghana, and Dubai). Refer to our Contact Us page for direct phone lines and inquiries.",
     category: "Company & Sectors",
     ctaLabel: "View Contact Information",
     ctaHref: "/contact",
