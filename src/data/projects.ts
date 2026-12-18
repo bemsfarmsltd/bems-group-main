@@ -154,6 +154,30 @@ export const PROJECTS: ProjectCaseStudy[] = [
     featuredCaseStudy: true,
   },
   {
+    slug: "graciafab-ecommerce",
+    title: "GraciaFab Beauty & Lifestyle E-Commerce Store",
+    category: "Technology",
+    location: "Abia State & Nationwide",
+    client: "Beauty, Skincare & Lifestyle Shoppers",
+    subsidiaryName: "GraciaFab",
+    subsidiarySlug: "graciafab",
+    year: "2026",
+    status: "Active Platform",
+    image: "/images/project-gracia-fab-app.jpg",
+    summary:
+      "Curated beauty, skincare, and lifestyle e-commerce storefront (graciafab.com) featuring a personalized My Vanity profile experience, Beauty Advisor guidance, an Ask AI Concierge assistant, and instant Naira (₦) bag checkout.",
+    challenge:
+      "Beauty and skincare shoppers browsing multiple brands online often struggle to match products to their personal skin profile, discover curated new arrivals, and get quick guidance without visiting a physical store.",
+    solution:
+      "Built the GraciaFab online store with a dedicated My Vanity profile hub for personalized picks, a Beauty Advisor and Ask AI Concierge assistant, brand-tagged product cards in Naira (₦), live search, account management, and one-tap Add to bag shopping.",
+    outcomes: [
+      "Personalized My Vanity shopping experience with profile-driven product recommendations",
+      "Integrated Beauty Advisor and Ask AI Concierge support directly inside the storefront",
+      "Curated multi-brand skincare catalog with transparent Naira (₦) pricing and instant bag checkout",
+    ],
+    featuredCaseStudy: true,
+  },
+  {
     slug: "bems-farms-expansion",
     title: "BEMS Farms Sustainable Expansion",
     category: "Agriculture",
