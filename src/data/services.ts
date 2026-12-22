@@ -84,7 +84,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     whyBems: [
       "Proven institutional delivery including Nigerian Army HQ Abuja, Abia State Government, MOUAU Umudike, and Life Line Assembly UK",
       "Direct integrations with Interswitch, NIBSS, Paystack, Flutterwave, GTBank, Access Bank, Moniepoint, Squad, and Termii",
-      "Backed by indigenous software engineers operating across Abuja, Umuahia, Okigwe, and Accra",
+      "Backed by indigenous software engineers operating across Lagos, Benin, Owerri, Umuahia, and Accra",
     ],
     subsidiaryName: "BemsSoft Hub Ltd",
     subsidiarySlug: "bemssoft-hub",
@@ -590,7 +590,7 @@ export const SERVICE_NAV_ITEMS: ServiceNavItem[] = [
     whyBems: [
       "Directly integrated into BEMS GROUP's agribusiness, construction, and ICT procurement supply chains",
       "Flexible B2B contract logistics and transparent on-demand shipping schedules",
-      "Presence spanning key commercial hubs across Abuja, Umuahia, Okigwe, and Accra",
+      "Presence spanning key commercial hubs across Lagos, Benin, Owerri, Umuahia, and Accra",
     ],
     subsidiaryName: "Swift Logistics Inc.",
     subsidiarySlug: "swift-logistics",

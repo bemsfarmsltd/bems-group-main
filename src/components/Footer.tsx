@@ -204,10 +204,10 @@ export default function Footer() {
                 </a>
               </li>
               <li className="text-xs text-ink-muted leading-relaxed pt-1">
-                3 Bende Road, Along Bems Junction, Umuahia, Abia State, Nigeria
+                Regional Office: 2/3 Bende Rd., Bems Junction, Bende Rd. by Finbarrs&apos;s Rd., Umuahia, Abia State, Nigeria.
               </li>
               <li className="text-[11px] font-medium text-ink-secondary pt-0.5">
-                Abuja &bull; Umuahia &bull; Okigwe &bull; Accra
+                Presence: Lagos, Benin, Owerri, Umuahia, and Accra.
               </li>
             </ul>
           </div>
