@@ -27,7 +27,7 @@ export default function ContactFormFramer() {
   };
 
   if (submitted) {
-    const mailtoHref = `mailto:info@bemsgroup.com?subject=${encodeURIComponent(
+    const mailtoHref = `mailto:info@bemsgroup.ng?subject=${encodeURIComponent(
       `[${subsidiary}] ${subject}`
     )}&body=${encodeURIComponent(
       `Name: ${name}\nEmail: ${email}${

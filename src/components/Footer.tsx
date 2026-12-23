@@ -181,10 +181,10 @@ export default function Footer() {
             <ul className="space-y-2.5 text-sm text-ink-secondary">
               <li>
                 <a
-                  href="mailto:Info@thebemsgroup.com"
+                  href="mailto:info@bemsgroup.ng"
                   className="hover:text-brand transition-colors break-all"
                 >
-                  Info@thebemsgroup.com
+                  info@bemsgroup.ng
                 </a>
               </li>
               <li>

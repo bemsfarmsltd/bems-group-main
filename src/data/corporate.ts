@@ -58,7 +58,7 @@ export const CORPORATE_CONTACT = {
   headquarters: "2/3 Bende Rd., Bems Junction, Bende Rd. by Finbarrs's Rd., Umuahia, Abia State, Nigeria",
   regionalFootprint: "Lagos | Benin | Owerri | Umuahia | Accra",
   globalPresence: "Operating across Nigeria, Ghana & Dubai",
-  email: "Info@thebemsgroup.com",
+  email: "info@bemsgroup.ng",
   phones: ["+234 803 744 7068", "+234 806 999 1362"],
   website: "https://www.thebemsgroup.com",
   hours: "Monday – Friday · 8:00 AM – 5:00 PM (WAT)",
